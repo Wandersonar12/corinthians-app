@@ -1,7 +1,55 @@
-// Gerado automaticamente em 28/11/2026, 00:44:24
+// Gerado automaticamente em 28/11/2026, 16:26:27
 const LIVE_DATA = {
-  "updatedAt": "2026-11-28T00:44:24.691Z",
+  "updatedAt": "2026-11-28T16:26:27.280Z",
   "news": [
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Corinthians encara julgamento duplo no STJD: veja quem pode ser punido na reta final do campeonato",
+      "url": "https://www.tudotimao.com.br/noticia/232150/corinthians-encara-julgamento-duplo-no-stjd-veja-quem-pode-ser-punido-na-reta-final-do-campeonato",
+      "time": "28/11 · 15:35",
+      "pubDate": "Sat, 28 Nov 2026 12:35:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Timão a uma vitória de se salvar? Veja o que precisa acontecer para o Corinthians ficar na Série A",
+      "url": "https://www.tudotimao.com.br/noticia/232148/timao-a-uma-vitoria-de-se-salvar-veja-o-que-precisa-acontecer-para-o-corinthians-ficar-na-serie-a",
+      "time": "28/11 · 13:14",
+      "pubDate": "Sat, 28 Nov 2026 10:14:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Corinthians se prepara para definir novos rumos em eleições que prometem mobilizar 4 mil associados",
+      "url": "https://www.tudotimao.com.br/noticia/232145/corinthians-se-prepara-para-definir-novos-rumos-em-eleicoes-que-prometem-mobilizar-4-mil-associados",
+      "time": "28/11 · 10:44",
+      "pubDate": "Sat, 28 Nov 2026 07:44:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Conselheiros vitalícios no centro de disputas judiciais: o que está em jogo no Corinthians?",
+      "url": "https://www.tudotimao.com.br/noticia/232143/conselheiros-vitalicios-no-centro-de-disputas-judiciais-o-que-esta-em-jogo-no-corinthians",
+      "time": "28/11 · 10:43",
+      "pubDate": "Sat, 28 Nov 2026 07:43:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Corinthians elege presidente hoje: cinco candidatos disputam o comando do Timão com dívida de R$ 2,8 bilhões",
+      "url": "https://www.tudotimao.com.br/noticia/232140/corinthians-elege-presidente-hoje-cinco-candidatos-disputam-o-comando-do-timao-com-divida-de-r-2-8-bilhoes",
+      "time": "28/11 · 10:40",
+      "pubDate": "Sat, 28 Nov 2026 07:40:00 -0300"
+    },
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Eleições do Corinthians: veja candidatos, propostas e como será a votação",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/eleicao-corinthians-candidatos-desafios-presidente-2027/",
+      "time": "28/11 · 07:00",
+      "pubDate": "Sat, 28 Nov 2026 07:00:01 +0000"
+    },
     {
       "source": "Tudo Timao",
       "color": "#c8a84b",
@@ -35,20 +83,28 @@ const LIVE_DATA = {
       "pubDate": "Fri, 27 Nov 2026 23:00:01 +0000"
     },
     {
+      "source": "Bolavip",
+      "color": "#0055A5",
+      "title": "Comissão técnica de Fernando Diniz cobra R$ 2,4 milhões do Corinthians",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/comissao-tecnica-de-fernando-diniz-cobra-r-24-milhoes-do-corinthians]]>",
+      "time": "27/11 · 20:20",
+      "pubDate": "Fri, 27 Nov 2026 17:20:32 -0300"
+    },
+    {
+      "source": "Bolavip",
+      "color": "#0055A5",
+      "title": "Corinthians está muito perto de fechar por 3 anos com novo patrocinador",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/corinthians-ademicon-patrocinador]]>",
+      "time": "27/11 · 18:36",
+      "pubDate": "Fri, 27 Nov 2026 15:36:57 -0300"
+    },
+    {
       "source": "Gazeta Esportiva",
       "color": "#E5820A",
       "title": "Com titulares poupados, Corinthians avança na preparação para encarar o Grêmio",
       "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-adota-cautela-com-titulares-em-preparacao-para-duelo-com-o-gremio/",
       "time": "27/11 · 18:34",
       "pubDate": "Fri, 27 Nov 2026 18:34:24 +0000"
-    },
-    {
-      "source": "Bolavip",
-      "color": "#0055A5",
-      "title": "Comissão técnica de Fernando Diniz cobra R$ 2,4 milhões do Corinthians",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/comissao-tecnica-de-fernando-diniz-cobra-r-24-milhoes-do-corinthians]]>",
-      "time": "27/11 · 16:33",
-      "pubDate": "Fri, 27 Nov 2026 13:33:39 -0300"
     },
     {
       "source": "Bolavip",
@@ -69,22 +125,6 @@ const LIVE_DATA = {
     {
       "source": "Tudo Timao",
       "color": "#c8a84b",
-      "title": "Crise do Corinthians vai parar nas telas em projeto de filme",
-      "url": "https://www.tudotimao.com.br/noticia/232118/crise-do-corinthians-vai-parar-nas-telas-em-projeto-de-filme",
-      "time": "27/11 · 13:27",
-      "pubDate": "Fri, 27 Nov 2026 10:27:00 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Debandada? Corinthians acumula atrasos e jogadores podem deixar o time",
-      "url": "https://www.tudotimao.com.br/noticia/232120/debandada-corinthians-acumula-atrasos-e-jogadores-podem-deixar-o-time",
-      "time": "27/11 · 13:25",
-      "pubDate": "Fri, 27 Nov 2026 10:25:00 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
       "title": "Justiça pode limitar poderes do novo presidente do Corinthians",
       "url": "https://www.tudotimao.com.br/noticia/232121/justica-pode-limitar-poderes-do-novo-presidente-do-corinthians",
       "time": "27/11 · 13:22",
@@ -97,14 +137,6 @@ const LIVE_DATA = {
       "url": "<![CDATA[https://br.bolavip.com/corinthians/corinthians-remo-thiago-carpini]]>",
       "time": "27/11 · 13:09",
       "pubDate": "Fri, 27 Nov 2026 10:09:14 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Janikian propõe reestruturação financeira drástica e novo Corinthians até 2029",
-      "url": "https://www.tudotimao.com.br/noticia/232119/janikian-propoe-reestruturacao-financeira-drastica-e-novo-corinthians-ate-2029",
-      "time": "27/11 · 12:19",
-      "pubDate": "Fri, 27 Nov 2026 09:19:00 -0300"
     },
     {
       "source": "Bolavip",
@@ -147,30 +179,6 @@ const LIVE_DATA = {
       "pubDate": "Fri, 27 Nov 2026 03:05:04 +0000"
     },
     {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "De saída: Zagueiro é vendido pelo Corinthians por mais de R$10 milhões",
-      "url": "https://www.tudotimao.com.br/noticia/232099/de-saida-zagueiro-e-vendido-pelo-corinthians-por-mais-de-r-10-milhoes",
-      "time": "27/11 · 00:12",
-      "pubDate": "Thu, 26 Nov 2026 21:12:00 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Ex-comissão técnica de Fernando Diniz cobra R$ 2,4 milhões do Corinthians na justiça",
-      "url": "https://www.tudotimao.com.br/noticia/232098/ex-comissao-tecnica-de-fernando-diniz-cobra-r-2-4-milhoes-do-corinthians-na-justica",
-      "time": "26/11 · 23:20",
-      "pubDate": "Thu, 26 Nov 2026 20:20:00 -0300"
-    },
-    {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Corinthians volta aos treinos e terá reforços para duelo contra o Grêmio",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-reforcos-yuri-alberto-carrillo-gremio/",
-      "time": "26/11 · 21:49",
-      "pubDate": "Thu, 26 Nov 2026 21:49:05 +0000"
-    },
-    {
       "source": "Bolavip",
       "color": "#0055A5",
       "title": "Corinthians vai receber R$ 15,7 milhões após Cacá cumprir metas no Vitória",
@@ -185,14 +193,6 @@ const LIVE_DATA = {
       "url": "<![CDATA[https://br.bolavip.com/corinthians/seedorf-e-culpado-pelo-empate-em-atletico-mg-x-corinthians-diz-villani]]>",
       "time": "26/11 · 17:39",
       "pubDate": "Thu, 26 Nov 2026 14:39:22 -0300"
-    },
-    {
-      "source": "Bolavip",
-      "color": "#0055A5",
-      "title": "Seedorf descarta afastamento de Allan e expõe situação no Corinthians",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/seedorf-descarta-afastamento-de-allan-e-expoe-situacao-no-corinthians]]>",
-      "time": "26/11 · 15:05",
-      "pubDate": "Thu, 26 Nov 2026 12:05:50 -0300"
     }
   ],
   "upcoming": [],
