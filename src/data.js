@@ -1,7 +1,87 @@
-// Gerado automaticamente em 28/11/2026, 16:26:27
+// Gerado automaticamente em 28/11/2026, 23:00:37
 const LIVE_DATA = {
-  "updatedAt": "2026-11-28T16:26:27.280Z",
+  "updatedAt": "2026-11-28T23:00:37.348Z",
   "news": [
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Corinthians encerra preparação para enfrentar o Grêmio; veja provável escalação",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-finaliza-preparacao-gremio-brasileirao/",
+      "time": "28/11 · 22:08",
+      "pubDate": "Sat, 28 Nov 2026 22:08:13 +0000"
+    },
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Veja fotos do último treino do Corinthians antes de encarar o Grêmio",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/veja-fotos-do-ultimo-treino-do-corinthians-antes-de-encarar-o-gremio/",
+      "time": "28/11 · 21:45",
+      "pubDate": "Sat, 28 Nov 2026 21:45:57 +0000"
+    },
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Veja fotos das eleições gerais do Corinthians neste sábado",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/veja-fotos-das-eleicoes-gerais-do-corinthians-neste-sabado/",
+      "time": "28/11 · 20:29",
+      "pubDate": "Sat, 28 Nov 2026 20:29:25 +0000"
+    },
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Corinthians supera expulsão, vira sobre o Atlético-MG e reassume liderança na Copinha F",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-supera-expulsao-vira-sobre-o-atletico-mg-e-reassume-lideranca-na-copinha-f/",
+      "time": "28/11 · 19:58",
+      "pubDate": "Sat, 28 Nov 2026 19:58:58 +0000"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "5ggg e o que o rádio confirma durante um jogo do Corinthians",
+      "url": "https://www.tudotimao.com.br/noticia/232152/5ggg-e-o-que-o-radio-confirma-durante-um-jogo-do-corinthians",
+      "time": "28/11 · 19:16",
+      "pubDate": "Sat, 28 Nov 2026 16:16:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "5win e o que conferir quando o Corinthians muda de estádio",
+      "url": "https://www.tudotimao.com.br/noticia/232151/5win-e-o-que-conferir-quando-o-corinthians-muda-de-estadio",
+      "time": "28/11 · 19:09",
+      "pubDate": "Sat, 28 Nov 2026 16:09:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "57win e o que muda quando o Corinthians mexe no time",
+      "url": "https://www.tudotimao.com.br/noticia/232146/57win-e-o-que-muda-quando-o-corinthians-mexe-no-time",
+      "time": "28/11 · 19:00",
+      "pubDate": "Sat, 28 Nov 2026 16:00:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "aa123 e o viés que acompanha a camisa do Corinthians",
+      "url": "https://www.tudotimao.com.br/noticia/232144/aa123-e-o-vies-que-acompanha-a-camisa-do-corinthians",
+      "time": "28/11 · 18:52",
+      "pubDate": "Sat, 28 Nov 2026 15:52:00 -0300"
+    },
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Seedorf classifica Corinthians x Grêmio como &#8220;final&#8221; e demonstra confiança no elenco",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/seedorf-classifica-corinthians-x-gremio-como-final-e-demonstra-confianca-no-elenco/",
+      "time": "28/11 · 18:38",
+      "pubDate": "Sat, 28 Nov 2026 18:38:44 +0000"
+    },
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Stabile reconhece &#8220;relacionamento dificultado&#8221; com jogadores após atrasos no Corinthians",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/stabile-atrasos-salariais-corinthians-contratos-emergenciais/",
+      "time": "28/11 · 16:55",
+      "pubDate": "Sat, 28 Nov 2026 16:55:40 +0000"
+    },
     {
       "source": "Tudo Timao",
       "color": "#c8a84b",
@@ -11,12 +91,36 @@ const LIVE_DATA = {
       "pubDate": "Sat, 28 Nov 2026 12:35:00 -0300"
     },
     {
+      "source": "Bolavip",
+      "color": "#0055A5",
+      "title": "Seedorf decide fazer 2 mudanças na escalação em Corinthians x Grêmio",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/corinthians-gremio-seedorf-depay]]>",
+      "time": "28/11 · 15:23",
+      "pubDate": "Sat, 28 Nov 2026 12:23:18 -0300"
+    },
+    {
+      "source": "Bolavip",
+      "color": "#0055A5",
+      "title": "“Corinthians é um clube racista”; André Negão justifica desistência das eleições",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/corinthians-e-um-clube-racista-andre-negao-justifica-desistencia-das-eleicoes]]>",
+      "time": "28/11 · 14:10",
+      "pubDate": "Sat, 28 Nov 2026 11:10:08 -0300"
+    },
+    {
       "source": "Tudo Timao",
       "color": "#c8a84b",
       "title": "Timão a uma vitória de se salvar? Veja o que precisa acontecer para o Corinthians ficar na Série A",
       "url": "https://www.tudotimao.com.br/noticia/232148/timao-a-uma-vitoria-de-se-salvar-veja-o-que-precisa-acontecer-para-o-corinthians-ficar-na-serie-a",
       "time": "28/11 · 13:14",
       "pubDate": "Sat, 28 Nov 2026 10:14:00 -0300"
+    },
+    {
+      "source": "Bolavip",
+      "color": "#0055A5",
+      "title": "Corinthians vai comprar Kaio César em definitivo, revela Craque Neto",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/corinthians-neto-kaio-cesar]]>",
+      "time": "28/11 · 13:12",
+      "pubDate": "Sat, 28 Nov 2026 10:12:24 -0300"
     },
     {
       "source": "Tudo Timao",
@@ -35,14 +139,6 @@ const LIVE_DATA = {
       "pubDate": "Sat, 28 Nov 2026 07:43:00 -0300"
     },
     {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Corinthians elege presidente hoje: cinco candidatos disputam o comando do Timão com dívida de R$ 2,8 bilhões",
-      "url": "https://www.tudotimao.com.br/noticia/232140/corinthians-elege-presidente-hoje-cinco-candidatos-disputam-o-comando-do-timao-com-divida-de-r-2-8-bilhoes",
-      "time": "28/11 · 10:40",
-      "pubDate": "Sat, 28 Nov 2026 07:40:00 -0300"
-    },
-    {
       "source": "Gazeta Esportiva",
       "color": "#E5820A",
       "title": "Eleições do Corinthians: veja candidatos, propostas e como será a votação",
@@ -51,36 +147,12 @@ const LIVE_DATA = {
       "pubDate": "Sat, 28 Nov 2026 07:00:01 +0000"
     },
     {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Multa por atraso adiciona pressão ao Corinthians após empate",
-      "url": "https://www.tudotimao.com.br/noticia/232136/multa-por-atraso-adiciona-pressao-ao-corinthians-apos-empate",
-      "time": "28/11 · 00:32",
-      "pubDate": "Fri, 27 Nov 2026 21:32:00 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Corinthians celebra rejeição de intervenção judicial e garante manutenção dos pagamentos",
-      "url": "https://www.tudotimao.com.br/noticia/232134/corinthians-celebra-rejeicao-de-intervencao-judicial-e-garante-manutencao-dos-pagamentos",
-      "time": "27/11 · 23:36",
-      "pubDate": "Fri, 27 Nov 2026 20:36:00 -0300"
-    },
-    {
       "source": "Gazeta Esportiva",
       "color": "#E5820A",
       "title": "Corinthians x Grêmio: veja onde assistir ao jogo pelo Brasileirão",
       "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-x-gremio-onde-assistir-brasileirao-37-rodada/",
       "time": "27/11 · 23:00",
       "pubDate": "Fri, 27 Nov 2026 23:00:28 +0000"
-    },
-    {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Corinthians x Atlético-MG: saiba onde assistir ao duelo pela Copinha Feminina",
-      "url": "https://www.gazetaesportiva.com/campeonatos/copa-sao-paulo/corinthians-atletico-mg-onde-assistir-copinha-feminina/",
-      "time": "27/11 · 23:00",
-      "pubDate": "Fri, 27 Nov 2026 23:00:01 +0000"
     },
     {
       "source": "Bolavip",
@@ -99,14 +171,6 @@ const LIVE_DATA = {
       "pubDate": "Fri, 27 Nov 2026 15:36:57 -0300"
     },
     {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Com titulares poupados, Corinthians avança na preparação para encarar o Grêmio",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-adota-cautela-com-titulares-em-preparacao-para-duelo-com-o-gremio/",
-      "time": "27/11 · 18:34",
-      "pubDate": "Fri, 27 Nov 2026 18:34:24 +0000"
-    },
-    {
       "source": "Bolavip",
       "color": "#0055A5",
       "title": "Ex-Corinthians, Fagner será dispensado pelo Cruzeiro ao final de 2026",
@@ -123,76 +187,12 @@ const LIVE_DATA = {
       "pubDate": "Fri, 27 Nov 2026 10:58:34 -0300"
     },
     {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Justiça pode limitar poderes do novo presidente do Corinthians",
-      "url": "https://www.tudotimao.com.br/noticia/232121/justica-pode-limitar-poderes-do-novo-presidente-do-corinthians",
-      "time": "27/11 · 13:22",
-      "pubDate": "Fri, 27 Nov 2026 10:22:00 -0300"
-    },
-    {
       "source": "Bolavip",
       "color": "#0055A5",
       "title": "Thiago Carpini manda recado antes de Remo x Corinthians: “Não é problema nosso”",
       "url": "<![CDATA[https://br.bolavip.com/corinthians/corinthians-remo-thiago-carpini]]>",
       "time": "27/11 · 13:09",
       "pubDate": "Fri, 27 Nov 2026 10:09:14 -0300"
-    },
-    {
-      "source": "Bolavip",
-      "color": "#0055A5",
-      "title": "Renovação de contrato está descartada e Carrillo vai sair do Corinthians",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/renovacao-de-contrato-esta-descartada-e-carrillo-vai-sair-do-corinthians]]>",
-      "time": "27/11 · 11:54",
-      "pubDate": "Fri, 27 Nov 2026 08:54:22 -0300"
-    },
-    {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Corinthians pode garantir permanência na Série A neste domingo; veja contas",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-escapar-rebaixamento-brasileirao-domingo/",
-      "time": "27/11 · 08:00",
-      "pubDate": "Fri, 27 Nov 2026 08:00:03 +0000"
-    },
-    {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "André Castro mantém proposta de aporte financeiro no Corinthians, mas não promete valores",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/andre-castro-aporte-us-1-bilhao-plano-corinthians/",
-      "time": "27/11 · 07:00",
-      "pubDate": "Fri, 27 Nov 2026 07:00:20 +0000"
-    },
-    {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Justiça rejeita pedido de intervenção judicial e afastamento do presidente do Corinthians",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-intervencao-judicial-eleicoes/",
-      "time": "27/11 · 04:13",
-      "pubDate": "Fri, 27 Nov 2026 04:13:43 +0000"
-    },
-    {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Carpini vê gols do São Paulo como &#8220;bizarros&#8221; e projeta duelo contra Corinthians",
-      "url": "https://www.gazetaesportiva.com/times/remo-pa/carpini-ve-gols-do-sao-paulo-como-bizarros-e-projeta-duelo-contra-corinthians/",
-      "time": "27/11 · 03:05",
-      "pubDate": "Fri, 27 Nov 2026 03:05:04 +0000"
-    },
-    {
-      "source": "Bolavip",
-      "color": "#0055A5",
-      "title": "Corinthians vai receber R$ 15,7 milhões após Cacá cumprir metas no Vitória",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/corinthians-caca-vitoria]]>",
-      "time": "26/11 · 18:28",
-      "pubDate": "Thu, 26 Nov 2026 15:28:43 -0300"
-    },
-    {
-      "source": "Bolavip",
-      "color": "#0055A5",
-      "title": "Seedorf é culpado pelo empate em Atlético-MG x Corinthians, diz Villani",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/seedorf-e-culpado-pelo-empate-em-atletico-mg-x-corinthians-diz-villani]]>",
-      "time": "26/11 · 17:39",
-      "pubDate": "Thu, 26 Nov 2026 14:39:22 -0300"
     }
   ],
   "upcoming": [],
