@@ -1,7 +1,79 @@
-// Gerado automaticamente em 28/11/2026, 23:00:37
+// Gerado automaticamente em 29/11/2026, 16:33:33
 const LIVE_DATA = {
-  "updatedAt": "2026-11-28T23:00:37.348Z",
+  "updatedAt": "2026-11-29T16:33:33.078Z",
   "news": [
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Vidente aponta jogo sofrido entre Corinthians e Grêmio e revela quem tem mais chance de vencer",
+      "url": "https://www.tudotimao.com.br/noticia/232184/vidente-aponta-jogo-sofrido-entre-corinthians-e-gremio-e-revela-quem-tem-mais-chance-de-vencer",
+      "time": "29/11 · 13:19",
+      "pubDate": "Sun, 29 Nov 2026 10:19:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Sérgio Janikian assume presidência do Corinthians com promessa de transparência e união em tempos turbulentos",
+      "url": "https://www.tudotimao.com.br/noticia/232182/sergio-janikian-assume-presidencia-do-corinthians-com-promessa-de-transparencia-e-uniao-em-tempos-turbulentos",
+      "time": "29/11 · 13:09",
+      "pubDate": "Sun, 29 Nov 2026 10:09:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Corinthians x Grêmio hoje: onde assistir ao duelo decisivo contra a queda",
+      "url": "https://www.tudotimao.com.br/noticia/232181/corinthians-x-gremio-hoje-onde-assistir-ao-duelo-decisivo-contra-a-queda",
+      "time": "29/11 · 11:48",
+      "pubDate": "Sun, 29 Nov 2026 08:48:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Hoje é dia de decisão! Corinthians e Grêmio fazem confronto direto contra o Z4",
+      "url": "https://www.tudotimao.com.br/noticia/232174/hoje-e-dia-de-decisao-corinthians-e-gremio-fazem-confronto-direto-contra-o-z4",
+      "time": "29/11 · 11:42",
+      "pubDate": "Sun, 29 Nov 2026 08:42:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Novo presidente do Corinthians, Sérgio Janikian, enfrenta desafio de reestruturação em clima de desmobilização",
+      "url": "https://www.tudotimao.com.br/noticia/232165/novo-presidente-do-corinthians-sergio-janikian-enfrenta-desafio-de-reestruturacao-em-clima-de-desmobilizacao",
+      "time": "29/11 · 11:40",
+      "pubDate": "Sun, 29 Nov 2026 08:40:00 -0300"
+    },
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Corinthians aposta em retrospecto positivo na Neo Química para decisão contra o Grêmio",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-aposta-em-retrospecto-positivo-na-neo-quimica-para-decisao-contra-o-gremio/",
+      "time": "29/11 · 10:00",
+      "pubDate": "Sun, 29 Nov 2026 10:00:45 +0000"
+    },
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Sérgio Janikian é eleito presidente do Corinthians e comandará clube até 2029",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/sergio-janikian-e-eleito-presidente-do-corinthians-e-comandara-clube-ate-2029/",
+      "time": "29/11 · 01:07",
+      "pubDate": "Sun, 29 Nov 2026 01:07:28 +0000"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Sérgio Janikian lidera apuração dos votos para presidente do Corinthians",
+      "url": "https://www.tudotimao.com.br/noticia/232162/sergio-janikian-lidera-apuracao-dos-votos-para-presidente-do-corinthians",
+      "time": "28/11 · 23:07",
+      "pubDate": "Sat, 28 Nov 2026 20:07:00 -0300"
+    },
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Corinthians x Grêmio pelo Brasileirão: onde assistir ao vivo, estatísticas, histórico e escalações",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-x-gremio-brasileirao-37-rodada-onde-assistir-escalacoes/",
+      "time": "28/11 · 23:00",
+      "pubDate": "Sat, 28 Nov 2026 23:00:58 +0000"
+    },
     {
       "source": "Gazeta Esportiva",
       "color": "#E5820A",
@@ -35,52 +107,12 @@ const LIVE_DATA = {
       "pubDate": "Sat, 28 Nov 2026 19:58:58 +0000"
     },
     {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "5ggg e o que o rádio confirma durante um jogo do Corinthians",
-      "url": "https://www.tudotimao.com.br/noticia/232152/5ggg-e-o-que-o-radio-confirma-durante-um-jogo-do-corinthians",
-      "time": "28/11 · 19:16",
-      "pubDate": "Sat, 28 Nov 2026 16:16:00 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "5win e o que conferir quando o Corinthians muda de estádio",
-      "url": "https://www.tudotimao.com.br/noticia/232151/5win-e-o-que-conferir-quando-o-corinthians-muda-de-estadio",
-      "time": "28/11 · 19:09",
-      "pubDate": "Sat, 28 Nov 2026 16:09:00 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "57win e o que muda quando o Corinthians mexe no time",
-      "url": "https://www.tudotimao.com.br/noticia/232146/57win-e-o-que-muda-quando-o-corinthians-mexe-no-time",
-      "time": "28/11 · 19:00",
-      "pubDate": "Sat, 28 Nov 2026 16:00:00 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "aa123 e o viés que acompanha a camisa do Corinthians",
-      "url": "https://www.tudotimao.com.br/noticia/232144/aa123-e-o-vies-que-acompanha-a-camisa-do-corinthians",
-      "time": "28/11 · 18:52",
-      "pubDate": "Sat, 28 Nov 2026 15:52:00 -0300"
-    },
-    {
       "source": "Gazeta Esportiva",
       "color": "#E5820A",
       "title": "Seedorf classifica Corinthians x Grêmio como &#8220;final&#8221; e demonstra confiança no elenco",
       "url": "https://www.gazetaesportiva.com/times/corinthians/seedorf-classifica-corinthians-x-gremio-como-final-e-demonstra-confianca-no-elenco/",
       "time": "28/11 · 18:38",
       "pubDate": "Sat, 28 Nov 2026 18:38:44 +0000"
-    },
-    {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Stabile reconhece &#8220;relacionamento dificultado&#8221; com jogadores após atrasos no Corinthians",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/stabile-atrasos-salariais-corinthians-contratos-emergenciais/",
-      "time": "28/11 · 16:55",
-      "pubDate": "Sat, 28 Nov 2026 16:55:40 +0000"
     },
     {
       "source": "Tudo Timao",
@@ -121,38 +153,6 @@ const LIVE_DATA = {
       "url": "<![CDATA[https://br.bolavip.com/corinthians/corinthians-neto-kaio-cesar]]>",
       "time": "28/11 · 13:12",
       "pubDate": "Sat, 28 Nov 2026 10:12:24 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Corinthians se prepara para definir novos rumos em eleições que prometem mobilizar 4 mil associados",
-      "url": "https://www.tudotimao.com.br/noticia/232145/corinthians-se-prepara-para-definir-novos-rumos-em-eleicoes-que-prometem-mobilizar-4-mil-associados",
-      "time": "28/11 · 10:44",
-      "pubDate": "Sat, 28 Nov 2026 07:44:00 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Conselheiros vitalícios no centro de disputas judiciais: o que está em jogo no Corinthians?",
-      "url": "https://www.tudotimao.com.br/noticia/232143/conselheiros-vitalicios-no-centro-de-disputas-judiciais-o-que-esta-em-jogo-no-corinthians",
-      "time": "28/11 · 10:43",
-      "pubDate": "Sat, 28 Nov 2026 07:43:00 -0300"
-    },
-    {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Eleições do Corinthians: veja candidatos, propostas e como será a votação",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/eleicao-corinthians-candidatos-desafios-presidente-2027/",
-      "time": "28/11 · 07:00",
-      "pubDate": "Sat, 28 Nov 2026 07:00:01 +0000"
-    },
-    {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Corinthians x Grêmio: veja onde assistir ao jogo pelo Brasileirão",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-x-gremio-onde-assistir-brasileirao-37-rodada/",
-      "time": "27/11 · 23:00",
-      "pubDate": "Fri, 27 Nov 2026 23:00:28 +0000"
     },
     {
       "source": "Bolavip",
