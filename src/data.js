@@ -1,7 +1,79 @@
-// Gerado automaticamente em 30/11/2026, 20:33:29
+// Gerado automaticamente em 01/12/2026, 10:15:00
 const LIVE_DATA = {
-  "updatedAt": "2026-11-30T20:33:29.939Z",
+  "updatedAt": "2026-12-01T10:15:00.620Z",
   "news": [
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Corinthians pode ter até nove despedidas no elenco diante do Remo",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-pode-ter-ate-nove-despedidas-no-elenco-diante-do-remo/",
+      "time": "01/12 · 10:00",
+      "pubDate": "Tue, 01 Dec 2026 10:00:29 +0000"
+    },
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Remo x Corinthians: veja onde assistir ao duelo pela última rodada do Brasileirão",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/remo-x-corinthians-veja-onde-assistir-ao-duelo-pela-ultima-rodada-do-brasileirao/",
+      "time": "01/12 · 09:00",
+      "pubDate": "Tue, 01 Dec 2026 09:00:30 +0000"
+    },
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Palmeiras amplia série invicta contra o Corinthians no sub-20: “Respeita seu pai”",
+      "url": "https://www.gazetaesportiva.com/times/palmeiras/palmeiras-amplia-serie-invicta-contra-o-corinthians-no-sub-20-respeita-seu-pai/",
+      "time": "01/12 · 02:44",
+      "pubDate": "Tue, 01 Dec 2026 02:44:59 +0000"
+    },
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Bahia valoriza ano do Corinthians sub-20 após vice para o Palmeiras no Paulista",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/bahia-valoriza-campanha-corinthians-vice-paulista-sub-20/",
+      "time": "01/12 · 01:17",
+      "pubDate": "Tue, 01 Dec 2026 01:17:30 +0000"
+    },
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Belé marca, Palmeiras vence Corinthians e conquista o Paulista sub-20",
+      "url": "https://www.gazetaesportiva.com/campeonatos/paulista/palmeiras-x-corinthians-final-volta-paulista-sub-20-30-11-2026/",
+      "time": "01/12 · 00:57",
+      "pubDate": "Tue, 01 Dec 2026 00:57:13 +0000"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Everton Ribeiro é oferecido ao Corinthians para 2027",
+      "url": "https://www.tudotimao.com.br/noticia/232277/everton-ribeiro-e-oferecido-ao-corinthians-para-2027",
+      "time": "30/11 · 23:35",
+      "pubDate": "Mon, 30 Nov 2026 20:35:00 -0300"
+    },
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Corinthians x Bragantino: saiba onde assistir ao duelo pela Copinha Feminina",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-x-bragantino-saiba-onde-assistir-ao-duelo-pela-copinha-feminina/",
+      "time": "30/11 · 23:00",
+      "pubDate": "Mon, 30 Nov 2026 23:00:12 +0000"
+    },
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Com possível baixa de Memphis, Corinthians abre preparação para encarar o Remo",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/com-possivel-baixa-de-memphis-corinthians-abre-preparacao-para-encarar-o-remo/",
+      "time": "30/11 · 21:56",
+      "pubDate": "Mon, 30 Nov 2026 21:56:26 +0000"
+    },
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Osmar Stábile recebe Sérgio Janikian para iniciar transição no Corinthians",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/osmar-stabile-recebe-sergio-janikian-para-iniciar-transicao-no-corinthians/",
+      "time": "30/11 · 21:27",
+      "pubDate": "Mon, 30 Nov 2026 21:27:03 +0000"
+    },
     {
       "source": "Tudo Timao",
       "color": "#c8a84b",
@@ -19,28 +91,12 @@ const LIVE_DATA = {
       "pubDate": "Mon, 30 Nov 2026 17:02:00 -0300"
     },
     {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Corinthians anuncia comitê de transição para gestão de Sérgio Janikian",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-anuncia-comite-de-transicao-para-gestao-de-sergio-janikian/",
-      "time": "30/11 · 19:39",
-      "pubDate": "Mon, 30 Nov 2026 19:39:31 +0000"
-    },
-    {
       "source": "Tudo Timao",
       "color": "#c8a84b",
       "title": "André Carrillo deve deixar o Corinthians em 2027",
       "url": "https://www.tudotimao.com.br/noticia/232265/andre-carrillo-deve-deixar-o-corinthians-em-2027",
       "time": "30/11 · 19:15",
       "pubDate": "Mon, 30 Nov 2026 16:15:00 -0300"
-    },
-    {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Cuiabá critica proteção judicial ao Corinthians e pede perda de pontos à CBF",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/cuiaba-critica-protecao-judicial-do-corinthians-e-pede-perda-de-pontos-a-cbf/",
-      "time": "30/11 · 18:48",
-      "pubDate": "Mon, 30 Nov 2026 18:48:35 +0000"
     },
     {
       "source": "Tudo Timao",
@@ -51,12 +107,20 @@ const LIVE_DATA = {
       "pubDate": "Mon, 30 Nov 2026 13:04:00 -0300"
     },
     {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Justiça suspende cobranças de cerca de R$ 1 bilhão em dívidas do Corinthians por 60 dias",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/justica-suspende-cobrancas-dividas-corinthians/",
-      "time": "30/11 · 15:12",
-      "pubDate": "Mon, 30 Nov 2026 15:12:54 +0000"
+      "source": "Bolavip",
+      "color": "#0055A5",
+      "title": "André Ramalho admite possível saída do Corinthians em 2027",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/andre-ramalho-admite-possivel-saida-do-corinthians-em-2027]]>",
+      "time": "30/11 · 14:33",
+      "pubDate": "Mon, 30 Nov 2026 11:33:11 -0300"
+    },
+    {
+      "source": "Bolavip",
+      "color": "#0055A5",
+      "title": "Memphis Depay deixa futuro em aberto no Corinthians e cobra mudanças da nova diretoria",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/memphis-depay-deixa-futuro-em-aberto-no-corinthians-e-cobra-mudancas-da-nova-diretoria]]>",
+      "time": "30/11 · 12:55",
+      "pubDate": "Mon, 30 Nov 2026 09:55:15 -0300"
     },
     {
       "source": "Tudo Timao",
@@ -65,46 +129,6 @@ const LIVE_DATA = {
       "url": "https://www.tudotimao.com.br/noticia/232239/tres-gols-relampago-impoe-show-do-corinthians-sobre-o-gremio",
       "time": "30/11 · 12:45",
       "pubDate": "Mon, 30 Nov 2026 09:45:00 -0300"
-    },
-    {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Seedorf celebra alívio no Corinthians e mira Sul-Americana",
-      "url": "https://www.gazetaesportiva.com/todas-as-noticias/seedorf-celebra-alivio-no-corinthians-e-mira-sul-americana-2/",
-      "time": "30/11 · 12:28",
-      "pubDate": "Mon, 30 Nov 2026 12:28:27 +0000"
-    },
-    {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Corinthians chega à última rodada com o menor risco de rebaixamento; veja as chances de cada time",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-chega-a-ultima-rodada-com-o-menor-risco-de-rebaixamento-veja-as-chances-de-cada-time/",
-      "time": "30/11 · 12:21",
-      "pubDate": "Mon, 30 Nov 2026 12:21:47 +0000"
-    },
-    {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Yuri Alberto cita grupo unido e desabafa sobre luta contra o Z4 do Corinthians: “É a pior fase”",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/yuri-alberto-desabafa-pior-fase-corinthians/",
-      "time": "30/11 · 11:00",
-      "pubDate": "Mon, 30 Nov 2026 11:00:22 +0000"
-    },
-    {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "André Ramalho admite possível adeus ao Corinthians: “Pode ter sido a última partida&#8221;",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/andre-ramalho-admite-possivel-adeus-corinthians/",
-      "time": "30/11 · 10:00",
-      "pubDate": "Mon, 30 Nov 2026 10:00:16 +0000"
-    },
-    {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Entre o Z4 e a Sul-Americana: veja os cenários do Corinthians na última rodada",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-ainda-pode-ser-rebaixado-veja-as-contas-para-a-ultima-rodada/",
-      "time": "30/11 · 09:00",
-      "pubDate": "Mon, 30 Nov 2026 09:00:04 +0000"
     },
     {
       "source": "Tudo Timao",
@@ -123,12 +147,12 @@ const LIVE_DATA = {
       "pubDate": "Mon, 30 Nov 2026 01:09:00 -0300"
     },
     {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "GOL! Corinthians abre 3 x 0 e vai amassando o Grêmio",
-      "url": "https://www.tudotimao.com.br/noticia/232207/gol-corinthians-abre-3-x-0-e-vai-amassando-o-gremio",
-      "time": "29/11 · 22:11",
-      "pubDate": "Sun, 29 Nov 2026 19:11:00 -0300"
+      "source": "Bolavip",
+      "color": "#0055A5",
+      "title": "Seedorf fala em alívio após vitória do Corinthians, mas evita euforia",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/seeford-alivio-vitoria-corinthians-gremio]]>",
+      "time": "30/11 · 01:31",
+      "pubDate": "Sun, 29 Nov 2026 22:31:05 -0300"
     },
     {
       "source": "Bolavip",
@@ -137,14 +161,6 @@ const LIVE_DATA = {
       "url": "<![CDATA[https://br.bolavip.com/corinthians/sergio-janikian-rebaixamento-corinthians]]>",
       "time": "29/11 · 19:54",
       "pubDate": "Sun, 29 Nov 2026 16:54:36 -0300"
-    },
-    {
-      "source": "Bolavip",
-      "color": "#0055A5",
-      "title": "Seedorf decide fazer 2 mudanças na escalação em Corinthians x Grêmio",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/corinthians-gremio-seedorf-depay]]>",
-      "time": "29/11 · 14:53",
-      "pubDate": "Sun, 29 Nov 2026 11:53:28 -0300"
     },
     {
       "source": "Bolavip",
@@ -177,22 +193,6 @@ const LIVE_DATA = {
       "url": "<![CDATA[https://br.bolavip.com/corinthians/corinthians-neto-kaio-cesar]]>",
       "time": "28/11 · 13:12",
       "pubDate": "Sat, 28 Nov 2026 10:12:24 -0300"
-    },
-    {
-      "source": "Bolavip",
-      "color": "#0055A5",
-      "title": "Corinthians está muito perto de fechar por 3 anos com novo patrocinador",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/corinthians-ademicon-patrocinador]]>",
-      "time": "27/11 · 18:36",
-      "pubDate": "Fri, 27 Nov 2026 15:36:57 -0300"
-    },
-    {
-      "source": "Bolavip",
-      "color": "#0055A5",
-      "title": "Ex-Corinthians, Fagner será dispensado pelo Cruzeiro ao final de 2026",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/ex-corinthians-fagner-sera-dispensado-pelo-cruzeiro-ao-final-de-2026]]>",
-      "time": "27/11 · 14:42",
-      "pubDate": "Fri, 27 Nov 2026 11:42:10 -0300"
     }
   ],
   "upcoming": [],
