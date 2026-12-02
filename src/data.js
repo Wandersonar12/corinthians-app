@@ -1,110 +1,142 @@
-// Gerado automaticamente em 01/12/2026, 10:15:00
+// Gerado automaticamente em 02/12/2026, 09:33:23
 const LIVE_DATA = {
-  "updatedAt": "2026-12-01T10:15:00.620Z",
+  "updatedAt": "2026-12-02T09:33:23.585Z",
   "news": [
     {
       "source": "Gazeta Esportiva",
       "color": "#E5820A",
-      "title": "Corinthians pode ter até nove despedidas no elenco diante do Remo",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-pode-ter-ate-nove-despedidas-no-elenco-diante-do-remo/",
-      "time": "01/12 · 10:00",
-      "pubDate": "Tue, 01 Dec 2026 10:00:29 +0000"
+      "title": "Calculadora na mão: o que o Corinthians precisa para fugir do Z4 e ir à Sul-Americana",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-permanencia-serie-a-vaga-sul-americana/",
+      "time": "02/12 · 07:00",
+      "pubDate": "Wed, 02 Dec 2026 07:00:58 +0000"
     },
     {
       "source": "Gazeta Esportiva",
       "color": "#E5820A",
-      "title": "Remo x Corinthians: veja onde assistir ao duelo pela última rodada do Brasileirão",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/remo-x-corinthians-veja-onde-assistir-ao-duelo-pela-ultima-rodada-do-brasileirao/",
-      "time": "01/12 · 09:00",
-      "pubDate": "Tue, 01 Dec 2026 09:00:30 +0000"
+      "title": "Sem Memphis, Corinthians desembarca em Belém para duelo com o Remo",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/sem-memphis-corinthians-desembarca-em-belem-para-duelo-com-o-remo/",
+      "time": "02/12 · 02:33",
+      "pubDate": "Wed, 02 Dec 2026 02:33:28 +0000"
     },
     {
       "source": "Gazeta Esportiva",
       "color": "#E5820A",
-      "title": "Palmeiras amplia série invicta contra o Corinthians no sub-20: “Respeita seu pai”",
-      "url": "https://www.gazetaesportiva.com/times/palmeiras/palmeiras-amplia-serie-invicta-contra-o-corinthians-no-sub-20-respeita-seu-pai/",
-      "time": "01/12 · 02:44",
-      "pubDate": "Tue, 01 Dec 2026 02:44:59 +0000"
-    },
-    {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Bahia valoriza ano do Corinthians sub-20 após vice para o Palmeiras no Paulista",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/bahia-valoriza-campanha-corinthians-vice-paulista-sub-20/",
-      "time": "01/12 · 01:17",
-      "pubDate": "Tue, 01 Dec 2026 01:17:30 +0000"
-    },
-    {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Belé marca, Palmeiras vence Corinthians e conquista o Paulista sub-20",
-      "url": "https://www.gazetaesportiva.com/campeonatos/paulista/palmeiras-x-corinthians-final-volta-paulista-sub-20-30-11-2026/",
-      "time": "01/12 · 00:57",
-      "pubDate": "Tue, 01 Dec 2026 00:57:13 +0000"
+      "title": "Remo x Corinthians pelo Brasileirão: onde assistir, estatísticas, histórico e escalações",
+      "url": "https://www.gazetaesportiva.com/campeonatos/brasileiro-serie-a/remo-corinthians-brasileirao-02-12-2026/",
+      "time": "01/12 · 23:00",
+      "pubDate": "Tue, 01 Dec 2026 23:00:11 +0000"
     },
     {
       "source": "Tudo Timao",
       "color": "#c8a84b",
-      "title": "Everton Ribeiro é oferecido ao Corinthians para 2027",
-      "url": "https://www.tudotimao.com.br/noticia/232277/everton-ribeiro-e-oferecido-ao-corinthians-para-2027",
-      "time": "30/11 · 23:35",
-      "pubDate": "Mon, 30 Nov 2026 20:35:00 -0300"
+      "title": "Corinthians mira Alexandre Mattos para coordenar o futebol em 2027",
+      "url": "https://www.tudotimao.com.br/noticia/232318/corinthians-mira-alexandre-mattos-para-coordenar-o-futebol-em-2027",
+      "time": "01/12 · 22:57",
+      "pubDate": "Tue, 01 Dec 2026 19:57:00 -0300"
     },
     {
       "source": "Gazeta Esportiva",
       "color": "#E5820A",
-      "title": "Corinthians x Bragantino: saiba onde assistir ao duelo pela Copinha Feminina",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-x-bragantino-saiba-onde-assistir-ao-duelo-pela-copinha-feminina/",
-      "time": "30/11 · 23:00",
-      "pubDate": "Mon, 30 Nov 2026 23:00:12 +0000"
+      "title": "Nova gestão do Corinthians não descarta rescisão com Memphis Depay",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-avalia-saida-memphis-depay-2027/",
+      "time": "01/12 · 22:44",
+      "pubDate": "Tue, 01 Dec 2026 22:44:21 +0000"
     },
     {
       "source": "Gazeta Esportiva",
       "color": "#E5820A",
-      "title": "Com possível baixa de Memphis, Corinthians abre preparação para encarar o Remo",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/com-possivel-baixa-de-memphis-corinthians-abre-preparacao-para-encarar-o-remo/",
-      "time": "30/11 · 21:56",
-      "pubDate": "Mon, 30 Nov 2026 21:56:26 +0000"
+      "title": "Corinthians empata com Bragantino e avança como líder na Copinha feminina",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-empata-com-bragantino-e-avanca-como-lider-na-copinha-feminina/",
+      "time": "01/12 · 21:38",
+      "pubDate": "Tue, 01 Dec 2026 21:38:53 +0000"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Corinthians pode ser rebaixado por causa de transfer-bans",
+      "url": "https://www.tudotimao.com.br/noticia/232315/corinthians-pode-ser-rebaixado-por-causa-de-transfer-bans",
+      "time": "01/12 · 21:38",
+      "pubDate": "Tue, 01 Dec 2026 18:38:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Yuri Alberto pode trocar o Corinthians pelo Flamengo? Veja o que disse o empresário",
+      "url": "https://www.tudotimao.com.br/noticia/232313/yuri-alberto-pode-trocar-o-corinthians-pelo-flamengo-veja-o-que-disse-o-empresario",
+      "time": "01/12 · 20:53",
+      "pubDate": "Tue, 01 Dec 2026 17:53:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Corinthians enfrenta processo por transporte de luxo de Memphis e deve R$ 206 mil em serviços",
+      "url": "https://www.tudotimao.com.br/noticia/232305/corinthians-enfrenta-processo-por-transporte-de-luxo-de-memphis-e-deve-r-206-mil-em-servicos",
+      "time": "01/12 · 20:47",
+      "pubDate": "Tue, 01 Dec 2026 17:47:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Briga generalizada na final do Paulista feminino resulta em severas punições a Corinthians e Ferroviária",
+      "url": "https://www.tudotimao.com.br/noticia/232307/briga-generalizada-na-final-do-paulista-feminino-resulta-em-severas-punicoes-a-corinthians-e-ferroviaria",
+      "time": "01/12 · 20:45",
+      "pubDate": "Tue, 01 Dec 2026 17:45:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Corinthians sob pressão: seis novas punições da FIFA complicam situação financeira e elenco",
+      "url": "https://www.tudotimao.com.br/noticia/232310/corinthians-sob-pressao-seis-novas-punicoes-da-fifa-complicam-situacao-financeira-e-elenco",
+      "time": "01/12 · 20:44",
+      "pubDate": "Tue, 01 Dec 2026 17:44:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Pressão financeira: Corinthians acumula oito transfer bans e enfrenta risco de rebaixamento",
+      "url": "https://www.tudotimao.com.br/noticia/232309/pressao-financeira-corinthians-acumula-oito-transfer-bans-e-enfrenta-risco-de-rebaixamento",
+      "time": "01/12 · 20:42",
+      "pubDate": "Tue, 01 Dec 2026 17:42:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Corinthians enfrenta crise financeira com seis novos transfer-bans",
+      "url": "https://www.tudotimao.com.br/noticia/232304/corinthians-enfrenta-crise-financeira-com-seis-novos-transfer-bans",
+      "time": "01/12 · 20:42",
+      "pubDate": "Tue, 01 Dec 2026 17:42:00 -0300"
     },
     {
       "source": "Gazeta Esportiva",
       "color": "#E5820A",
-      "title": "Osmar Stábile recebe Sérgio Janikian para iniciar transição no Corinthians",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/osmar-stabile-recebe-sergio-janikian-para-iniciar-transicao-no-corinthians/",
-      "time": "30/11 · 21:27",
-      "pubDate": "Mon, 30 Nov 2026 21:27:03 +0000"
+      "title": "Corinthians finaliza preparação para encarar o Remo",
+      "url": "https://www.gazetaesportiva.com/todas-as-noticias/corinthians-finaliza-preparacao-para-encarar-o-remo/",
+      "time": "01/12 · 19:37",
+      "pubDate": "Tue, 01 Dec 2026 19:37:32 +0000"
     },
     {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Finanças do Corinthians: Saiba o que muda com a suspensão de R$ 862 milhões em dívidas",
-      "url": "https://www.tudotimao.com.br/noticia/232264/financas-do-corinthians-saiba-o-que-muda-com-a-suspensao-de-r-862-milhoes-em-dividas",
-      "time": "30/11 · 20:06",
-      "pubDate": "Mon, 30 Nov 2026 17:06:00 -0300"
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Corinthians sofre novos transfer bans e corre risco de perder pontos no Brasileirão",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-novos-transfer-bans-risco-perda-pontos/",
+      "time": "01/12 · 18:58",
+      "pubDate": "Tue, 01 Dec 2026 18:58:13 +0000"
     },
     {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Saiba o que o Corinthians precisa contra o Remo na última rodada para escapar de vez e ir à Sul-Americana",
-      "url": "https://www.tudotimao.com.br/noticia/232266/saiba-o-que-o-corinthians-precisa-contra-o-remo-na-ultima-rodada-para-escapar-de-vez-e-ir-a-sul-americana",
-      "time": "30/11 · 20:02",
-      "pubDate": "Mon, 30 Nov 2026 17:02:00 -0300"
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Veja galeria de fotos do treino do Corinthians nesta terça-feira",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/veja-galeria-de-fotos-do-treino-do-corinthians-nesta-terca-feira-27/",
+      "time": "01/12 · 17:04",
+      "pubDate": "Tue, 01 Dec 2026 17:04:49 +0000"
     },
     {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "André Carrillo deve deixar o Corinthians em 2027",
-      "url": "https://www.tudotimao.com.br/noticia/232265/andre-carrillo-deve-deixar-o-corinthians-em-2027",
-      "time": "30/11 · 19:15",
-      "pubDate": "Mon, 30 Nov 2026 16:15:00 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Memphis revela condição para continuar no Corinthians em 2027",
-      "url": "https://www.tudotimao.com.br/noticia/232251/memphis-revela-condicao-para-continuar-no-corinthians-em-2027",
-      "time": "30/11 · 16:04",
-      "pubDate": "Mon, 30 Nov 2026 13:04:00 -0300"
+      "source": "Bolavip",
+      "color": "#0055A5",
+      "title": "Everton Ribeiro é oferecido ao Corinthians, mas negócio é difícil",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/corinthians-everton-ribeiro-mercado]]>",
+      "time": "30/11 · 23:16",
+      "pubDate": "Mon, 30 Nov 2026 20:16:47 -0300"
     },
     {
       "source": "Bolavip",
@@ -121,30 +153,6 @@ const LIVE_DATA = {
       "url": "<![CDATA[https://br.bolavip.com/corinthians/memphis-depay-deixa-futuro-em-aberto-no-corinthians-e-cobra-mudancas-da-nova-diretoria]]>",
       "time": "30/11 · 12:55",
       "pubDate": "Mon, 30 Nov 2026 09:55:15 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Três gols relâmpago impõe show do Corinthians sobre o Grêmio",
-      "url": "https://www.tudotimao.com.br/noticia/232239/tres-gols-relampago-impoe-show-do-corinthians-sobre-o-gremio",
-      "time": "30/11 · 12:45",
-      "pubDate": "Mon, 30 Nov 2026 09:45:00 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Corinthians domina o Grêmio em casa e se aproxima da permanência",
-      "url": "https://www.tudotimao.com.br/noticia/232215/corinthians-domina-o-gremio-em-casa-e-se-aproxima-da-permanencia",
-      "time": "30/11 · 04:10",
-      "pubDate": "Mon, 30 Nov 2026 01:10:00 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Corinthians teme lesão de Memphis em partida contra o Grêmio",
-      "url": "https://www.tudotimao.com.br/noticia/232211/corinthians-teme-lesao-de-memphis-em-partida-contra-o-gremio",
-      "time": "30/11 · 04:09",
-      "pubDate": "Mon, 30 Nov 2026 01:09:00 -0300"
     },
     {
       "source": "Bolavip",
@@ -185,14 +193,6 @@ const LIVE_DATA = {
       "url": "<![CDATA[https://br.bolavip.com/corinthians/corinthians-e-um-clube-racista-andre-negao-justifica-desistencia-das-eleicoes]]>",
       "time": "28/11 · 14:10",
       "pubDate": "Sat, 28 Nov 2026 11:10:08 -0300"
-    },
-    {
-      "source": "Bolavip",
-      "color": "#0055A5",
-      "title": "Corinthians vai comprar Kaio César em definitivo, revela Craque Neto",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/corinthians-neto-kaio-cesar]]>",
-      "time": "28/11 · 13:12",
-      "pubDate": "Sat, 28 Nov 2026 10:12:24 -0300"
     }
   ],
   "upcoming": [],
