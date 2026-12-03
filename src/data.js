@@ -1,198 +1,198 @@
-// Gerado automaticamente em 02/12/2026, 09:33:23
+// Gerado automaticamente em 03/12/2026, 13:56:10
 const LIVE_DATA = {
-  "updatedAt": "2026-12-02T09:33:23.585Z",
+  "updatedAt": "2026-12-03T13:56:10.186Z",
   "news": [
     {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Calculadora na mão: o que o Corinthians precisa para fugir do Z4 e ir à Sul-Americana",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-permanencia-serie-a-vaga-sul-americana/",
-      "time": "02/12 · 07:00",
-      "pubDate": "Wed, 02 Dec 2026 07:00:58 +0000"
-    },
-    {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Sem Memphis, Corinthians desembarca em Belém para duelo com o Remo",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/sem-memphis-corinthians-desembarca-em-belem-para-duelo-com-o-remo/",
-      "time": "02/12 · 02:33",
-      "pubDate": "Wed, 02 Dec 2026 02:33:28 +0000"
-    },
-    {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Remo x Corinthians pelo Brasileirão: onde assistir, estatísticas, histórico e escalações",
-      "url": "https://www.gazetaesportiva.com/campeonatos/brasileiro-serie-a/remo-corinthians-brasileirao-02-12-2026/",
-      "time": "01/12 · 23:00",
-      "pubDate": "Tue, 01 Dec 2026 23:00:11 +0000"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Corinthians mira Alexandre Mattos para coordenar o futebol em 2027",
-      "url": "https://www.tudotimao.com.br/noticia/232318/corinthians-mira-alexandre-mattos-para-coordenar-o-futebol-em-2027",
-      "time": "01/12 · 22:57",
-      "pubDate": "Tue, 01 Dec 2026 19:57:00 -0300"
-    },
-    {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Nova gestão do Corinthians não descarta rescisão com Memphis Depay",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-avalia-saida-memphis-depay-2027/",
-      "time": "01/12 · 22:44",
-      "pubDate": "Tue, 01 Dec 2026 22:44:21 +0000"
-    },
-    {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Corinthians empata com Bragantino e avança como líder na Copinha feminina",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-empata-com-bragantino-e-avanca-como-lider-na-copinha-feminina/",
-      "time": "01/12 · 21:38",
-      "pubDate": "Tue, 01 Dec 2026 21:38:53 +0000"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Corinthians pode ser rebaixado por causa de transfer-bans",
-      "url": "https://www.tudotimao.com.br/noticia/232315/corinthians-pode-ser-rebaixado-por-causa-de-transfer-bans",
-      "time": "01/12 · 21:38",
-      "pubDate": "Tue, 01 Dec 2026 18:38:00 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Yuri Alberto pode trocar o Corinthians pelo Flamengo? Veja o que disse o empresário",
-      "url": "https://www.tudotimao.com.br/noticia/232313/yuri-alberto-pode-trocar-o-corinthians-pelo-flamengo-veja-o-que-disse-o-empresario",
-      "time": "01/12 · 20:53",
-      "pubDate": "Tue, 01 Dec 2026 17:53:00 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Corinthians enfrenta processo por transporte de luxo de Memphis e deve R$ 206 mil em serviços",
-      "url": "https://www.tudotimao.com.br/noticia/232305/corinthians-enfrenta-processo-por-transporte-de-luxo-de-memphis-e-deve-r-206-mil-em-servicos",
-      "time": "01/12 · 20:47",
-      "pubDate": "Tue, 01 Dec 2026 17:47:00 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Briga generalizada na final do Paulista feminino resulta em severas punições a Corinthians e Ferroviária",
-      "url": "https://www.tudotimao.com.br/noticia/232307/briga-generalizada-na-final-do-paulista-feminino-resulta-em-severas-punicoes-a-corinthians-e-ferroviaria",
-      "time": "01/12 · 20:45",
-      "pubDate": "Tue, 01 Dec 2026 17:45:00 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Corinthians sob pressão: seis novas punições da FIFA complicam situação financeira e elenco",
-      "url": "https://www.tudotimao.com.br/noticia/232310/corinthians-sob-pressao-seis-novas-punicoes-da-fifa-complicam-situacao-financeira-e-elenco",
-      "time": "01/12 · 20:44",
-      "pubDate": "Tue, 01 Dec 2026 17:44:00 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Pressão financeira: Corinthians acumula oito transfer bans e enfrenta risco de rebaixamento",
-      "url": "https://www.tudotimao.com.br/noticia/232309/pressao-financeira-corinthians-acumula-oito-transfer-bans-e-enfrenta-risco-de-rebaixamento",
-      "time": "01/12 · 20:42",
-      "pubDate": "Tue, 01 Dec 2026 17:42:00 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Corinthians enfrenta crise financeira com seis novos transfer-bans",
-      "url": "https://www.tudotimao.com.br/noticia/232304/corinthians-enfrenta-crise-financeira-com-seis-novos-transfer-bans",
-      "time": "01/12 · 20:42",
-      "pubDate": "Tue, 01 Dec 2026 17:42:00 -0300"
-    },
-    {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Corinthians finaliza preparação para encarar o Remo",
-      "url": "https://www.gazetaesportiva.com/todas-as-noticias/corinthians-finaliza-preparacao-para-encarar-o-remo/",
-      "time": "01/12 · 19:37",
-      "pubDate": "Tue, 01 Dec 2026 19:37:32 +0000"
-    },
-    {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Corinthians sofre novos transfer bans e corre risco de perder pontos no Brasileirão",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-novos-transfer-bans-risco-perda-pontos/",
-      "time": "01/12 · 18:58",
-      "pubDate": "Tue, 01 Dec 2026 18:58:13 +0000"
-    },
-    {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Veja galeria de fotos do treino do Corinthians nesta terça-feira",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/veja-galeria-de-fotos-do-treino-do-corinthians-nesta-terca-feira-27/",
-      "time": "01/12 · 17:04",
-      "pubDate": "Tue, 01 Dec 2026 17:04:49 +0000"
+      "source": "Bolavip",
+      "color": "#0055A5",
+      "title": "“É um oportunista”; Neto sobe o tom contra Memphis Depay, do Corinthians",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/memphis-depay-neto-corinthians]]>",
+      "time": "03/12 · 13:05",
+      "pubDate": "Thu, 03 Dec 2026 10:05:04 -0300"
     },
     {
       "source": "Bolavip",
       "color": "#0055A5",
-      "title": "Everton Ribeiro é oferecido ao Corinthians, mas negócio é difícil",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/corinthians-everton-ribeiro-mercado]]>",
-      "time": "30/11 · 23:16",
-      "pubDate": "Mon, 30 Nov 2026 20:16:47 -0300"
+      "title": "Seedorf tem influência direta e Corinthians deve receber R$ 19 milhões",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/seedorf-campeonato-brasileiro-corinthians]]>",
+      "time": "03/12 · 12:43",
+      "pubDate": "Thu, 03 Dec 2026 09:43:40 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Hugo Souza cobra mudanças na gestão do Corinthians após vitória",
+      "url": "https://www.tudotimao.com.br/noticia/232397/hugo-souza-cobra-mudancas-na-gestao-do-corinthians-apos-vitoria",
+      "time": "03/12 · 12:20",
+      "pubDate": "Thu, 03 Dec 2026 09:20:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Corinthians enfrenta desmanche iminente com novo presidente",
+      "url": "https://www.tudotimao.com.br/noticia/232400/corinthians-enfrenta-desmanche-iminente-com-novo-presidente",
+      "time": "03/12 · 12:19",
+      "pubDate": "Thu, 03 Dec 2026 09:19:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Seedorf brilha na reta final e leva Corinthians à Sula",
+      "url": "https://www.tudotimao.com.br/noticia/232401/seedorf-brilha-na-reta-final-e-leva-corinthians-a-sula",
+      "time": "03/12 · 11:59",
+      "pubDate": "Thu, 03 Dec 2026 08:59:00 -0300"
     },
     {
       "source": "Bolavip",
       "color": "#0055A5",
-      "title": "André Ramalho admite possível saída do Corinthians em 2027",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/andre-ramalho-admite-possivel-saida-do-corinthians-em-2027]]>",
-      "time": "30/11 · 14:33",
-      "pubDate": "Mon, 30 Nov 2026 11:33:11 -0300"
+      "title": "Hugo Souza faz post oficial com desabafo após vitória do Corinthians",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/hugo-souza-faz-post-oficial-com-desabafo-apos-vitoria-do-corinthians]]>",
+      "time": "03/12 · 11:54",
+      "pubDate": "Thu, 03 Dec 2026 08:54:27 -0300"
+    },
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Análise: Seedorf resgata Corinthians, mas alívio não pode apagar erros de 2026",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-evita-queda-licoes-temporada-2026/",
+      "time": "03/12 · 09:00",
+      "pubDate": "Thu, 03 Dec 2026 09:00:11 +0000"
+    },
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Atuações do Corinthians: Garro e trio de ataque se destacam em vitória sobre o Remo",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/garro-bidu-yuri-kaio-destaques-corinthians-remo/",
+      "time": "03/12 · 08:00",
+      "pubDate": "Thu, 03 Dec 2026 08:00:41 +0000"
+    },
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Corinthians ainda pode ser rebaixado por perda de pontos na Fifa; entenda",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-perda-pontos-fifa-z4-serie-a/",
+      "time": "03/12 · 07:00",
+      "pubDate": "Thu, 03 Dec 2026 07:00:28 +0000"
+    },
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Seedorf exalta comprometimento do elenco do Corinthians: &#8220;O que fica é o caráter&#8221;",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/seedorf-exalta-elenco-projeta-2027-corinthians/",
+      "time": "03/12 · 04:25",
+      "pubDate": "Thu, 03 Dec 2026 04:25:38 +0000"
     },
     {
       "source": "Bolavip",
       "color": "#0055A5",
-      "title": "Memphis Depay deixa futuro em aberto no Corinthians e cobra mudanças da nova diretoria",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/memphis-depay-deixa-futuro-em-aberto-no-corinthians-e-cobra-mudancas-da-nova-diretoria]]>",
-      "time": "30/11 · 12:55",
-      "pubDate": "Mon, 30 Nov 2026 09:55:15 -0300"
+      "title": "Matheus Bidu abre o coração após marcar pelo Corinthians",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/matheus-bidu-emocao-superacao-corinthians]]>",
+      "time": "03/12 · 03:25",
+      "pubDate": "Thu, 03 Dec 2026 00:25:57 -0300"
     },
     {
       "source": "Bolavip",
       "color": "#0055A5",
-      "title": "Seedorf fala em alívio após vitória do Corinthians, mas evita euforia",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/seeford-alivio-vitoria-corinthians-gremio]]>",
-      "time": "30/11 · 01:31",
-      "pubDate": "Sun, 29 Nov 2026 22:31:05 -0300"
+      "title": "Corinthians vence o Remo e garante vaga na Sul-Americana",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/corinthians-vence-o-remo-e-garante-vaga-na-sul-americana]]>",
+      "time": "03/12 · 03:22",
+      "pubDate": "Thu, 03 Dec 2026 00:22:35 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Remo x Corinthians: melhores momentos",
+      "url": "https://www.tudotimao.com.br/noticia/232378/remo-x-corinthians-melhores-momentos",
+      "time": "03/12 · 03:11",
+      "pubDate": "Thu, 03 Dec 2026 00:11:00 -0300"
+    },
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Decisivo, Bidu destaca união do Corinthians após fuga do Z4 e exalta Seedorf",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/matheus-bidu-corinthians-permanencia-serie-a-seedorf/",
+      "time": "03/12 · 02:58",
+      "pubDate": "Thu, 03 Dec 2026 02:58:37 +0000"
+    },
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Remo 0 x 3 Corinthians: assista aos melhores momentos do jogo pelo Brasileiro",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/remo-0-x-3-corinthians-assista-aos-melhores-momentos-do-jogo-pelo-brasileiro/",
+      "time": "03/12 · 02:54",
+      "pubDate": "Thu, 03 Dec 2026 02:54:15 +0000"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Fim de jogo: Corinthians goleia o Remo fora de casa",
+      "url": "https://www.tudotimao.com.br/noticia/232373/fim-de-jogo-corinthians-goleia-o-remo-fora-de-casa",
+      "time": "03/12 · 02:50",
+      "pubDate": "Wed, 02 Dec 2026 23:50:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Gol do Corinthians: Kaio César fecha o caixão",
+      "url": "https://www.tudotimao.com.br/noticia/232372/gol-do-corinthians-kaio-cesar-fecha-o-caixao",
+      "time": "03/12 · 02:35",
+      "pubDate": "Wed, 02 Dec 2026 23:35:00 -0300"
+    },
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Corinthians vence Remo, garante permanência na Série A e vai à Sul-Americana",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-vence-remo-garante-permanencia-na-serie-a-e-vai-a-sul-americana/",
+      "time": "03/12 · 02:34",
+      "pubDate": "Thu, 03 Dec 2026 02:34:36 +0000"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Gol do Corinthians: Yuri Alberto amplia o placar",
+      "url": "https://www.tudotimao.com.br/noticia/232369/gol-do-corinthians-yuri-alberto-amplia-o-placar",
+      "time": "03/12 · 02:26",
+      "pubDate": "Wed, 02 Dec 2026 23:26:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Gol do Corinthians: Matheus Bidu abre o placar pro Timão",
+      "url": "https://www.tudotimao.com.br/noticia/232368/gol-do-corinthians-matheus-bidu-abre-o-placar-pro-timao",
+      "time": "03/12 · 02:17",
+      "pubDate": "Wed, 02 Dec 2026 23:17:00 -0300"
+    },
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Veja galeria de fotos do jogo entre Remo e Corinthians pela última rodada do Brasileirão",
+      "url": "https://www.gazetaesportiva.com/campeonatos/brasileiro-serie-a/veja-galeria-de-fotos-do-jogo-entre-remo-e-corinthians-pela-ultima-rodada-do-brasileirao/",
+      "time": "03/12 · 01:58",
+      "pubDate": "Thu, 03 Dec 2026 01:58:09 +0000"
     },
     {
       "source": "Bolavip",
       "color": "#0055A5",
-      "title": "Janikian não teme rebaixamento e descarta SAF no Corinthians",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/sergio-janikian-rebaixamento-corinthians]]>",
-      "time": "29/11 · 19:54",
-      "pubDate": "Sun, 29 Nov 2026 16:54:36 -0300"
+      "title": "Rodrigo Caetano é o plano A do Corinthians para diretor de futebol",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/corinthians-rodrigo-caetano-prioridade]]>",
+      "time": "02/12 · 23:32",
+      "pubDate": "Wed, 02 Dec 2026 20:32:12 -0300"
     },
     {
       "source": "Bolavip",
       "color": "#0055A5",
-      "title": "Sergio Janikian é eleito presidente do Corinthians até 2029",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/sergio-janikian-eleito-presidente-corinthians]]>",
-      "time": "29/11 · 14:52",
-      "pubDate": "Sun, 29 Nov 2026 11:52:55 -0300"
+      "title": "Júlio César abre o jogo sobre futuro de Kaio César e Seedorf no Corinthians",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/corinthians-julio-cesar-kaio-seedorf]]>",
+      "time": "02/12 · 18:15",
+      "pubDate": "Wed, 02 Dec 2026 15:15:17 -0300"
     },
     {
       "source": "Bolavip",
       "color": "#0055A5",
-      "title": "Seedorf terá força máxima em escalação do Corinthians contra o Grêmio",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/seedorf-tera-forca-maxima-em-escalacao-do-corinthians-contra-o-gremio]]>",
-      "time": "29/11 · 14:05",
-      "pubDate": "Sun, 29 Nov 2026 11:05:02 -0300"
-    },
-    {
-      "source": "Bolavip",
-      "color": "#0055A5",
-      "title": "“Corinthians é um clube racista”; André Negão justifica desistência das eleições",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/corinthians-e-um-clube-racista-andre-negao-justifica-desistencia-das-eleicoes]]>",
-      "time": "28/11 · 14:10",
-      "pubDate": "Sat, 28 Nov 2026 11:10:08 -0300"
+      "title": "Renato Augusto alega acordo familiar e não deve assumir como gerente de futebol do Corinthians",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/corinthians-renato-augusto-gerente]]>",
+      "time": "02/12 · 17:26",
+      "pubDate": "Wed, 02 Dec 2026 14:26:40 -0300"
     }
   ],
   "upcoming": [],
