@@ -1,11 +1,43 @@
-// Gerado automaticamente em 04/12/2026, 19:57:13
+// Gerado automaticamente em 05/12/2026, 03:11:40
 const LIVE_DATA = {
-  "updatedAt": "2026-12-04T19:57:13.123Z",
+  "updatedAt": "2026-12-05T03:11:40.442Z",
   "news": [
     {
       "source": "Gazeta Esportiva",
       "color": "#E5820A",
-      "title": "Hugo Souza comenta pedido de rescisão de Yuri Alberto com o Corinthians: &#8220;não tiro a razão&#8221;",
+      "title": "Corinthians tem segunda maior média de público do Brasileirão; Palmeiras aparece em 12º",
+      "url": "https://www.gazetaesportiva.com/campeonatos/brasileiro-serie-a/corinthians-tem-segunda-maior-media-de-publico-do-brasileirao-palmeiras-aparece-em-12o/",
+      "time": "05/12 · 01:29",
+      "pubDate": "Sat, 05 Dec 2026 01:29:32 +0000"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Ato de Yuri Alberto expõe crise financeira no Corinthians e gera temor por novas rescisões",
+      "url": "https://www.tudotimao.com.br/noticia/232466/ato-de-yuri-alberto-expoe-crise-financeira-no-corinthians-e-gera-temor-por-novas-rescisoes",
+      "time": "04/12 · 23:50",
+      "pubDate": "Fri, 04 Dec 2026 20:50:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Morte de Sócrates e penta do Corinthians: Relembre o histórico 4 de dezembro de 2011 entre luto e título",
+      "url": "https://www.tudotimao.com.br/noticia/232461/morte-de-socrates-e-penta-do-corinthians-relembre-o-historico-4-de-dezembro-de-2011-entre-luto-e-titulo",
+      "time": "04/12 · 20:12",
+      "pubDate": "Fri, 04 Dec 2026 17:12:00 -0300"
+    },
+    {
+      "source": "Bolavip",
+      "color": "#0055A5",
+      "title": "West Ham e Atalanta estão interessados por Yuri Alberto, do Corinthians",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/yuri-alberto-west-ham-atalanta-corinthians]]>",
+      "time": "04/12 · 18:36",
+      "pubDate": "Fri, 04 Dec 2026 15:36:22 -0300"
+    },
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Hugo Souza comenta pedido de rescisão de Yuri Alberto com o Corinthians: &#8220;Não tiro a razão&#8221;",
       "url": "https://www.gazetaesportiva.com/times/corinthians/hugo-souza-defende-yuri-alberto-e-descarta-rescisao-corinthians/",
       "time": "04/12 · 18:34",
       "pubDate": "Fri, 04 Dec 2026 18:34:20 +0000"
@@ -19,12 +51,44 @@ const LIVE_DATA = {
       "pubDate": "Fri, 04 Dec 2026 17:22:30 +0000"
     },
     {
+      "source": "Bolavip",
+      "color": "#0055A5",
+      "title": "Corinthians fez oferta formal por Matías Fernández, do Independiente Rivadavia",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/matias-fernandez-independiente-rivadavia-corinthians]]>",
+      "time": "04/12 · 17:11",
+      "pubDate": "Fri, 04 Dec 2026 14:11:26 -0300"
+    },
+    {
+      "source": "Bolavip",
+      "color": "#0055A5",
+      "title": "Yuri Alberto pede rescisão na Justiça para sair do Corinthians",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/yuri-alberto-rescisao-corinthians]]>",
+      "time": "04/12 · 14:32",
+      "pubDate": "Fri, 04 Dec 2026 11:32:56 -0300"
+    },
+    {
       "source": "Tudo Timao",
       "color": "#c8a84b",
       "title": "Gustavo Henrique lidera ranking de passes do Corinthians em 2026",
       "url": "https://www.tudotimao.com.br/noticia/232450/gustavo-henrique-lidera-ranking-de-passes-do-corinthians-em-2026",
       "time": "04/12 · 14:29",
       "pubDate": "Fri, 04 Dec 2026 11:29:00 -0300"
+    },
+    {
+      "source": "Bolavip",
+      "color": "#0055A5",
+      "title": "Corinthians quer vender Yuri Alberto e prioriza quitação de atrasados",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/corinthians-vender-yuri-alberto]]>",
+      "time": "04/12 · 12:26",
+      "pubDate": "Fri, 04 Dec 2026 09:26:35 -0300"
+    },
+    {
+      "source": "Bolavip",
+      "color": "#0055A5",
+      "title": "Renê Sousa admite que esteve muito perto de jogar pelo Corinthians",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/rene-sousa-corinthians]]>",
+      "time": "04/12 · 11:54",
+      "pubDate": "Fri, 04 Dec 2026 08:54:08 -0300"
     },
     {
       "source": "Tudo Timao",
@@ -67,14 +131,6 @@ const LIVE_DATA = {
       "pubDate": "Fri, 04 Dec 2026 00:53:33 +0000"
     },
     {
-      "source": "Bolavip",
-      "color": "#0055A5",
-      "title": "Yuri Alberto pede rescisão na Justiça para sair do Corinthians",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/yuri-alberto-rescisao-corinthians]]>",
-      "time": "04/12 · 00:34",
-      "pubDate": "Thu, 03 Dec 2026 21:34:01 -0300"
-    },
-    {
       "source": "Gazeta Esportiva",
       "color": "#E5820A",
       "title": "Janikian visita CT do Corinthians, conversa com Seedorf e é apresentado ao elenco",
@@ -107,36 +163,12 @@ const LIVE_DATA = {
       "pubDate": "Thu, 03 Dec 2026 19:28:00 -0300"
     },
     {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Yuri Alberto aciona Justiça para rescindir contrato com o Corinthians; saiba detalhes",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/yuri-alberto-aciona-justica-para-rescindir-contrato-com-o-corinthians-saiba-detalhes/",
-      "time": "03/12 · 22:09",
-      "pubDate": "Thu, 03 Dec 2026 22:09:33 +0000"
-    },
-    {
       "source": "Tudo Timao",
       "color": "#c8a84b",
       "title": "Yuri Alberto entra na Justiça do Trabalho pedindo rescisão do Corinthians",
       "url": "https://www.tudotimao.com.br/noticia/232420/yuri-alberto-entra-na-justica-do-trabalho-pedindo-rescisao-do-corinthians",
       "time": "03/12 · 21:39",
       "pubDate": "Thu, 03 Dec 2026 18:39:00 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Corinthians almeja a contratação de dirigente que está em rival",
-      "url": "https://www.tudotimao.com.br/noticia/232418/corinthians-almeja-a-contratacao-de-dirigente-que-esta-em-rival",
-      "time": "03/12 · 20:56",
-      "pubDate": "Thu, 03 Dec 2026 17:56:00 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Rodrigo Garro lidera ranking de disciplina no Corinthians",
-      "url": "https://www.tudotimao.com.br/noticia/232413/rodrigo-garro-lidera-ranking-de-disciplina-no-corinthians",
-      "time": "03/12 · 19:27",
-      "pubDate": "Thu, 03 Dec 2026 16:27:00 -0300"
     },
     {
       "source": "Bolavip",
@@ -161,38 +193,6 @@ const LIVE_DATA = {
       "url": "<![CDATA[https://br.bolavip.com/corinthians/palhinha-corinthians]]>",
       "time": "03/12 · 14:51",
       "pubDate": "Thu, 03 Dec 2026 11:51:11 -0300"
-    },
-    {
-      "source": "Bolavip",
-      "color": "#0055A5",
-      "title": "“Cinco meses de salários atrasados”; Raniele desabafa pós-jogo no Corinthians",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/raniele-corinthians]]>",
-      "time": "03/12 · 14:12",
-      "pubDate": "Thu, 03 Dec 2026 11:12:46 -0300"
-    },
-    {
-      "source": "Bolavip",
-      "color": "#0055A5",
-      "title": "“É um oportunista”; Neto sobe o tom contra Memphis Depay, do Corinthians",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/memphis-depay-neto-corinthians]]>",
-      "time": "03/12 · 13:05",
-      "pubDate": "Thu, 03 Dec 2026 10:05:04 -0300"
-    },
-    {
-      "source": "Bolavip",
-      "color": "#0055A5",
-      "title": "Seedorf tem influência direta e Corinthians deve receber R$ 19 milhões",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/seedorf-campeonato-brasileiro-corinthians]]>",
-      "time": "03/12 · 12:43",
-      "pubDate": "Thu, 03 Dec 2026 09:43:40 -0300"
-    },
-    {
-      "source": "Bolavip",
-      "color": "#0055A5",
-      "title": "Hugo Souza faz post oficial com desabafo após vitória do Corinthians",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/hugo-souza-faz-post-oficial-com-desabafo-apos-vitoria-do-corinthians]]>",
-      "time": "03/12 · 11:54",
-      "pubDate": "Thu, 03 Dec 2026 08:54:27 -0300"
     }
   ],
   "upcoming": [],
