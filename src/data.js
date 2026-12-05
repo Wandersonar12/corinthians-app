@@ -1,7 +1,87 @@
-// Gerado automaticamente em 05/12/2026, 03:11:40
+// Gerado automaticamente em 05/12/2026, 16:39:13
 const LIVE_DATA = {
-  "updatedAt": "2026-12-05T03:11:40.442Z",
+  "updatedAt": "2026-12-05T16:39:13.075Z",
   "news": [
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Corinthians perde para o Santos na final da Copa Paulista Feminina",
+      "url": "https://www.tudotimao.com.br/noticia/232480/corinthians-perde-para-o-santos-na-final-da-copa-paulista-feminina",
+      "time": "05/12 · 15:20",
+      "pubDate": "Sat, 05 Dec 2026 12:20:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Corinthians avalia proposta milionária do Napoli por André",
+      "url": "https://www.tudotimao.com.br/noticia/232478/corinthians-avalia-proposta-milionaria-do-napoli-por-andre",
+      "time": "05/12 · 14:40",
+      "pubDate": "Sat, 05 Dec 2026 11:40:00 -0300"
+    },
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Elenco do Corinthians faz avaliações físicas de olho em 2027",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/elenco-do-corinthians-faz-avaliacoes-fisicas-de-olho-em-2027/",
+      "time": "05/12 · 14:17",
+      "pubDate": "Sat, 05 Dec 2026 14:17:38 +0000"
+    },
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Corinthians encerra temporada com vitória no Pará; veja bastidores",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-encerra-temporada-com-vitoria-no-para-veja-bastidores/",
+      "time": "05/12 · 13:44",
+      "pubDate": "Sat, 05 Dec 2026 13:44:43 +0000"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Corinthians foca na reestruturação do elenco para 2027",
+      "url": "https://www.tudotimao.com.br/noticia/232476/corinthians-foca-na-reestruturacao-do-elenco-para-2027",
+      "time": "05/12 · 13:34",
+      "pubDate": "Sat, 05 Dec 2026 10:34:00 -0300"
+    },
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Corinthians recebe proposta milionária do Napoli pelo volante André",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-proposta-napoli-andre-volante-15-milhoes-euros/",
+      "time": "05/12 · 13:20",
+      "pubDate": "Sat, 05 Dec 2026 13:20:49 +0000"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Vic Albuquerque se despede do Corinthians na Copa Paulista",
+      "url": "https://www.tudotimao.com.br/noticia/232468/vic-albuquerque-se-despede-do-corinthians-na-copa-paulista",
+      "time": "05/12 · 12:02",
+      "pubDate": "Sat, 05 Dec 2026 09:02:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Titular do Corinthians, Gustavo Henrique atrai interesse de clubes dos EUA, da Rússia e do Oriente Médio",
+      "url": "https://www.tudotimao.com.br/noticia/232473/titular-do-corinthians-gustavo-henrique-atrai-interesse-de-clubes-dos-eua-da-russia-e-do-oriente-medio",
+      "time": "05/12 · 11:55",
+      "pubDate": "Sat, 05 Dec 2026 08:55:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Caso Yuri Alberto aperta o Corinthians: clube tenta levantar dinheiro antes da audiência",
+      "url": "https://www.tudotimao.com.br/noticia/232467/caso-yuri-alberto-aperta-o-corinthians-clube-tenta-levantar-dinheiro-antes-da-audiencia",
+      "time": "05/12 · 11:52",
+      "pubDate": "Sat, 05 Dec 2026 08:52:00 -0300"
+    },
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Vágner Love presta apoio e relembra parceria com Tite no Corinthians",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/vagner-love-defende-tite-apos-rebaixamento-botafogo/",
+      "time": "05/12 · 10:00",
+      "pubDate": "Sat, 05 Dec 2026 10:00:51 +0000"
+    },
     {
       "source": "Gazeta Esportiva",
       "color": "#E5820A",
@@ -19,20 +99,20 @@ const LIVE_DATA = {
       "pubDate": "Fri, 04 Dec 2026 20:50:00 -0300"
     },
     {
+      "source": "Bolavip",
+      "color": "#0055A5",
+      "title": "West Ham e Atalanta estão interessados por Yuri Alberto, do Corinthians",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/yuri-alberto-west-ham-atalanta-corinthians]]>",
+      "time": "04/12 · 22:09",
+      "pubDate": "Fri, 04 Dec 2026 19:09:54 -0300"
+    },
+    {
       "source": "Tudo Timao",
       "color": "#c8a84b",
       "title": "Morte de Sócrates e penta do Corinthians: Relembre o histórico 4 de dezembro de 2011 entre luto e título",
       "url": "https://www.tudotimao.com.br/noticia/232461/morte-de-socrates-e-penta-do-corinthians-relembre-o-historico-4-de-dezembro-de-2011-entre-luto-e-titulo",
       "time": "04/12 · 20:12",
       "pubDate": "Fri, 04 Dec 2026 17:12:00 -0300"
-    },
-    {
-      "source": "Bolavip",
-      "color": "#0055A5",
-      "title": "West Ham e Atalanta estão interessados por Yuri Alberto, do Corinthians",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/yuri-alberto-west-ham-atalanta-corinthians]]>",
-      "time": "04/12 · 18:36",
-      "pubDate": "Fri, 04 Dec 2026 15:36:22 -0300"
     },
     {
       "source": "Gazeta Esportiva",
@@ -67,14 +147,6 @@ const LIVE_DATA = {
       "pubDate": "Fri, 04 Dec 2026 11:32:56 -0300"
     },
     {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Gustavo Henrique lidera ranking de passes do Corinthians em 2026",
-      "url": "https://www.tudotimao.com.br/noticia/232450/gustavo-henrique-lidera-ranking-de-passes-do-corinthians-em-2026",
-      "time": "04/12 · 14:29",
-      "pubDate": "Fri, 04 Dec 2026 11:29:00 -0300"
-    },
-    {
       "source": "Bolavip",
       "color": "#0055A5",
       "title": "Corinthians quer vender Yuri Alberto e prioriza quitação de atrasados",
@@ -91,84 +163,12 @@ const LIVE_DATA = {
       "pubDate": "Fri, 04 Dec 2026 08:54:08 -0300"
     },
     {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Corinthians precisa quitar transfer ou pode perder pontos e rebaixar",
-      "url": "https://www.tudotimao.com.br/noticia/232447/corinthians-precisa-quitar-transfer-ou-pode-perder-pontos-e-rebaixar",
-      "time": "04/12 · 11:45",
-      "pubDate": "Fri, 04 Dec 2026 08:45:00 -0300"
-    },
-    {
       "source": "Gazeta Esportiva",
       "color": "#E5820A",
       "title": "15 anos da morte de Sócrates: relembre gols do &#8216;Magrão&#8217; com a camisa do Corinthians",
       "url": "https://www.gazetaesportiva.com/times/corinthians/15-anos-da-morte-de-socrates-relembre-gols-do-magrao-com-a-camisa-do-corinthians/",
       "time": "04/12 · 11:01",
       "pubDate": "Fri, 04 Dec 2026 11:01:44 +0000"
-    },
-    {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Com futuro incerto, Yuri Alberto registra pior média de gols pelo Corinthians",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/com-futuro-incerto-yuri-alberto-registra-pior-media-de-gols-pelo-corinthians/",
-      "time": "04/12 · 10:00",
-      "pubDate": "Fri, 04 Dec 2026 10:00:39 +0000"
-    },
-    {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Stabile comenta risco de perda de pontos do Corinthians por dívidas: &#8220;A situação é pagar&#8221;",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/stabile-comenta-risco-de-perda-de-pontos-do-corinthians-por-dividas-a-situacao-e-pagar/",
-      "time": "04/12 · 09:00",
-      "pubDate": "Fri, 04 Dec 2026 09:00:22 +0000"
-    },
-    {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Stabile confirma audiência com Yuri Alberto e revela planos do Corinthians por Kaio César",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/stabile-confirma-audiencia-com-yuri-alberto-e-revela-planos-do-corinthians-por-kaio-cesar/",
-      "time": "04/12 · 00:53",
-      "pubDate": "Fri, 04 Dec 2026 00:53:33 +0000"
-    },
-    {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Janikian visita CT do Corinthians, conversa com Seedorf e é apresentado ao elenco",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/janikian-visita-ct-do-corinthians-conversa-com-seedorf-e-e-apresentado-ao-elenco/",
-      "time": "03/12 · 23:51",
-      "pubDate": "Thu, 03 Dec 2026 23:51:41 +0000"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Premiação do Corinthians: 12º lugar no Brasileirão rende cerca de R$ 19 milhões e vaga na Sul-Americana",
-      "url": "https://www.tudotimao.com.br/noticia/232429/premiacao-do-corinthians-12-lugar-no-brasileirao-rende-cerca-de-r-19-milhoes-e-vaga-na-sul-americana",
-      "time": "03/12 · 23:20",
-      "pubDate": "Thu, 03 Dec 2026 20:20:00 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Dirigente do Corinthians pode ser suspenso por 90 dias",
-      "url": "https://www.tudotimao.com.br/noticia/232428/dirigente-do-corinthians-pode-ser-suspenso-por-90-dias",
-      "time": "03/12 · 23:06",
-      "pubDate": "Thu, 03 Dec 2026 20:06:00 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Jogadores do Corinthians gritam \"salário\" no vestiário após vitória sobre o Remo",
-      "url": "https://www.tudotimao.com.br/noticia/232423/jogadores-do-corinthians-gritam-salario-no-vestiario-apos-vitoria-sobre-o-remo",
-      "time": "03/12 · 22:28",
-      "pubDate": "Thu, 03 Dec 2026 19:28:00 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Yuri Alberto entra na Justiça do Trabalho pedindo rescisão do Corinthians",
-      "url": "https://www.tudotimao.com.br/noticia/232420/yuri-alberto-entra-na-justica-do-trabalho-pedindo-rescisao-do-corinthians",
-      "time": "03/12 · 21:39",
-      "pubDate": "Thu, 03 Dec 2026 18:39:00 -0300"
     },
     {
       "source": "Bolavip",
