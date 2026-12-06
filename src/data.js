@@ -1,7 +1,55 @@
-// Gerado automaticamente em 05/12/2026, 23:31:11
+// Gerado automaticamente em 06/12/2026, 16:39:44
 const LIVE_DATA = {
-  "updatedAt": "2026-12-05T23:31:11.686Z",
+  "updatedAt": "2026-12-06T16:39:44.963Z",
   "news": [
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Elenco do Corinthians ameaça não se reapresentar sem pagamento de dívidas",
+      "url": "https://www.tudotimao.com.br/noticia/232504/elenco-do-corinthians-ameaca-nao-se-reapresentar-sem-pagamento-de-dividas",
+      "time": "06/12 · 16:23",
+      "pubDate": "Sun, 06 Dec 2026 13:23:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Reestruturação e saídas ameaçam a temporada de 2027 do Corinthians",
+      "url": "https://www.tudotimao.com.br/noticia/232502/reestruturacao-e-saidas-ameacam-a-temporada-de-2027-do-corinthians",
+      "time": "06/12 · 14:41",
+      "pubDate": "Sun, 06 Dec 2026 11:41:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Corinthians pode perder seus dois maiores artilheiros de 2026. Quem fica?",
+      "url": "https://www.tudotimao.com.br/noticia/232500/corinthians-pode-perder-seus-dois-maiores-artilheiros-de-2026-quem-fica",
+      "time": "06/12 · 13:06",
+      "pubDate": "Sun, 06 Dec 2026 10:06:00 -0300"
+    },
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Ídolo do Corinthians, Basílio valoriza trabalho de Seedorf e acredita em recuperação de Memphis",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/basilio-elogia-seedorf-corinthians-e-aposta-recuperacao-memphis-depay/",
+      "time": "06/12 · 10:00",
+      "pubDate": "Sun, 06 Dec 2026 10:00:08 +0000"
+    },
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Corinthians perde para o Fluminense nos pênaltis e é eliminado da Copinha feminina",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-perde-para-o-fluminense-nos-penaltis-e-e-eliminado-da-copinha-feminina/",
+      "time": "06/12 · 00:27",
+      "pubDate": "Sun, 06 Dec 2026 00:27:06 +0000"
+    },
+    {
+      "source": "Bolavip",
+      "color": "#0055A5",
+      "title": "Corinthians recebe proposta de R$ 92 milhões do Napoli por André",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/andre-napoli-corinthians-mercado]]>",
+      "time": "05/12 · 17:54",
+      "pubDate": "Sat, 05 Dec 2026 14:54:28 -0300"
+    },
     {
       "source": "Tudo Timao",
       "color": "#c8a84b",
@@ -9,14 +57,6 @@ const LIVE_DATA = {
       "url": "https://www.tudotimao.com.br/noticia/232479/corinthians-acumula-117-milhoes-de-euros-em-ativos",
       "time": "05/12 · 16:44",
       "pubDate": "Sat, 05 Dec 2026 13:44:00 -0300"
-    },
-    {
-      "source": "Bolavip",
-      "color": "#0055A5",
-      "title": "Corinthians recebe proposta de R$ 92 milhões do Napoli por André",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/andre-napoli-corinthians-mercado]]>",
-      "time": "05/12 · 16:29",
-      "pubDate": "Sat, 05 Dec 2026 13:29:51 -0300"
     },
     {
       "source": "Tudo Timao",
@@ -93,26 +133,10 @@ const LIVE_DATA = {
     {
       "source": "Tudo Timao",
       "color": "#c8a84b",
-      "title": "Vic Albuquerque se despede do Corinthians na Copa Paulista",
-      "url": "https://www.tudotimao.com.br/noticia/232468/vic-albuquerque-se-despede-do-corinthians-na-copa-paulista",
-      "time": "05/12 · 12:02",
-      "pubDate": "Sat, 05 Dec 2026 09:02:00 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
       "title": "Titular do Corinthians, Gustavo Henrique atrai interesse de clubes dos EUA, da Rússia e do Oriente Médio",
       "url": "https://www.tudotimao.com.br/noticia/232473/titular-do-corinthians-gustavo-henrique-atrai-interesse-de-clubes-dos-eua-da-russia-e-do-oriente-medio",
       "time": "05/12 · 11:55",
       "pubDate": "Sat, 05 Dec 2026 08:55:00 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Caso Yuri Alberto aperta o Corinthians: clube tenta levantar dinheiro antes da audiência",
-      "url": "https://www.tudotimao.com.br/noticia/232467/caso-yuri-alberto-aperta-o-corinthians-clube-tenta-levantar-dinheiro-antes-da-audiencia",
-      "time": "05/12 · 11:52",
-      "pubDate": "Sat, 05 Dec 2026 08:52:00 -0300"
     },
     {
       "source": "Gazeta Esportiva",
@@ -131,14 +155,6 @@ const LIVE_DATA = {
       "pubDate": "Sat, 05 Dec 2026 01:29:32 +0000"
     },
     {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Ato de Yuri Alberto expõe crise financeira no Corinthians e gera temor por novas rescisões",
-      "url": "https://www.tudotimao.com.br/noticia/232466/ato-de-yuri-alberto-expoe-crise-financeira-no-corinthians-e-gera-temor-por-novas-rescisoes",
-      "time": "04/12 · 23:50",
-      "pubDate": "Fri, 04 Dec 2026 20:50:00 -0300"
-    },
-    {
       "source": "Bolavip",
       "color": "#0055A5",
       "title": "West Ham e Atalanta estão interessados por Yuri Alberto, do Corinthians",
@@ -153,14 +169,6 @@ const LIVE_DATA = {
       "url": "https://www.gazetaesportiva.com/times/corinthians/hugo-souza-defende-yuri-alberto-e-descarta-rescisao-corinthians/",
       "time": "04/12 · 18:34",
       "pubDate": "Fri, 04 Dec 2026 18:34:20 +0000"
-    },
-    {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Seedorf nega interesse em deixar o Corinthians e defende Yuri Alberto",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/seedorf-quer-ficar-corinthians-2027-defende-yuri-alberto/",
-      "time": "04/12 · 17:22",
-      "pubDate": "Fri, 04 Dec 2026 17:22:30 +0000"
     },
     {
       "source": "Bolavip",
@@ -185,14 +193,6 @@ const LIVE_DATA = {
       "url": "<![CDATA[https://br.bolavip.com/corinthians/rene-sousa-corinthians]]>",
       "time": "04/12 · 11:54",
       "pubDate": "Fri, 04 Dec 2026 08:54:08 -0300"
-    },
-    {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "15 anos da morte de Sócrates: relembre gols do &#8216;Magrão&#8217; com a camisa do Corinthians",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/15-anos-da-morte-de-socrates-relembre-gols-do-magrao-com-a-camisa-do-corinthians/",
-      "time": "04/12 · 11:01",
-      "pubDate": "Fri, 04 Dec 2026 11:01:44 +0000"
     }
   ],
   "upcoming": [],
