@@ -1,7 +1,23 @@
-// Gerado automaticamente em 06/12/2026, 16:39:44
+// Gerado automaticamente em 06/12/2026, 23:41:15
 const LIVE_DATA = {
-  "updatedAt": "2026-12-06T16:39:44.963Z",
+  "updatedAt": "2026-12-06T23:41:15.594Z",
   "news": [
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Presidente eleito do Corinthians, Janikian garante Seedor e Julio Cesar para 2027",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/sergio-janikian-mantem-seedorf-julio-cesar-corinthians-2027/",
+      "time": "06/12 · 23:17",
+      "pubDate": "Sun, 06 Dec 2026 23:17:04 +0000"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Yuri Alberto busca rescisão contratual e gera incerteza financeira no Corinthians",
+      "url": "https://www.tudotimao.com.br/noticia/232510/yuri-alberto-busca-rescisao-contratual-e-gera-incerteza-financeira-no-corinthians",
+      "time": "06/12 · 22:59",
+      "pubDate": "Sun, 06 Dec 2026 19:59:00 -0300"
+    },
     {
       "source": "Tudo Timao",
       "color": "#c8a84b",
@@ -131,14 +147,6 @@ const LIVE_DATA = {
       "pubDate": "Sat, 05 Dec 2026 09:27:08 -0300"
     },
     {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Titular do Corinthians, Gustavo Henrique atrai interesse de clubes dos EUA, da Rússia e do Oriente Médio",
-      "url": "https://www.tudotimao.com.br/noticia/232473/titular-do-corinthians-gustavo-henrique-atrai-interesse-de-clubes-dos-eua-da-russia-e-do-oriente-medio",
-      "time": "05/12 · 11:55",
-      "pubDate": "Sat, 05 Dec 2026 08:55:00 -0300"
-    },
-    {
       "source": "Gazeta Esportiva",
       "color": "#E5820A",
       "title": "Vágner Love presta apoio e relembra parceria com Tite no Corinthians",
@@ -161,14 +169,6 @@ const LIVE_DATA = {
       "url": "<![CDATA[https://br.bolavip.com/corinthians/yuri-alberto-west-ham-atalanta-corinthians]]>",
       "time": "04/12 · 22:09",
       "pubDate": "Fri, 04 Dec 2026 19:09:54 -0300"
-    },
-    {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Hugo Souza comenta pedido de rescisão de Yuri Alberto com o Corinthians: &#8220;Não tiro a razão&#8221;",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/hugo-souza-defende-yuri-alberto-e-descarta-rescisao-corinthians/",
-      "time": "04/12 · 18:34",
-      "pubDate": "Fri, 04 Dec 2026 18:34:20 +0000"
     },
     {
       "source": "Bolavip",
