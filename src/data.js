@@ -1,7 +1,87 @@
-// Gerado automaticamente em 08/12/2026, 07:20:13
+// Gerado automaticamente em 08/12/2026, 19:51:21
 const LIVE_DATA = {
-  "updatedAt": "2026-12-08T07:20:13.845Z",
+  "updatedAt": "2026-12-08T19:51:21.410Z",
   "news": [
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Corinthians avança nas negociações com o Napoli pela venda de André",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-napoli-negociacao-venda-andre-124-milhoes/",
+      "time": "08/12 · 19:25",
+      "pubDate": "Tue, 08 Dec 2026 19:25:19 +0000"
+    },
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Kaio César desperta interesse do Vasco, mas prioriza permanência no Corinthians",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/vasco-kaio-cesar-corinthians-permanencia-al-hilal/",
+      "time": "08/12 · 18:11",
+      "pubDate": "Tue, 08 Dec 2026 18:11:28 +0000"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Déficit do Corinthians chega a R$ 392 milhões, mais que o triplo do previsto",
+      "url": "https://www.tudotimao.com.br/noticia/232558/deficit-do-corinthians-chega-a-r-392-milhoes-mais-que-o-triplo-do-previsto",
+      "time": "08/12 · 15:09",
+      "pubDate": "Tue, 08 Dec 2026 12:09:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Janikian anuncia aporte para enfrentar transfer bans e atrasos no Corinthians",
+      "url": "https://www.tudotimao.com.br/noticia/232563/janikian-anuncia-aporte-para-enfrentar-transfer-bans-e-atrasos-no-corinthians",
+      "time": "08/12 · 15:04",
+      "pubDate": "Tue, 08 Dec 2026 12:04:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Garro escreve à Fiel e cobra mudanças no Corinthians: “Que cada um” coloque o clube em primeiro lugar",
+      "url": "https://www.tudotimao.com.br/noticia/232565/garro-escreve-a-fiel-e-cobra-mudancas-no-corinthians-que-cada-um-coloque-o-clube-em-primeiro-lugar",
+      "time": "08/12 · 15:02",
+      "pubDate": "Tue, 08 Dec 2026 12:02:00 -0300"
+    },
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Garro faz desabafo sobre ano do Corinthians e manda recado à diretoria",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/garro-desabafa-temporada-corinthians-cobra-responsabilidade/",
+      "time": "08/12 · 12:49",
+      "pubDate": "Tue, 08 Dec 2026 12:49:28 +0000"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Corinthians prevê vender R$ 325 milhões em jogadores para fechar 2027 no azul",
+      "url": "https://www.tudotimao.com.br/noticia/232546/corinthians-preve-vender-r-325-milhoes-em-jogadores-para-fechar-2027-no-azul",
+      "time": "08/12 · 11:28",
+      "pubDate": "Tue, 08 Dec 2026 08:28:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Quem fica no Corinthians? Atrasos e contratos no fim pressionam a diretoria",
+      "url": "https://www.tudotimao.com.br/noticia/232552/quem-fica-no-corinthians-atrasos-e-contratos-no-fim-pressionam-a-diretoria",
+      "time": "08/12 · 11:26",
+      "pubDate": "Tue, 08 Dec 2026 08:26:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Corinthians aposta em Rodrigo Caetano para reestruturação e busca por títulos em 2027",
+      "url": "https://www.tudotimao.com.br/noticia/232538/corinthians-aposta-em-rodrigo-caetano-para-reestruturacao-e-busca-por-titulos-em-2027",
+      "time": "08/12 · 11:22",
+      "pubDate": "Tue, 08 Dec 2026 08:22:00 -0300"
+    },
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Com futuro incerto, Kaio Cesar termina 2026 como vice-artilheiro do Corinthians",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/kaio-cesar-vice-artilheiro-corinthians-futuro-incerto/",
+      "time": "08/12 · 10:00",
+      "pubDate": "Tue, 08 Dec 2026 10:00:50 +0000"
+    },
     {
       "source": "Gazeta Esportiva",
       "color": "#E5820A",
@@ -9,6 +89,14 @@ const LIVE_DATA = {
       "url": "https://www.gazetaesportiva.com/times/palmeiras/com-flamengo-na-ponta-palmeiras-ultrapassa-corinthians-no-ranking-da-cbf/",
       "time": "08/12 · 01:09",
       "pubDate": "Tue, 08 Dec 2026 01:09:36 +0000"
+    },
+    {
+      "source": "Bolavip",
+      "color": "#0055A5",
+      "title": "Corinthians acerta com ex-jogador Ricardinho como dirigente",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/ricardinho-corinthians-novo-diretor]]>",
+      "time": "08/12 · 01:08",
+      "pubDate": "Mon, 07 Dec 2026 22:08:20 -0300"
     },
     {
       "source": "Gazeta Esportiva",
@@ -43,92 +131,12 @@ const LIVE_DATA = {
       "pubDate": "Mon, 07 Dec 2026 22:34:47 +0000"
     },
     {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Corinthians receberá quantia milionária da FIFA; entenda",
-      "url": "https://www.tudotimao.com.br/noticia/232531/corinthians-recebera-quantia-milionaria-da-fifa-entenda",
-      "time": "07/12 · 22:20",
-      "pubDate": "Mon, 07 Dec 2026 19:20:00 -0300"
-    },
-    {
       "source": "Gazeta Esportiva",
       "color": "#E5820A",
       "title": "Corinthians espera contraproposta do Olympiacos por André e Napoli segue como favorito",
       "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-espera-contraproposta-olympiacos-andre-napoli/",
       "time": "07/12 · 22:19",
       "pubDate": "Mon, 07 Dec 2026 22:19:42 +0000"
-    },
-    {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Procuradoria mantém arquivamento de inquérito sobre suspeita de milícia digital no Corinthians",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/mp-sp-mantem-arquivamento-investigacao-milicia-digital-corinthians/",
-      "time": "07/12 · 21:04",
-      "pubDate": "Mon, 07 Dec 2026 21:04:15 +0000"
-    },
-    {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Corinthians monitora Rodrigo Caetano para o cargo de executivo de futebol",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-monitora-rodrigo-caetano-para-o-cargo-de-executivo-de-futebol/",
-      "time": "07/12 · 20:56",
-      "pubDate": "Mon, 07 Dec 2026 20:56:34 +0000"
-    },
-    {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Corinthians volta a atrasar salários e aumenta dívida com elenco",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-paga-13-salario-mas-segue-com-salarios-atrasados/",
-      "time": "07/12 · 20:40",
-      "pubDate": "Mon, 07 Dec 2026 20:40:51 +0000"
-    },
-    {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Lino explica negociação frustrada com o Corinthians: &#8220;O que começa errado, não vai dar certo&#8221;",
-      "url": "https://www.gazetaesportiva.com/times/flamengo/samuel-lino-explica-negociacao-frustrada-corinthians/",
-      "time": "07/12 · 19:39",
-      "pubDate": "Mon, 07 Dec 2026 19:39:39 +0000"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "De saída: Matheus Donelli assina com clube árabe e deixa o Corinthians",
-      "url": "https://www.tudotimao.com.br/noticia/232526/de-saida-matheus-donelli-assina-com-clube-arabe-e-deixa-o-corinthians",
-      "time": "07/12 · 19:09",
-      "pubDate": "Mon, 07 Dec 2026 16:09:00 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Corinthians fatura R$ 57 milhões em premiações, mas enfrenta crise financeira e greves iminentes",
-      "url": "https://www.tudotimao.com.br/noticia/232520/corinthians-fatura-r-57-milhoes-em-premiacoes-mas-enfrenta-crise-financeira-e-greves-iminentes",
-      "time": "07/12 · 15:49",
-      "pubDate": "Mon, 07 Dec 2026 12:49:00 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Seedorf e Julio Cesar ficam. O que Janikian ainda precisa decidir no Corinthians?",
-      "url": "https://www.tudotimao.com.br/noticia/232518/seedorf-e-julio-cesar-ficam-o-que-janikian-ainda-precisa-decidir-no-corinthians",
-      "time": "07/12 · 14:46",
-      "pubDate": "Mon, 07 Dec 2026 11:46:00 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Corinthians pode ficar sem seus dois artilheiros em 2027. O que falta para definir o futuro da dupla?",
-      "url": "https://www.tudotimao.com.br/noticia/232513/corinthians-pode-ficar-sem-seus-dois-artilheiros-em-2027-o-que-falta-para-definir-o-futuro-da-dupla",
-      "time": "07/12 · 11:28",
-      "pubDate": "Mon, 07 Dec 2026 08:28:00 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "André Luiz pode render até € 20 milhões, mas Corinthians tem dívida de mais de R$ 65 milhões com jogadores",
-      "url": "https://www.tudotimao.com.br/noticia/232512/andre-luiz-pode-render-ate-20-milhoes-mas-corinthians-tem-divida-de-mais-de-r-65-milhoes-com-jogadores",
-      "time": "07/12 · 11:24",
-      "pubDate": "Mon, 07 Dec 2026 08:24:00 -0300"
     },
     {
       "source": "Bolavip",
@@ -185,14 +193,6 @@ const LIVE_DATA = {
       "url": "<![CDATA[https://br.bolavip.com/corinthians/corinthians-vender-yuri-alberto]]>",
       "time": "04/12 · 12:26",
       "pubDate": "Fri, 04 Dec 2026 09:26:35 -0300"
-    },
-    {
-      "source": "Bolavip",
-      "color": "#0055A5",
-      "title": "Renê Sousa admite que esteve muito perto de jogar pelo Corinthians",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/rene-sousa-corinthians]]>",
-      "time": "04/12 · 11:54",
-      "pubDate": "Fri, 04 Dec 2026 08:54:08 -0300"
     }
   ],
   "upcoming": [],
