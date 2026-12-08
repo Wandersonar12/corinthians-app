@@ -1,7 +1,63 @@
-// Gerado automaticamente em 07/12/2026, 21:04:56
+// Gerado automaticamente em 08/12/2026, 07:20:13
 const LIVE_DATA = {
-  "updatedAt": "2026-12-07T21:04:56.455Z",
+  "updatedAt": "2026-12-08T07:20:13.845Z",
   "news": [
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Com Flamengo na ponta, Palmeiras ultrapassa Corinthians no ranking da CBF",
+      "url": "https://www.gazetaesportiva.com/times/palmeiras/com-flamengo-na-ponta-palmeiras-ultrapassa-corinthians-no-ranking-da-cbf/",
+      "time": "08/12 · 01:09",
+      "pubDate": "Tue, 08 Dec 2026 01:09:36 +0000"
+    },
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Nova gestão do Corinthians terá Ricardinho como executivo de futebol",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-acerta-contratacao-de-ricardinho-como-novo-executivo-de-futebol/",
+      "time": "08/12 · 00:14",
+      "pubDate": "Tue, 08 Dec 2026 00:14:41 +0000"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Ricardinho é anunciado como novo executivo de futebol do Corinthians",
+      "url": "https://www.tudotimao.com.br/noticia/232536/ricardinho-e-anunciado-como-novo-executivo-de-futebol-do-corinthians",
+      "time": "07/12 · 23:15",
+      "pubDate": "Mon, 07 Dec 2026 20:15:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Corinthians pode perder Yuri Alberto e Kaio César, donos de 28,4% dos gols do time",
+      "url": "https://www.tudotimao.com.br/noticia/232534/corinthians-pode-perder-yuri-alberto-e-kaio-cesar-donos-de-28-4-dos-gols-do-time",
+      "time": "07/12 · 23:00",
+      "pubDate": "Mon, 07 Dec 2026 20:00:00 -0300"
+    },
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Yuri Alberto está disposto a fazer acordo; Corinthians vai propor venda",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-prepara-acordo-yuri-alberto-evitar-rescisao/",
+      "time": "07/12 · 22:34",
+      "pubDate": "Mon, 07 Dec 2026 22:34:47 +0000"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Corinthians receberá quantia milionária da FIFA; entenda",
+      "url": "https://www.tudotimao.com.br/noticia/232531/corinthians-recebera-quantia-milionaria-da-fifa-entenda",
+      "time": "07/12 · 22:20",
+      "pubDate": "Mon, 07 Dec 2026 19:20:00 -0300"
+    },
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Corinthians espera contraproposta do Olympiacos por André e Napoli segue como favorito",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-espera-contraproposta-olympiacos-andre-napoli/",
+      "time": "07/12 · 22:19",
+      "pubDate": "Mon, 07 Dec 2026 22:19:42 +0000"
+    },
     {
       "source": "Gazeta Esportiva",
       "color": "#E5820A",
@@ -30,7 +86,7 @@ const LIVE_DATA = {
       "source": "Gazeta Esportiva",
       "color": "#E5820A",
       "title": "Lino explica negociação frustrada com o Corinthians: &#8220;O que começa errado, não vai dar certo&#8221;",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/samuel-lino-explica-negociacao-frustrada-corinthians/",
+      "url": "https://www.gazetaesportiva.com/times/flamengo/samuel-lino-explica-negociacao-frustrada-corinthians/",
       "time": "07/12 · 19:39",
       "pubDate": "Mon, 07 Dec 2026 19:39:39 +0000"
     },
@@ -41,14 +97,6 @@ const LIVE_DATA = {
       "url": "https://www.tudotimao.com.br/noticia/232526/de-saida-matheus-donelli-assina-com-clube-arabe-e-deixa-o-corinthians",
       "time": "07/12 · 19:09",
       "pubDate": "Mon, 07 Dec 2026 16:09:00 -0300"
-    },
-    {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Corinthians confirma saída em definitivo de Matheus Donelli para clube dos Emirados Árabes",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-confirma-venda-definitiva-matheus-donelli/",
-      "time": "07/12 · 17:50",
-      "pubDate": "Mon, 07 Dec 2026 17:50:47 +0000"
     },
     {
       "source": "Tudo Timao",
@@ -77,58 +125,10 @@ const LIVE_DATA = {
     {
       "source": "Tudo Timao",
       "color": "#c8a84b",
-      "title": "Lingard ainda pode ficar no Corinthians? Veja como a nova diretoria avalia o caso",
-      "url": "https://www.tudotimao.com.br/noticia/232511/lingard-ainda-pode-ficar-no-corinthians-veja-como-a-nova-diretoria-avalia-o-caso",
-      "time": "07/12 · 11:26",
-      "pubDate": "Mon, 07 Dec 2026 08:26:00 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
       "title": "André Luiz pode render até € 20 milhões, mas Corinthians tem dívida de mais de R$ 65 milhões com jogadores",
       "url": "https://www.tudotimao.com.br/noticia/232512/andre-luiz-pode-render-ate-20-milhoes-mas-corinthians-tem-divida-de-mais-de-r-65-milhoes-com-jogadores",
       "time": "07/12 · 11:24",
       "pubDate": "Mon, 07 Dec 2026 08:24:00 -0300"
-    },
-    {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Basílio avalia temporada do Corinthians e opina sobre Janikian",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/basilio-avalia-temporada-corinthians-e-comenta-sergio-janikian/",
-      "time": "07/12 · 10:00",
-      "pubDate": "Mon, 07 Dec 2026 10:00:14 +0000"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Corinthians encerra 2026 com 12 veteranos e se prepara para dilema entre experiência e juventude em 2027",
-      "url": "https://www.tudotimao.com.br/noticia/232508/corinthians-encerra-2026-com-12-veteranos-e-se-prepara-para-dilema-entre-experiencia-e-juventude-em-2027",
-      "time": "07/12 · 01:53",
-      "pubDate": "Sun, 06 Dec 2026 22:53:00 -0300"
-    },
-    {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Presidente eleito do Corinthians, Janikian garante Seedorf e Julio Cesar para 2027",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/sergio-janikian-mantem-seedorf-julio-cesar-corinthians-2027/",
-      "time": "06/12 · 23:17",
-      "pubDate": "Sun, 06 Dec 2026 23:17:04 +0000"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Yuri Alberto busca rescisão contratual e gera incerteza financeira no Corinthians",
-      "url": "https://www.tudotimao.com.br/noticia/232510/yuri-alberto-busca-rescisao-contratual-e-gera-incerteza-financeira-no-corinthians",
-      "time": "06/12 · 22:59",
-      "pubDate": "Sun, 06 Dec 2026 19:59:00 -0300"
-    },
-    {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Ídolo do Corinthians, Basílio valoriza trabalho de Seedorf e acredita em recuperação de Memphis",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/basilio-elogia-seedorf-corinthians-e-aposta-recuperacao-memphis-depay/",
-      "time": "06/12 · 10:00",
-      "pubDate": "Sun, 06 Dec 2026 10:00:08 +0000"
     },
     {
       "source": "Bolavip",
