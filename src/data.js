@@ -1,7 +1,95 @@
-// Gerado automaticamente em 08/12/2026, 19:51:21
+// Gerado automaticamente em 09/12/2026, 06:14:43
 const LIVE_DATA = {
-  "updatedAt": "2026-12-08T19:51:21.410Z",
+  "updatedAt": "2026-12-09T06:14:43.752Z",
   "news": [
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Com Corinthians, final da Supercopa sub-17 terá impedimento semiautomático",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/cbf-impedimento-semiautomatico-supercopas-sub-17-sub-20/",
+      "time": "09/12 · 03:12",
+      "pubDate": "Wed, 09 Dec 2026 03:12:07 +0000"
+    },
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "André notifica Corinthians e ameaça ir à Justiça para rescindir contrato",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/andre-notifica-corinthians-e-ameaca-ir-a-justica-para-rescindir-contrato/",
+      "time": "09/12 · 03:00",
+      "pubDate": "Wed, 09 Dec 2026 03:00:46 +0000"
+    },
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Corinthians mantém ponta e São Paulo assume vice-liderança do ranking feminino da CBF",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-lidera-e-sao-paulo-assume-vice-lideranca-do-ranking-feminino-da-cbf-confira/",
+      "time": "09/12 · 02:26",
+      "pubDate": "Wed, 09 Dec 2026 02:26:07 +0000"
+    },
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Com risco de queda, Corinthians amarga déficit de R$ 392,2 milhões até outubro",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-deficit-392-milhoes-balancete-2026/",
+      "time": "08/12 · 23:46",
+      "pubDate": "Tue, 08 Dec 2026 23:46:10 +0000"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Corinthians firma acordo com novo parceiro da área de consórcios",
+      "url": "https://www.tudotimao.com.br/noticia/232585/corinthians-firma-acordo-com-novo-parceiro-da-area-de-consorcios",
+      "time": "08/12 · 23:45",
+      "pubDate": "Tue, 08 Dec 2026 20:45:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Diego Cerri recusa a proposta do Corinthians e permanece no RB Bragantino",
+      "url": "https://www.tudotimao.com.br/noticia/232578/diego-cerri-recusa-a-proposta-do-corinthians-e-permanece-no-rb-bragantino",
+      "time": "08/12 · 22:51",
+      "pubDate": "Tue, 08 Dec 2026 19:51:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "De férias do Corinthians, Seedorf faz aparição como comentarista na Champions League",
+      "url": "https://www.tudotimao.com.br/noticia/232577/de-ferias-do-corinthians-seedorf-faz-aparicao-como-comentarista-na-champions-league",
+      "time": "08/12 · 22:38",
+      "pubDate": "Tue, 08 Dec 2026 19:38:00 -0300"
+    },
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Corinthians ouve &#8220;não&#8221; de Diego Cerri e prioriza Rodrigo Caetano para executivo",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-diego-cerri-recusa-proposta-rodrigo-caetano/",
+      "time": "08/12 · 22:35",
+      "pubDate": "Tue, 08 Dec 2026 22:35:26 +0000"
+    },
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Após pedir rescisão com o Corinthians, Yuri Alberto é oferecido ao Santos",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/yuri-alberto-oferecido-santos-rescisao-corinthians/",
+      "time": "08/12 · 21:54",
+      "pubDate": "Tue, 08 Dec 2026 21:54:07 +0000"
+    },
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Carrillo recebe sondagens de quatro clubes e deve deixar o Corinthians",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/carrillo-quatro-clubes-saida-corinthians-2027/",
+      "time": "08/12 · 20:04",
+      "pubDate": "Tue, 08 Dec 2026 20:04:38 +0000"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Corinthians encaminha venda de André por 15 milhões de euros",
+      "url": "https://www.tudotimao.com.br/noticia/232574/corinthians-encaminha-venda-de-andre-por-15-milhoes-de-euros",
+      "time": "08/12 · 20:03",
+      "pubDate": "Tue, 08 Dec 2026 17:03:00 -0300"
+    },
     {
       "source": "Gazeta Esportiva",
       "color": "#E5820A",
@@ -11,12 +99,28 @@ const LIVE_DATA = {
       "pubDate": "Tue, 08 Dec 2026 19:25:19 +0000"
     },
     {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Kaio César desperta interesse do Vasco, mas prioriza permanência no Corinthians",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/vasco-kaio-cesar-corinthians-permanencia-al-hilal/",
-      "time": "08/12 · 18:11",
-      "pubDate": "Tue, 08 Dec 2026 18:11:28 +0000"
+      "source": "Bolavip",
+      "color": "#0055A5",
+      "title": "Breno Bidon, do Corinthians, recebe sondagem para jogar na Itália",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/breno-bidon-italia-corinthians]]>",
+      "time": "08/12 · 18:22",
+      "pubDate": "Tue, 08 Dec 2026 15:22:30 -0300"
+    },
+    {
+      "source": "Bolavip",
+      "color": "#0055A5",
+      "title": "Seedorf pede permanência de três jogadores no Corinthians em 2027",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/seedorf-2027-corinthians]]>",
+      "time": "08/12 · 18:01",
+      "pubDate": "Tue, 08 Dec 2026 15:01:58 -0300"
+    },
+    {
+      "source": "Bolavip",
+      "color": "#0055A5",
+      "title": "Fernando Diniz, ex-Corinthians, é contatado pelo Tigres, do México",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/fernando-diniz-tigres-corinthians]]>",
+      "time": "08/12 · 16:45",
+      "pubDate": "Tue, 08 Dec 2026 13:45:45 -0300"
     },
     {
       "source": "Tudo Timao",
@@ -43,20 +147,44 @@ const LIVE_DATA = {
       "pubDate": "Tue, 08 Dec 2026 12:02:00 -0300"
     },
     {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Garro faz desabafo sobre ano do Corinthians e manda recado à diretoria",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/garro-desabafa-temporada-corinthians-cobra-responsabilidade/",
-      "time": "08/12 · 12:49",
-      "pubDate": "Tue, 08 Dec 2026 12:49:28 +0000"
+      "source": "Bolavip",
+      "color": "#0055A5",
+      "title": "Corinthians estuda +2 opções para novo executivo além de Diego Cerri",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/diego-cerri-corinthians-executivo]]>",
+      "time": "08/12 · 14:51",
+      "pubDate": "Tue, 08 Dec 2026 11:51:54 -0300"
     },
     {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Corinthians prevê vender R$ 325 milhões em jogadores para fechar 2027 no azul",
-      "url": "https://www.tudotimao.com.br/noticia/232546/corinthians-preve-vender-r-325-milhoes-em-jogadores-para-fechar-2027-no-azul",
-      "time": "08/12 · 11:28",
-      "pubDate": "Tue, 08 Dec 2026 08:28:00 -0300"
+      "source": "Bolavip",
+      "color": "#0055A5",
+      "title": "Rodrigo Garro faz post emocionante ao Corinthians, elenco e torcedores",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/rodrigo-garro-corinthians]]>",
+      "time": "08/12 · 13:33",
+      "pubDate": "Tue, 08 Dec 2026 10:33:00 -0300"
+    },
+    {
+      "source": "Bolavip",
+      "color": "#0055A5",
+      "title": "Salários do Corinthians em 2026: quanto ganham os principais jogadores",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/salarios-jogadores-corinthians-2026]]>",
+      "time": "08/12 · 13:17",
+      "pubDate": "Tue, 08 Dec 2026 10:17:24 -0300"
+    },
+    {
+      "source": "Bolavip",
+      "color": "#0055A5",
+      "title": "Corinthians acerta com ex-jogador Ricardinho como dirigente",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/ricardinho-corinthians-novo-diretor]]>",
+      "time": "08/12 · 12:50",
+      "pubDate": "Tue, 08 Dec 2026 09:50:44 -0300"
+    },
+    {
+      "source": "Bolavip",
+      "color": "#0055A5",
+      "title": "Corinthians recebe proposta do Olympiacos por André e já recusou",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/andre-olympiacos-corinthians]]>",
+      "time": "08/12 · 12:03",
+      "pubDate": "Tue, 08 Dec 2026 09:03:14 -0300"
     },
     {
       "source": "Tudo Timao",
@@ -65,134 +193,6 @@ const LIVE_DATA = {
       "url": "https://www.tudotimao.com.br/noticia/232552/quem-fica-no-corinthians-atrasos-e-contratos-no-fim-pressionam-a-diretoria",
       "time": "08/12 · 11:26",
       "pubDate": "Tue, 08 Dec 2026 08:26:00 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Corinthians aposta em Rodrigo Caetano para reestruturação e busca por títulos em 2027",
-      "url": "https://www.tudotimao.com.br/noticia/232538/corinthians-aposta-em-rodrigo-caetano-para-reestruturacao-e-busca-por-titulos-em-2027",
-      "time": "08/12 · 11:22",
-      "pubDate": "Tue, 08 Dec 2026 08:22:00 -0300"
-    },
-    {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Com futuro incerto, Kaio Cesar termina 2026 como vice-artilheiro do Corinthians",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/kaio-cesar-vice-artilheiro-corinthians-futuro-incerto/",
-      "time": "08/12 · 10:00",
-      "pubDate": "Tue, 08 Dec 2026 10:00:50 +0000"
-    },
-    {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Com Flamengo na ponta, Palmeiras ultrapassa Corinthians no ranking da CBF",
-      "url": "https://www.gazetaesportiva.com/times/palmeiras/com-flamengo-na-ponta-palmeiras-ultrapassa-corinthians-no-ranking-da-cbf/",
-      "time": "08/12 · 01:09",
-      "pubDate": "Tue, 08 Dec 2026 01:09:36 +0000"
-    },
-    {
-      "source": "Bolavip",
-      "color": "#0055A5",
-      "title": "Corinthians acerta com ex-jogador Ricardinho como dirigente",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/ricardinho-corinthians-novo-diretor]]>",
-      "time": "08/12 · 01:08",
-      "pubDate": "Mon, 07 Dec 2026 22:08:20 -0300"
-    },
-    {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Nova gestão do Corinthians terá Ricardinho como executivo de futebol",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-acerta-contratacao-de-ricardinho-como-novo-executivo-de-futebol/",
-      "time": "08/12 · 00:14",
-      "pubDate": "Tue, 08 Dec 2026 00:14:41 +0000"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Ricardinho é anunciado como novo executivo de futebol do Corinthians",
-      "url": "https://www.tudotimao.com.br/noticia/232536/ricardinho-e-anunciado-como-novo-executivo-de-futebol-do-corinthians",
-      "time": "07/12 · 23:15",
-      "pubDate": "Mon, 07 Dec 2026 20:15:00 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Corinthians pode perder Yuri Alberto e Kaio César, donos de 28,4% dos gols do time",
-      "url": "https://www.tudotimao.com.br/noticia/232534/corinthians-pode-perder-yuri-alberto-e-kaio-cesar-donos-de-28-4-dos-gols-do-time",
-      "time": "07/12 · 23:00",
-      "pubDate": "Mon, 07 Dec 2026 20:00:00 -0300"
-    },
-    {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Yuri Alberto está disposto a fazer acordo; Corinthians vai propor venda",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-prepara-acordo-yuri-alberto-evitar-rescisao/",
-      "time": "07/12 · 22:34",
-      "pubDate": "Mon, 07 Dec 2026 22:34:47 +0000"
-    },
-    {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Corinthians espera contraproposta do Olympiacos por André e Napoli segue como favorito",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-espera-contraproposta-olympiacos-andre-napoli/",
-      "time": "07/12 · 22:19",
-      "pubDate": "Mon, 07 Dec 2026 22:19:42 +0000"
-    },
-    {
-      "source": "Bolavip",
-      "color": "#0055A5",
-      "title": "Corinthians recebe proposta de R$ 92 milhões do Napoli por André",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/andre-napoli-corinthians-mercado]]>",
-      "time": "05/12 · 17:54",
-      "pubDate": "Sat, 05 Dec 2026 14:54:28 -0300"
-    },
-    {
-      "source": "Bolavip",
-      "color": "#0055A5",
-      "title": "Corinthians tem saídas e retornos em reformulação do elenco para 2027",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/mercado-da-bola-corinthians]]>",
-      "time": "05/12 · 14:10",
-      "pubDate": "Sat, 05 Dec 2026 11:10:08 -0300"
-    },
-    {
-      "source": "Bolavip",
-      "color": "#0055A5",
-      "title": "Gustavo Henrique, do Corinthians, recebe sondagens de clubes do Oriente Médio, EUA e Rússia",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/gustavo-henrique-corinthians-mercado]]>",
-      "time": "05/12 · 12:54",
-      "pubDate": "Sat, 05 Dec 2026 09:54:13 -0300"
-    },
-    {
-      "source": "Bolavip",
-      "color": "#0055A5",
-      "title": "Memphis Depay, do Corinthians, é contatado por Aguero para jogar no Independiente",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/memphis-depay-sergio-aguero-independiente-corinthians]]>",
-      "time": "05/12 · 12:27",
-      "pubDate": "Sat, 05 Dec 2026 09:27:08 -0300"
-    },
-    {
-      "source": "Bolavip",
-      "color": "#0055A5",
-      "title": "West Ham e Atalanta estão interessados por Yuri Alberto, do Corinthians",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/yuri-alberto-west-ham-atalanta-corinthians]]>",
-      "time": "04/12 · 22:09",
-      "pubDate": "Fri, 04 Dec 2026 19:09:54 -0300"
-    },
-    {
-      "source": "Bolavip",
-      "color": "#0055A5",
-      "title": "Corinthians fez oferta formal por Matías Fernández, do Independiente Rivadavia",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/matias-fernandez-independiente-rivadavia-corinthians]]>",
-      "time": "04/12 · 17:11",
-      "pubDate": "Fri, 04 Dec 2026 14:11:26 -0300"
-    },
-    {
-      "source": "Bolavip",
-      "color": "#0055A5",
-      "title": "Corinthians quer vender Yuri Alberto e prioriza quitação de atrasados",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/corinthians-vender-yuri-alberto]]>",
-      "time": "04/12 · 12:26",
-      "pubDate": "Fri, 04 Dec 2026 09:26:35 -0300"
     }
   ],
   "upcoming": [],
