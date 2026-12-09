@@ -1,7 +1,103 @@
-// Gerado automaticamente em 09/12/2026, 06:14:43
+// Gerado automaticamente em 09/12/2026, 22:49:17
 const LIVE_DATA = {
-  "updatedAt": "2026-12-09T06:14:43.752Z",
+  "updatedAt": "2026-12-09T22:49:17.359Z",
   "news": [
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Corinthians tem cinco dias para detalhar salários atrasados, transfer bans e situação no RCE ao MP",
+      "url": "https://www.tudotimao.com.br/noticia/232617/corinthians-tem-cinco-dias-para-detalhar-salarios-atrasados-transfer-bans-e-situacao-no-rce-ao-mp",
+      "time": "09/12 · 21:02",
+      "pubDate": "Wed, 09 Dec 2026 18:02:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Corinthians encaminha renovação com Banco BMG e acordo de R$ 24 milhões com a Ademicon",
+      "url": "https://www.tudotimao.com.br/noticia/232616/corinthians-encaminha-renovacao-com-banco-bmg-e-acordo-de-r-24-milhoes-com-a-ademicon",
+      "time": "09/12 · 20:56",
+      "pubDate": "Wed, 09 Dec 2026 17:56:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Rodrigo Garro e Breno Bidon lideram ranking de faltas sofridas no Corinthians",
+      "url": "https://www.tudotimao.com.br/noticia/232611/rodrigo-garro-e-breno-bidon-lideram-ranking-de-faltas-sofridas-no-corinthians",
+      "time": "09/12 · 20:07",
+      "pubDate": "Wed, 09 Dec 2026 17:07:00 -0300"
+    },
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "MP aperta cerco na transição do Corinthians e cobra respostas sobre Yuri Alberto e transfer bans",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/mp-aperta-cerco-na-transicao-do-corinthians-e-cobra-respostas-sobre-yuri-alberto-e-transfer-bans/",
+      "time": "09/12 · 19:41",
+      "pubDate": "Wed, 09 Dec 2026 19:41:09 +0000"
+    },
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Nova gestão do Corinthians terá delegado aposentado como diretor de combate à corrupção",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/nova-gestao-do-corinthians-tera-delegado-aposentado-como-diretor-de-combate-a-corrupcao/",
+      "time": "09/12 · 18:59",
+      "pubDate": "Wed, 09 Dec 2026 18:59:19 +0000"
+    },
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "André entra na Justiça e pede rescisão unilateral de contrato com o Corinthians",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/andre-entra-na-justica-e-pede-rescisao-unilateral-de-contrato-com-o-corinthians/",
+      "time": "09/12 · 18:46",
+      "pubDate": "Wed, 09 Dec 2026 18:46:56 +0000"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Corinthians amarga R$ 392 milhões em prejuízo e pressiona nova gestão por reestruturação urgente",
+      "url": "https://www.tudotimao.com.br/noticia/232604/corinthians-amarga-r-392-milhoes-em-prejuizo-e-pressiona-nova-gestao-por-reestruturacao-urgente",
+      "time": "09/12 · 15:45",
+      "pubDate": "Wed, 09 Dec 2026 12:45:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Corinthians se firma na liderança do futebol feminino brasileiro; São Paulo e Internacional pressionam",
+      "url": "https://www.tudotimao.com.br/noticia/232606/corinthians-se-firma-na-lideranca-do-futebol-feminino-brasileiro-sao-paulo-e-internacional-pressionam",
+      "time": "09/12 · 15:39",
+      "pubDate": "Wed, 09 Dec 2026 12:39:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Justiça do Trabalho recebe pedido de rescisão de André, e tensão aumenta no Corinthians",
+      "url": "https://www.tudotimao.com.br/noticia/232603/justica-do-trabalho-recebe-pedido-de-rescisao-de-andre-e-tensao-aumenta-no-corinthians",
+      "time": "09/12 · 15:38",
+      "pubDate": "Wed, 09 Dec 2026 12:38:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Alívio financeiro: Corinthians encaminha acordo com a Ademicon por R$ 24 milhões em três anos",
+      "url": "https://www.tudotimao.com.br/noticia/232594/alivio-financeiro-corinthians-encaminha-acordo-com-a-ademicon-por-r-24-milhoes-em-tres-anos",
+      "time": "09/12 · 13:17",
+      "pubDate": "Wed, 09 Dec 2026 10:17:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "André envia e-mail ao Corinthians e pede rescisão por salários atrasados",
+      "url": "https://www.tudotimao.com.br/noticia/232593/andre-envia-e-mail-ao-corinthians-e-pede-rescisao-por-salarios-atrasados",
+      "time": "09/12 · 11:45",
+      "pubDate": "Wed, 09 Dec 2026 08:45:00 -0300"
+    },
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Corinthians deve ter sete saídas no elenco para a temporada de 2027",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-sete-saidas-elenco-reformulacao-2027/",
+      "time": "09/12 · 08:00",
+      "pubDate": "Wed, 09 Dec 2026 08:00:32 +0000"
+    },
     {
       "source": "Gazeta Esportiva",
       "color": "#E5820A",
@@ -35,76 +131,12 @@ const LIVE_DATA = {
       "pubDate": "Tue, 08 Dec 2026 23:46:10 +0000"
     },
     {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Corinthians firma acordo com novo parceiro da área de consórcios",
-      "url": "https://www.tudotimao.com.br/noticia/232585/corinthians-firma-acordo-com-novo-parceiro-da-area-de-consorcios",
-      "time": "08/12 · 23:45",
-      "pubDate": "Tue, 08 Dec 2026 20:45:00 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Diego Cerri recusa a proposta do Corinthians e permanece no RB Bragantino",
-      "url": "https://www.tudotimao.com.br/noticia/232578/diego-cerri-recusa-a-proposta-do-corinthians-e-permanece-no-rb-bragantino",
-      "time": "08/12 · 22:51",
-      "pubDate": "Tue, 08 Dec 2026 19:51:00 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "De férias do Corinthians, Seedorf faz aparição como comentarista na Champions League",
-      "url": "https://www.tudotimao.com.br/noticia/232577/de-ferias-do-corinthians-seedorf-faz-aparicao-como-comentarista-na-champions-league",
-      "time": "08/12 · 22:38",
-      "pubDate": "Tue, 08 Dec 2026 19:38:00 -0300"
-    },
-    {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Corinthians ouve &#8220;não&#8221; de Diego Cerri e prioriza Rodrigo Caetano para executivo",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-diego-cerri-recusa-proposta-rodrigo-caetano/",
-      "time": "08/12 · 22:35",
-      "pubDate": "Tue, 08 Dec 2026 22:35:26 +0000"
-    },
-    {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Após pedir rescisão com o Corinthians, Yuri Alberto é oferecido ao Santos",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/yuri-alberto-oferecido-santos-rescisao-corinthians/",
-      "time": "08/12 · 21:54",
-      "pubDate": "Tue, 08 Dec 2026 21:54:07 +0000"
-    },
-    {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Carrillo recebe sondagens de quatro clubes e deve deixar o Corinthians",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/carrillo-quatro-clubes-saida-corinthians-2027/",
-      "time": "08/12 · 20:04",
-      "pubDate": "Tue, 08 Dec 2026 20:04:38 +0000"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Corinthians encaminha venda de André por 15 milhões de euros",
-      "url": "https://www.tudotimao.com.br/noticia/232574/corinthians-encaminha-venda-de-andre-por-15-milhoes-de-euros",
-      "time": "08/12 · 20:03",
-      "pubDate": "Tue, 08 Dec 2026 17:03:00 -0300"
-    },
-    {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Corinthians avança nas negociações com o Napoli pela venda de André",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-napoli-negociacao-venda-andre-124-milhoes/",
-      "time": "08/12 · 19:25",
-      "pubDate": "Tue, 08 Dec 2026 19:25:19 +0000"
-    },
-    {
       "source": "Bolavip",
       "color": "#0055A5",
       "title": "Breno Bidon, do Corinthians, recebe sondagem para jogar na Itália",
       "url": "<![CDATA[https://br.bolavip.com/corinthians/breno-bidon-italia-corinthians]]>",
-      "time": "08/12 · 18:22",
-      "pubDate": "Tue, 08 Dec 2026 15:22:30 -0300"
+      "time": "08/12 · 20:55",
+      "pubDate": "Tue, 08 Dec 2026 17:55:09 -0300"
     },
     {
       "source": "Bolavip",
@@ -121,30 +153,6 @@ const LIVE_DATA = {
       "url": "<![CDATA[https://br.bolavip.com/corinthians/fernando-diniz-tigres-corinthians]]>",
       "time": "08/12 · 16:45",
       "pubDate": "Tue, 08 Dec 2026 13:45:45 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Déficit do Corinthians chega a R$ 392 milhões, mais que o triplo do previsto",
-      "url": "https://www.tudotimao.com.br/noticia/232558/deficit-do-corinthians-chega-a-r-392-milhoes-mais-que-o-triplo-do-previsto",
-      "time": "08/12 · 15:09",
-      "pubDate": "Tue, 08 Dec 2026 12:09:00 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Janikian anuncia aporte para enfrentar transfer bans e atrasos no Corinthians",
-      "url": "https://www.tudotimao.com.br/noticia/232563/janikian-anuncia-aporte-para-enfrentar-transfer-bans-e-atrasos-no-corinthians",
-      "time": "08/12 · 15:04",
-      "pubDate": "Tue, 08 Dec 2026 12:04:00 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Garro escreve à Fiel e cobra mudanças no Corinthians: “Que cada um” coloque o clube em primeiro lugar",
-      "url": "https://www.tudotimao.com.br/noticia/232565/garro-escreve-a-fiel-e-cobra-mudancas-no-corinthians-que-cada-um-coloque-o-clube-em-primeiro-lugar",
-      "time": "08/12 · 15:02",
-      "pubDate": "Tue, 08 Dec 2026 12:02:00 -0300"
     },
     {
       "source": "Bolavip",
@@ -185,14 +193,6 @@ const LIVE_DATA = {
       "url": "<![CDATA[https://br.bolavip.com/corinthians/andre-olympiacos-corinthians]]>",
       "time": "08/12 · 12:03",
       "pubDate": "Tue, 08 Dec 2026 09:03:14 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Quem fica no Corinthians? Atrasos e contratos no fim pressionam a diretoria",
-      "url": "https://www.tudotimao.com.br/noticia/232552/quem-fica-no-corinthians-atrasos-e-contratos-no-fim-pressionam-a-diretoria",
-      "time": "08/12 · 11:26",
-      "pubDate": "Tue, 08 Dec 2026 08:26:00 -0300"
     }
   ],
   "upcoming": [],
