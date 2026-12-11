@@ -1,198 +1,198 @@
-// Gerado automaticamente em 09/12/2026, 22:49:17
+// Gerado automaticamente em 11/12/2026, 00:47:00
 const LIVE_DATA = {
-  "updatedAt": "2026-12-09T22:49:17.359Z",
+  "updatedAt": "2026-12-11T00:47:00.172Z",
   "news": [
     {
       "source": "Tudo Timao",
       "color": "#c8a84b",
-      "title": "Corinthians tem cinco dias para detalhar salários atrasados, transfer bans e situação no RCE ao MP",
-      "url": "https://www.tudotimao.com.br/noticia/232617/corinthians-tem-cinco-dias-para-detalhar-salarios-atrasados-transfer-bans-e-situacao-no-rce-ao-mp",
-      "time": "09/12 · 21:02",
-      "pubDate": "Wed, 09 Dec 2026 18:02:00 -0300"
+      "title": "Ryan retorna ao Corinthians após fim de empréstimo no Fortaleza",
+      "url": "https://www.tudotimao.com.br/noticia/232671/ryan-retorna-ao-corinthians-apos-fim-de-emprestimo-no-fortaleza",
+      "time": "10/12 · 23:35",
+      "pubDate": "Thu, 10 Dec 2026 20:35:00 -0300"
+    },
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Corinthians lança nova coleção de uniformes de treino para a temporada 2027",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-lanca-nova-colecao-de-uniformes-de-treino-para-a-temporada-2027/",
+      "time": "10/12 · 23:04",
+      "pubDate": "Thu, 10 Dec 2026 23:04:39 +0000"
     },
     {
       "source": "Tudo Timao",
       "color": "#c8a84b",
-      "title": "Corinthians encaminha renovação com Banco BMG e acordo de R$ 24 milhões com a Ademicon",
-      "url": "https://www.tudotimao.com.br/noticia/232616/corinthians-encaminha-renovacao-com-banco-bmg-e-acordo-de-r-24-milhoes-com-a-ademicon",
-      "time": "09/12 · 20:56",
-      "pubDate": "Wed, 09 Dec 2026 17:56:00 -0300"
+      "title": "Corinthians fecha outubro de 2026 com rombo de R$ 392,2 milhões e dívida total de R$ 2,8 bilhões",
+      "url": "https://www.tudotimao.com.br/noticia/232669/corinthians-fecha-outubro-de-2026-com-rombo-de-r-392-2-milhoes-e-divida-total-de-r-2-8-bilhoes",
+      "time": "10/12 · 22:32",
+      "pubDate": "Thu, 10 Dec 2026 19:32:00 -0300"
+    },
+    {
+      "source": "Bolavip",
+      "color": "#0055A5",
+      "title": "Justiça adia posse de novo presidente do Corinthians",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/corinthians-sergi-janikian-justica-posse]]>",
+      "time": "10/12 · 22:21",
+      "pubDate": "Thu, 10 Dec 2026 19:21:09 -0300"
+    },
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Estafe de Bidon descarta acionar Justiça para deixar o Corinthians",
+      "url": "https://www.gazetaesportiva.com/videos/estafe-de-bidon-descarta-acionar-justica-para-deixar-o-corinthians/",
+      "time": "10/12 · 22:18",
+      "pubDate": "Thu, 10 Dec 2026 22:18:31 +0000"
+    },
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Corinthians projeta R$ 325 milhões em vendas e superávit para 2027",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-orcamento-2027-venda-jogadores-superavit/",
+      "time": "10/12 · 21:04",
+      "pubDate": "Thu, 10 Dec 2026 21:04:52 +0000"
+    },
+    {
+      "source": "Bolavip",
+      "color": "#0055A5",
+      "title": "Corinthians vai receber R$ 65 milhões em acordo feito por Sergio Janikian",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/corinthians-sergio-janikian-xp]]>",
+      "time": "10/12 · 20:14",
+      "pubDate": "Thu, 10 Dec 2026 17:14:56 -0300"
+    },
+    {
+      "source": "Bolavip",
+      "color": "#0055A5",
+      "title": "Bayern de Munique quer Yuri Alberto, do Corinthians, diz Craque Neto",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/bayern-de-munique-yuri-alberto-corinthians-craque-neto]]>",
+      "time": "10/12 · 20:09",
+      "pubDate": "Thu, 10 Dec 2026 17:09:16 -0300"
+    },
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Corinthians notifica OneFan sobre rescisão contratual e prepara chegada da Ticketmaster",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-rescisao-onefan-acordo-ticketmaster/",
+      "time": "10/12 · 19:37",
+      "pubDate": "Thu, 10 Dec 2026 19:37:07 +0000"
     },
     {
       "source": "Tudo Timao",
       "color": "#c8a84b",
-      "title": "Rodrigo Garro e Breno Bidon lideram ranking de faltas sofridas no Corinthians",
-      "url": "https://www.tudotimao.com.br/noticia/232611/rodrigo-garro-e-breno-bidon-lideram-ranking-de-faltas-sofridas-no-corinthians",
-      "time": "09/12 · 20:07",
-      "pubDate": "Wed, 09 Dec 2026 17:07:00 -0300"
+      "title": "Justiça de SP trava posse de Sergio Janikian no Corinthians; entenda",
+      "url": "https://www.tudotimao.com.br/noticia/232664/justica-de-sp-trava-posse-de-sergio-janikian-no-corinthians-entenda",
+      "time": "10/12 · 19:08",
+      "pubDate": "Thu, 10 Dec 2026 16:08:00 -0300"
+    },
+    {
+      "source": "Bolavip",
+      "color": "#0055A5",
+      "title": "Corinthians insiste e vai tentar novas conversas com André e Yuri Alberto",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/andre-yuri-alberto-conciliacao-corinthians]]>",
+      "time": "10/12 · 18:03",
+      "pubDate": "Thu, 10 Dec 2026 15:03:09 -0300"
     },
     {
       "source": "Gazeta Esportiva",
       "color": "#E5820A",
-      "title": "MP aperta cerco na transição do Corinthians e cobra respostas sobre Yuri Alberto e transfer bans",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/mp-aperta-cerco-na-transicao-do-corinthians-e-cobra-respostas-sobre-yuri-alberto-e-transfer-bans/",
-      "time": "09/12 · 19:41",
-      "pubDate": "Wed, 09 Dec 2026 19:41:09 +0000"
+      "title": "Justiça suspende posse de Janikian e determina perícia nas eleições do Corinthians",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/justica-suspende-posse-presidente-corinthians-janikian/",
+      "time": "10/12 · 17:27",
+      "pubDate": "Thu, 10 Dec 2026 17:27:11 +0000"
     },
     {
       "source": "Gazeta Esportiva",
       "color": "#E5820A",
-      "title": "Nova gestão do Corinthians terá delegado aposentado como diretor de combate à corrupção",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/nova-gestao-do-corinthians-tera-delegado-aposentado-como-diretor-de-combate-a-corrupcao/",
-      "time": "09/12 · 18:59",
-      "pubDate": "Wed, 09 Dec 2026 18:59:19 +0000"
+      "title": "Presidente da Comissão de Ética do Corinthians recomenda impeachment e inelegibilidade de Stabile",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-parecer-destituicao-stabile-inelegibilidade/",
+      "time": "10/12 · 16:56",
+      "pubDate": "Thu, 10 Dec 2026 16:56:05 +0000"
     },
     {
       "source": "Gazeta Esportiva",
       "color": "#E5820A",
-      "title": "André entra na Justiça e pede rescisão unilateral de contrato com o Corinthians",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/andre-entra-na-justica-e-pede-rescisao-unilateral-de-contrato-com-o-corinthians/",
-      "time": "09/12 · 18:46",
-      "pubDate": "Wed, 09 Dec 2026 18:46:56 +0000"
+      "title": "Ídolo do Corinthians, Ralf é anunciado por time do Paraná",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/idolo-do-corinthians-ralf-e-anunciado-por-time-do-parana/",
+      "time": "10/12 · 16:27",
+      "pubDate": "Thu, 10 Dec 2026 16:27:27 +0000"
     },
     {
       "source": "Tudo Timao",
       "color": "#c8a84b",
-      "title": "Corinthians amarga R$ 392 milhões em prejuízo e pressiona nova gestão por reestruturação urgente",
-      "url": "https://www.tudotimao.com.br/noticia/232604/corinthians-amarga-r-392-milhoes-em-prejuizo-e-pressiona-nova-gestao-por-reestruturacao-urgente",
-      "time": "09/12 · 15:45",
-      "pubDate": "Wed, 09 Dec 2026 12:45:00 -0300"
+      "title": "65 milhões: Janikian dá garantia pessoal em acordo com a XP para aliviar o caixa do Corinthians",
+      "url": "https://www.tudotimao.com.br/noticia/232651/65-milhoes-janikian-da-garantia-pessoal-em-acordo-com-a-xp-para-aliviar-o-caixa-do-corinthians",
+      "time": "10/12 · 15:18",
+      "pubDate": "Thu, 10 Dec 2026 12:18:00 -0300"
+    },
+    {
+      "source": "Bolavip",
+      "color": "#0055A5",
+      "title": "Corinthians estuda contratação de Renzo Saravia, livre no mercado",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/renzo-saravia-corinthians-mercado]]>",
+      "time": "10/12 · 15:12",
+      "pubDate": "Thu, 10 Dec 2026 12:12:44 -0300"
+    },
+    {
+      "source": "Bolavip",
+      "color": "#0055A5",
+      "title": "Corinthians publica nota oficial anunciando saída de Osmar Stabile",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/osmar-stabile-nota-oficial-corinthians]]>",
+      "time": "10/12 · 14:32",
+      "pubDate": "Thu, 10 Dec 2026 11:32:03 -0300"
     },
     {
       "source": "Tudo Timao",
       "color": "#c8a84b",
-      "title": "Corinthians se firma na liderança do futebol feminino brasileiro; São Paulo e Internacional pressionam",
-      "url": "https://www.tudotimao.com.br/noticia/232606/corinthians-se-firma-na-lideranca-do-futebol-feminino-brasileiro-sao-paulo-e-internacional-pressionam",
-      "time": "09/12 · 15:39",
-      "pubDate": "Wed, 09 Dec 2026 12:39:00 -0300"
+      "title": "Osmar Stabile pede licença da presidência do Corinthians, e vice assume",
+      "url": "https://www.tudotimao.com.br/noticia/232649/osmar-stabile-pede-licenca-da-presidencia-do-corinthians-e-vice-assume",
+      "time": "10/12 · 13:58",
+      "pubDate": "Thu, 10 Dec 2026 10:58:00 -0300"
+    },
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Osmar Stabile pede licença da presidência do Corinthians",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/osmar-stabile-pede-licenca-presidencia-corinthians/",
+      "time": "10/12 · 13:50",
+      "pubDate": "Thu, 10 Dec 2026 13:50:09 +0000"
+    },
+    {
+      "source": "Bolavip",
+      "color": "#0055A5",
+      "title": "Gui Negão quer assumir vaga de Yuri Alberto no ataque do Corinthians",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/yuri-alberto-corinthians-gui-negao]]>",
+      "time": "10/12 · 12:08",
+      "pubDate": "Thu, 10 Dec 2026 09:08:49 -0300"
+    },
+    {
+      "source": "Bolavip",
+      "color": "#0055A5",
+      "title": "Crise no Corinthians: Stabile deve se licenciar; Bidon fica",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/crise-corinthians-stabile-licenca-breno-bidon]]>",
+      "time": "10/12 · 11:54",
+      "pubDate": "Thu, 10 Dec 2026 08:54:33 -0300"
     },
     {
       "source": "Tudo Timao",
       "color": "#c8a84b",
-      "title": "Justiça do Trabalho recebe pedido de rescisão de André, e tensão aumenta no Corinthians",
-      "url": "https://www.tudotimao.com.br/noticia/232603/justica-do-trabalho-recebe-pedido-de-rescisao-de-andre-e-tensao-aumenta-no-corinthians",
-      "time": "09/12 · 15:38",
-      "pubDate": "Wed, 09 Dec 2026 12:38:00 -0300"
+      "title": "Kaio César lidera dribles no Corinthians com mais que o dobro do segundo colocado",
+      "url": "https://www.tudotimao.com.br/noticia/232638/kaio-cesar-lidera-dribles-no-corinthians-com-mais-que-o-dobro-do-segundo-colocado",
+      "time": "10/12 · 11:49",
+      "pubDate": "Thu, 10 Dec 2026 08:49:00 -0300"
     },
     {
       "source": "Tudo Timao",
       "color": "#c8a84b",
-      "title": "Alívio financeiro: Corinthians encaminha acordo com a Ademicon por R$ 24 milhões em três anos",
-      "url": "https://www.tudotimao.com.br/noticia/232594/alivio-financeiro-corinthians-encaminha-acordo-com-a-ademicon-por-r-24-milhoes-em-tres-anos",
-      "time": "09/12 · 13:17",
-      "pubDate": "Wed, 09 Dec 2026 10:17:00 -0300"
+      "title": "Reestruturação no Corinthians: Seedorf define mantidos em meio a transfer bans e desafios financeiros",
+      "url": "https://www.tudotimao.com.br/noticia/232637/reestruturacao-no-corinthians-seedorf-define-mantidos-em-meio-a-transfer-bans-e-desafios-financeiros",
+      "time": "10/12 · 11:47",
+      "pubDate": "Thu, 10 Dec 2026 08:47:00 -0300"
     },
     {
       "source": "Tudo Timao",
       "color": "#c8a84b",
-      "title": "André envia e-mail ao Corinthians e pede rescisão por salários atrasados",
-      "url": "https://www.tudotimao.com.br/noticia/232593/andre-envia-e-mail-ao-corinthians-e-pede-rescisao-por-salarios-atrasados",
-      "time": "09/12 · 11:45",
-      "pubDate": "Wed, 09 Dec 2026 08:45:00 -0300"
-    },
-    {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Corinthians deve ter sete saídas no elenco para a temporada de 2027",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-sete-saidas-elenco-reformulacao-2027/",
-      "time": "09/12 · 08:00",
-      "pubDate": "Wed, 09 Dec 2026 08:00:32 +0000"
-    },
-    {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Com Corinthians, final da Supercopa sub-17 terá impedimento semiautomático",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/cbf-impedimento-semiautomatico-supercopas-sub-17-sub-20/",
-      "time": "09/12 · 03:12",
-      "pubDate": "Wed, 09 Dec 2026 03:12:07 +0000"
-    },
-    {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "André notifica Corinthians e ameaça ir à Justiça para rescindir contrato",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/andre-notifica-corinthians-e-ameaca-ir-a-justica-para-rescindir-contrato/",
-      "time": "09/12 · 03:00",
-      "pubDate": "Wed, 09 Dec 2026 03:00:46 +0000"
-    },
-    {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Corinthians mantém ponta e São Paulo assume vice-liderança do ranking feminino da CBF",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-lidera-e-sao-paulo-assume-vice-lideranca-do-ranking-feminino-da-cbf-confira/",
-      "time": "09/12 · 02:26",
-      "pubDate": "Wed, 09 Dec 2026 02:26:07 +0000"
-    },
-    {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Com risco de queda, Corinthians amarga déficit de R$ 392,2 milhões até outubro",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-deficit-392-milhoes-balancete-2026/",
-      "time": "08/12 · 23:46",
-      "pubDate": "Tue, 08 Dec 2026 23:46:10 +0000"
-    },
-    {
-      "source": "Bolavip",
-      "color": "#0055A5",
-      "title": "Breno Bidon, do Corinthians, recebe sondagem para jogar na Itália",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/breno-bidon-italia-corinthians]]>",
-      "time": "08/12 · 20:55",
-      "pubDate": "Tue, 08 Dec 2026 17:55:09 -0300"
-    },
-    {
-      "source": "Bolavip",
-      "color": "#0055A5",
-      "title": "Seedorf pede permanência de três jogadores no Corinthians em 2027",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/seedorf-2027-corinthians]]>",
-      "time": "08/12 · 18:01",
-      "pubDate": "Tue, 08 Dec 2026 15:01:58 -0300"
-    },
-    {
-      "source": "Bolavip",
-      "color": "#0055A5",
-      "title": "Fernando Diniz, ex-Corinthians, é contatado pelo Tigres, do México",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/fernando-diniz-tigres-corinthians]]>",
-      "time": "08/12 · 16:45",
-      "pubDate": "Tue, 08 Dec 2026 13:45:45 -0300"
-    },
-    {
-      "source": "Bolavip",
-      "color": "#0055A5",
-      "title": "Corinthians estuda +2 opções para novo executivo além de Diego Cerri",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/diego-cerri-corinthians-executivo]]>",
-      "time": "08/12 · 14:51",
-      "pubDate": "Tue, 08 Dec 2026 11:51:54 -0300"
-    },
-    {
-      "source": "Bolavip",
-      "color": "#0055A5",
-      "title": "Rodrigo Garro faz post emocionante ao Corinthians, elenco e torcedores",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/rodrigo-garro-corinthians]]>",
-      "time": "08/12 · 13:33",
-      "pubDate": "Tue, 08 Dec 2026 10:33:00 -0300"
-    },
-    {
-      "source": "Bolavip",
-      "color": "#0055A5",
-      "title": "Salários do Corinthians em 2026: quanto ganham os principais jogadores",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/salarios-jogadores-corinthians-2026]]>",
-      "time": "08/12 · 13:17",
-      "pubDate": "Tue, 08 Dec 2026 10:17:24 -0300"
-    },
-    {
-      "source": "Bolavip",
-      "color": "#0055A5",
-      "title": "Corinthians acerta com ex-jogador Ricardinho como dirigente",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/ricardinho-corinthians-novo-diretor]]>",
-      "time": "08/12 · 12:50",
-      "pubDate": "Tue, 08 Dec 2026 09:50:44 -0300"
-    },
-    {
-      "source": "Bolavip",
-      "color": "#0055A5",
-      "title": "Corinthians recebe proposta do Olympiacos por André e já recusou",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/andre-olympiacos-corinthians]]>",
-      "time": "08/12 · 12:03",
-      "pubDate": "Tue, 08 Dec 2026 09:03:14 -0300"
+      "title": "Depois de André e Yuri Alberto, Corinthians pode perder mais jogadores?",
+      "url": "https://www.tudotimao.com.br/noticia/232634/depois-de-andre-e-yuri-alberto-corinthians-pode-perder-mais-jogadores",
+      "time": "10/12 · 11:46",
+      "pubDate": "Thu, 10 Dec 2026 08:46:00 -0300"
     }
   ],
   "upcoming": [],
