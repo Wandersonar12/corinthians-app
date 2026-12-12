@@ -1,7 +1,103 @@
-// Gerado automaticamente em 12/12/2026, 00:53:36
+// Gerado automaticamente em 12/12/2026, 23:26:29
 const LIVE_DATA = {
-  "updatedAt": "2026-12-12T00:53:36.103Z",
+  "updatedAt": "2026-12-12T23:26:29.951Z",
   "news": [
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Corinthians paga R$ 6 milhões ao Toluca por Pedro Raul e evita transfer ban",
+      "url": "https://www.tudotimao.com.br/noticia/232763/corinthians-paga-r-6-milhoes-ao-toluca-por-pedro-raul-e-evita-transfer-ban",
+      "time": "12/12 · 22:04",
+      "pubDate": "Sat, 12 Dec 2026 19:04:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Corinthians decide não renovar contrato e Lingard deve deixar o clube",
+      "url": "https://www.tudotimao.com.br/noticia/232758/corinthians-decide-nao-renovar-contrato-e-lingard-deve-deixar-o-clube",
+      "time": "12/12 · 21:40",
+      "pubDate": "Sat, 12 Dec 2026 18:40:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Fagner revela dispensa por telefone após renovar contrato e critica antiga diretoria do Corinthians",
+      "url": "https://www.tudotimao.com.br/noticia/232762/fagner-revela-dispensa-por-telefone-apos-renovar-contrato-e-critica-antiga-diretoria-do-corinthians",
+      "time": "12/12 · 21:27",
+      "pubDate": "Sat, 12 Dec 2026 18:27:00 -0300"
+    },
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Flamengo e Corinthians provocam eliminado Palmeiras: “Mundial é para poucos”",
+      "url": "https://www.gazetaesportiva.com/times/palmeiras/flamengo-e-corinthians-provocam-eliminado-palmeiras-mundial-e-para-poucos/",
+      "time": "12/12 · 21:05",
+      "pubDate": "Sat, 12 Dec 2026 21:05:43 +0000"
+    },
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Há 44 anos, Corinthians derrotava o São Paulo e conquistava o Paulistão: confira fotos da campanha",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/ha-44-anos-corinthians-derrotava-o-sao-paulo-e-conquistava-o-paulistao-confira-fotos-da-campanha/",
+      "time": "12/12 · 16:53",
+      "pubDate": "Sat, 12 Dec 2026 16:53:12 +0000"
+    },
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Há 18 anos, Ronaldo Fenômeno era apresentado no Corinthians; relembre a incrível trajetória pelo Timão",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/ha-18-anos-ronaldo-fenomeno-era-apresentado-no-corinthians-relembre-a-incrivel-trajetoria-pelo-timao/",
+      "time": "12/12 · 16:42",
+      "pubDate": "Sat, 12 Dec 2026 16:42:44 +0000"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Corinthians mira ex-Valência como solução para a lateral-direita",
+      "url": "https://www.tudotimao.com.br/noticia/232747/corinthians-mira-ex-valencia-como-solucao-para-a-lateral-direita",
+      "time": "12/12 · 16:10",
+      "pubDate": "Sat, 12 Dec 2026 13:10:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Yuri Alberto alega que Corinthians deve um ano de direitos de imagem",
+      "url": "https://www.tudotimao.com.br/noticia/232743/yuri-alberto-alega-que-corinthians-deve-um-ano-de-direitos-de-imagem",
+      "time": "12/12 · 14:41",
+      "pubDate": "Sat, 12 Dec 2026 11:41:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Desempenho do Corinthians revela disparidade entre jogadores utilizados na temporada",
+      "url": "https://www.tudotimao.com.br/noticia/232742/desempenho-do-corinthians-revela-disparidade-entre-jogadores-utilizados-na-temporada",
+      "time": "12/12 · 13:25",
+      "pubDate": "Sat, 12 Dec 2026 10:25:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Corinthians estuda reestruturação brutal com saída de 14 jogadores",
+      "url": "https://www.tudotimao.com.br/noticia/232736/corinthians-estuda-reestruturacao-brutal-com-saida-de-14-jogadores",
+      "time": "12/12 · 11:21",
+      "pubDate": "Sat, 12 Dec 2026 08:21:00 -0300"
+    },
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "De artilheiro do Brasil à disputa judicial: relembre a passagem de Yuri Alberto pelo Corinthians",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/de-artilheiro-do-brasil-a-disputa-judicial-relembre-a-passagem-de-yuri-alberto-pelo-corinthians/",
+      "time": "12/12 · 10:00",
+      "pubDate": "Sat, 12 Dec 2026 10:00:54 +0000"
+    },
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Corinthians vence o Bauru Basket e emplaca quinta vitória seguida no NBB",
+      "url": "https://www.gazetaesportiva.com/campeonatos/nbb-novo-basquete-brasil/corinthians-vence-o-bauru-basket-e-emplaca-quinta-vitoria-seguida-no-nbb/",
+      "time": "12/12 · 01:39",
+      "pubDate": "Sat, 12 Dec 2026 01:39:58 +0000"
+    },
     {
       "source": "Bolavip",
       "color": "#0055A5",
@@ -51,38 +147,6 @@ const LIVE_DATA = {
       "pubDate": "Fri, 11 Dec 2026 19:45:41 +0000"
     },
     {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Corinthians e Yuri Alberto terminam audiência sem acordo; entenda o impasse",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-e-yuri-alberto-terminam-audiencia-sem-acordo-entenda-o-impasse/",
-      "time": "11/12 · 17:17",
-      "pubDate": "Fri, 11 Dec 2026 17:17:42 +0000"
-    },
-    {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Corinthians obtém efeito suspensivo e reverte liminar de André",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-obtem-efeito-suspensivo-e-reverte-liminar-de-andre/",
-      "time": "11/12 · 16:45",
-      "pubDate": "Fri, 11 Dec 2026 16:45:04 +0000"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Urgente: Corinthians suspende liminar de André, e volante volta a ter vínculo com o clube",
-      "url": "https://www.tudotimao.com.br/noticia/232701/urgente-corinthians-suspende-liminar-de-andre-e-volante-volta-a-ter-vinculo-com-o-clube",
-      "time": "11/12 · 16:39",
-      "pubDate": "Fri, 11 Dec 2026 13:39:00 -0300"
-    },
-    {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Corinthians nomeia Luiz Alberto Bussab como novo diretor jurídico",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-nomeia-luiz-alberto-bussab-como-novo-diretor-juridico/",
-      "time": "11/12 · 15:48",
-      "pubDate": "Fri, 11 Dec 2026 15:48:38 +0000"
-    },
-    {
       "source": "Bolavip",
       "color": "#0055A5",
       "title": "Lingard, do Corinthians, é procurado pelo FC Seoul e prioriza Europa",
@@ -121,70 +185,6 @@ const LIVE_DATA = {
       "url": "<![CDATA[https://br.bolavip.com/corinthians/fagner-corinthians-cruzeiro]]>",
       "time": "11/12 · 12:12",
       "pubDate": "Fri, 11 Dec 2026 09:12:29 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Seedorf pode começar 2027 sem Yuri Alberto, André e Kaio César no Corinthians",
-      "url": "https://www.tudotimao.com.br/noticia/232687/seedorf-pode-comecar-2027-sem-yuri-alberto-andre-e-kaio-cesar-no-corinthians",
-      "time": "11/12 · 11:50",
-      "pubDate": "Fri, 11 Dec 2026 08:50:00 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Com posse de Janikian suspensa, Armando Mendonça assume o Corinthians até o fim do ano",
-      "url": "https://www.tudotimao.com.br/noticia/232685/com-posse-de-janikian-suspensa-armando-mendonca-assume-o-corinthians-ate-o-fim-do-ano",
-      "time": "11/12 · 11:47",
-      "pubDate": "Fri, 11 Dec 2026 08:47:00 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Corinthians recorre à Justiça comum e suspende sanções, mas Fifa mantém transfer ban firme",
-      "url": "https://www.tudotimao.com.br/noticia/232683/corinthians-recorre-a-justica-comum-e-suspende-sancoes-mas-fifa-mantem-transfer-ban-firme",
-      "time": "11/12 · 11:43",
-      "pubDate": "Fri, 11 Dec 2026 08:43:00 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Corinthians prioriza regularização salarial e evita ações judiciais com novo aporte de R$ 65 milhões",
-      "url": "https://www.tudotimao.com.br/noticia/232686/corinthians-prioriza-regularizacao-salarial-e-evita-acoes-judiciais-com-novo-aporte-de-r-65-milhoes",
-      "time": "11/12 · 11:42",
-      "pubDate": "Fri, 11 Dec 2026 08:42:00 -0300"
-    },
-    {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Bastidores: Corinthians busca conciliação com André após guerra de narrativas",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-andre-acordo-rescisao-napoli/",
-      "time": "11/12 · 07:00",
-      "pubDate": "Fri, 11 Dec 2026 07:00:11 +0000"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Ryan retorna ao Corinthians após fim de empréstimo no Fortaleza",
-      "url": "https://www.tudotimao.com.br/noticia/232671/ryan-retorna-ao-corinthians-apos-fim-de-emprestimo-no-fortaleza",
-      "time": "10/12 · 23:35",
-      "pubDate": "Thu, 10 Dec 2026 20:35:00 -0300"
-    },
-    {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Corinthians lança nova coleção de uniformes de treino para a temporada 2027",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-lanca-nova-colecao-de-uniformes-de-treino-para-a-temporada-2027/",
-      "time": "10/12 · 23:04",
-      "pubDate": "Thu, 10 Dec 2026 23:04:39 +0000"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Corinthians fecha outubro de 2026 com rombo de R$ 392,2 milhões e dívida total de R$ 2,8 bilhões",
-      "url": "https://www.tudotimao.com.br/noticia/232669/corinthians-fecha-outubro-de-2026-com-rombo-de-r-392-2-milhoes-e-divida-total-de-r-2-8-bilhoes",
-      "time": "10/12 · 22:32",
-      "pubDate": "Thu, 10 Dec 2026 19:32:00 -0300"
     },
     {
       "source": "Bolavip",
