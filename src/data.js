@@ -1,38 +1,118 @@
-// Gerado automaticamente em 12/12/2026, 23:26:29
+// Gerado automaticamente em 13/12/2026, 23:16:27
 const LIVE_DATA = {
-  "updatedAt": "2026-12-12T23:26:29.951Z",
+  "updatedAt": "2026-12-13T23:16:27.848Z",
   "news": [
     {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Corinthians paga R$ 6 milhões ao Toluca por Pedro Raul e evita transfer ban",
-      "url": "https://www.tudotimao.com.br/noticia/232763/corinthians-paga-r-6-milhoes-ao-toluca-por-pedro-raul-e-evita-transfer-ban",
-      "time": "12/12 · 22:04",
-      "pubDate": "Sat, 12 Dec 2026 19:04:00 -0300"
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Presidente em exercício do Corinthians critica Yuri Alberto e promete pagar transfer ban",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/presidente-corinthians-critica-yuri-alberto-transfer-ban/",
+      "time": "13/12 · 23:06",
+      "pubDate": "Sun, 13 Dec 2026 23:06:47 +0000"
     },
     {
       "source": "Tudo Timao",
       "color": "#c8a84b",
-      "title": "Corinthians decide não renovar contrato e Lingard deve deixar o clube",
-      "url": "https://www.tudotimao.com.br/noticia/232758/corinthians-decide-nao-renovar-contrato-e-lingard-deve-deixar-o-clube",
-      "time": "12/12 · 21:40",
-      "pubDate": "Sat, 12 Dec 2026 18:40:00 -0300"
+      "title": "Novo diretor jurídico do Corinthians assume em meio a desafios legais e sanções",
+      "url": "https://www.tudotimao.com.br/noticia/232779/novo-diretor-juridico-do-corinthians-assume-em-meio-a-desafios-legais-e-sancoes",
+      "time": "13/12 · 18:49",
+      "pubDate": "Sun, 13 Dec 2026 15:49:00 -0300"
     },
     {
       "source": "Tudo Timao",
       "color": "#c8a84b",
-      "title": "Fagner revela dispensa por telefone após renovar contrato e critica antiga diretoria do Corinthians",
-      "url": "https://www.tudotimao.com.br/noticia/232762/fagner-revela-dispensa-por-telefone-apos-renovar-contrato-e-critica-antiga-diretoria-do-corinthians",
-      "time": "12/12 · 21:27",
-      "pubDate": "Sat, 12 Dec 2026 18:27:00 -0300"
+      "title": "Hugo Souza é líder em estatística pelo Corinthians no Brasileirão 2026",
+      "url": "https://www.tudotimao.com.br/noticia/232778/hugo-souza-e-lider-em-estatistica-pelo-corinthians-no-brasileirao-2026",
+      "time": "13/12 · 18:25",
+      "pubDate": "Sun, 13 Dec 2026 15:25:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Corinthians provoca ex-goleiro nas redes sociais após eliminação no Mundial",
+      "url": "https://www.tudotimao.com.br/noticia/232772/corinthians-provoca-ex-goleiro-nas-redes-sociais-apos-eliminacao-no-mundial",
+      "time": "13/12 · 17:25",
+      "pubDate": "Sun, 13 Dec 2026 14:25:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Corinthians busca quantia milionária para evitar rebaixamento em 2026",
+      "url": "https://www.tudotimao.com.br/noticia/232775/corinthians-busca-quantia-milionaria-para-evitar-rebaixamento-em-2026",
+      "time": "13/12 · 16:38",
+      "pubDate": "Sun, 13 Dec 2026 13:38:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Corinthians lidera avaliação de mercado no Brasil com 136,8 milhões de euros",
+      "url": "https://www.tudotimao.com.br/noticia/232773/corinthians-lidera-avaliacao-de-mercado-no-brasil-com-136-8-milhoes-de-euros",
+      "time": "13/12 · 16:03",
+      "pubDate": "Sun, 13 Dec 2026 13:03:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "123 tentativas! Veja onde Kaio César, Garro e Memphis ficaram no ranking de dribles do Corinthians",
+      "url": "https://www.tudotimao.com.br/noticia/232767/123-tentativas-veja-onde-kaio-cesar-garro-e-memphis-ficaram-no-ranking-de-dribles-do-corinthians",
+      "time": "13/12 · 11:54",
+      "pubDate": "Sun, 13 Dec 2026 08:54:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Corinthians pode antecipar acordo de R$ 7 milhões para evitar perda de seis pontos",
+      "url": "https://www.tudotimao.com.br/noticia/232768/corinthians-pode-antecipar-acordo-de-r-7-milhoes-para-evitar-perda-de-seis-pontos",
+      "time": "13/12 · 11:51",
+      "pubDate": "Sun, 13 Dec 2026 08:51:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Título inédito e melhor ataque! Como Guilherme Nascimento fez o Corinthians campeão brasileiro sub-17",
+      "url": "https://www.tudotimao.com.br/noticia/232770/titulo-inedito-e-melhor-ataque-como-guilherme-nascimento-fez-o-corinthians-campeao-brasileiro-sub-17",
+      "time": "13/12 · 11:46",
+      "pubDate": "Sun, 13 Dec 2026 08:46:00 -0300"
+    },
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Com queda do Palmeiras, Corinthians segue como último sul-americano a ganhar o Mundial",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-segue-como-ultimo-campeao-mundial-sul-americano-apos-queda-do-palmeiras/",
+      "time": "13/12 · 10:00",
+      "pubDate": "Sun, 13 Dec 2026 10:00:59 +0000"
     },
     {
       "source": "Gazeta Esportiva",
       "color": "#E5820A",
       "title": "Flamengo e Corinthians provocam eliminado Palmeiras: “Mundial é para poucos”",
-      "url": "https://www.gazetaesportiva.com/times/palmeiras/flamengo-e-corinthians-provocam-eliminado-palmeiras-mundial-e-para-poucos/",
+      "url": "https://www.gazetaesportiva.com/campeonatos/copa-intercontinental/flamengo-e-corinthians-provocam-eliminado-palmeiras-mundial-e-para-poucos/",
       "time": "12/12 · 21:05",
       "pubDate": "Sat, 12 Dec 2026 21:05:43 +0000"
+    },
+    {
+      "source": "Bolavip",
+      "color": "#0055A5",
+      "title": "Corinthians perde Kaio César após acordo fechado para jogar no Vasco",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/kaio-cesar-corinthians-vasco-mercado]]>",
+      "time": "12/12 · 21:03",
+      "pubDate": "Sat, 12 Dec 2026 18:03:06 -0300"
+    },
+    {
+      "source": "Bolavip",
+      "color": "#0055A5",
+      "title": "Corinthians é ágil e acerta pagamento de R$ 6 milhões por Pedro Raul",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/corinthians-pedro-raul-toluca-armando-mendonca]]>",
+      "time": "12/12 · 18:08",
+      "pubDate": "Sat, 12 Dec 2026 15:08:21 -0300"
+    },
+    {
+      "source": "Bolavip",
+      "color": "#0055A5",
+      "title": "Corinthians pode ter que pagar Zenit com saída de Yuri Alberto",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/corinthians-pode-pagar-zenit-saida-yuri-alberto]]>",
+      "time": "12/12 · 18:02",
+      "pubDate": "Sat, 12 Dec 2026 15:02:58 -0300"
     },
     {
       "source": "Gazeta Esportiva",
@@ -51,34 +131,10 @@ const LIVE_DATA = {
       "pubDate": "Sat, 12 Dec 2026 16:42:44 +0000"
     },
     {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Corinthians mira ex-Valência como solução para a lateral-direita",
-      "url": "https://www.tudotimao.com.br/noticia/232747/corinthians-mira-ex-valencia-como-solucao-para-a-lateral-direita",
-      "time": "12/12 · 16:10",
-      "pubDate": "Sat, 12 Dec 2026 13:10:00 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Yuri Alberto alega que Corinthians deve um ano de direitos de imagem",
-      "url": "https://www.tudotimao.com.br/noticia/232743/yuri-alberto-alega-que-corinthians-deve-um-ano-de-direitos-de-imagem",
-      "time": "12/12 · 14:41",
-      "pubDate": "Sat, 12 Dec 2026 11:41:00 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Desempenho do Corinthians revela disparidade entre jogadores utilizados na temporada",
-      "url": "https://www.tudotimao.com.br/noticia/232742/desempenho-do-corinthians-revela-disparidade-entre-jogadores-utilizados-na-temporada",
-      "time": "12/12 · 13:25",
-      "pubDate": "Sat, 12 Dec 2026 10:25:00 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Corinthians estuda reestruturação brutal com saída de 14 jogadores",
-      "url": "https://www.tudotimao.com.br/noticia/232736/corinthians-estuda-reestruturacao-brutal-com-saida-de-14-jogadores",
+      "source": "Bolavip",
+      "color": "#0055A5",
+      "title": "Kaio César, do Corinthians, desperta interesse de 5 clubes da Europa",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/kaio-cesar-europa-corinthians]]>",
       "time": "12/12 · 11:21",
       "pubDate": "Sat, 12 Dec 2026 08:21:00 -0300"
     },
@@ -99,22 +155,6 @@ const LIVE_DATA = {
       "pubDate": "Sat, 12 Dec 2026 01:39:58 +0000"
     },
     {
-      "source": "Bolavip",
-      "color": "#0055A5",
-      "title": "Kaio César, do Corinthians, desperta interesse de 5 clubes da Europa",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/kaio-cesar-europa-corinthians]]>",
-      "time": "11/12 · 23:51",
-      "pubDate": "Fri, 11 Dec 2026 20:51:16 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Corinthians tem até 31 de dezembro para pagar R$ 5,5 milhões e evitar rebaixamento",
-      "url": "https://www.tudotimao.com.br/noticia/232733/corinthians-tem-ate-31-de-dezembro-para-pagar-r-5-5-milhoes-e-evitar-rebaixamento",
-      "time": "11/12 · 23:36",
-      "pubDate": "Fri, 11 Dec 2026 20:36:00 -0300"
-    },
-    {
       "source": "Gazeta Esportiva",
       "color": "#E5820A",
       "title": "Corinthians usa dinheiro da Ticketmaster para quitar dívida com empresário de Carrillo",
@@ -129,22 +169,6 @@ const LIVE_DATA = {
       "url": "<![CDATA[https://br.bolavip.com/corinthians/justica-autoriza-rescisao-yuri-alberto-corinthians]]>",
       "time": "11/12 · 20:16",
       "pubDate": "Fri, 11 Dec 2026 17:16:06 -0300"
-    },
-    {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Justiça concede liminar, e Yuri Alberto fica livre para deixar o Corinthians",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/justica-concede-liminar-e-yuri-alberto-fica-livre-para-deixar-o-corinthians/",
-      "time": "11/12 · 19:56",
-      "pubDate": "Fri, 11 Dec 2026 19:56:56 +0000"
-    },
-    {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Corinthians paga salários atrasados de funcionários, mas elenco segue com pendências",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-paga-salarios-atrasados-de-funcionarios-mas-elenco-segue-sem-receber/",
-      "time": "11/12 · 19:45",
-      "pubDate": "Fri, 11 Dec 2026 19:45:41 +0000"
     },
     {
       "source": "Bolavip",
@@ -165,34 +189,10 @@ const LIVE_DATA = {
     {
       "source": "Bolavip",
       "color": "#0055A5",
-      "title": "Justiça adia posse de novo presidente do Corinthians",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/corinthians-sergi-janikian-justica-posse]]>",
-      "time": "11/12 · 12:52",
-      "pubDate": "Fri, 11 Dec 2026 09:52:33 -0300"
-    },
-    {
-      "source": "Bolavip",
-      "color": "#0055A5",
       "title": "Casagrande aponta traidores e culpados pela situação grave do Corinthians",
       "url": "<![CDATA[https://br.bolavip.com/corinthians/casagrande-corinthians]]>",
       "time": "11/12 · 12:41",
       "pubDate": "Fri, 11 Dec 2026 09:41:44 -0300"
-    },
-    {
-      "source": "Bolavip",
-      "color": "#0055A5",
-      "title": "Fagner abre o jogo sobre relação após 11 meses da rescisão no Corinthians",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/fagner-corinthians-cruzeiro]]>",
-      "time": "11/12 · 12:12",
-      "pubDate": "Fri, 11 Dec 2026 09:12:29 -0300"
-    },
-    {
-      "source": "Bolavip",
-      "color": "#0055A5",
-      "title": "Bayern de Munique quer Yuri Alberto, do Corinthians, diz Craque Neto",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/bayern-de-munique-yuri-alberto-corinthians-craque-neto]]>",
-      "time": "10/12 · 20:09",
-      "pubDate": "Thu, 10 Dec 2026 17:09:16 -0300"
     }
   ],
   "upcoming": [],
