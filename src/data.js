@@ -1,7 +1,127 @@
-// Gerado automaticamente em 13/12/2026, 23:16:27
+// Gerado automaticamente em 15/12/2026, 04:08:33
 const LIVE_DATA = {
-  "updatedAt": "2026-12-13T23:16:27.848Z",
+  "updatedAt": "2026-12-15T04:08:33.076Z",
   "news": [
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Conselho do Corinthians reprova orçamento para 2027; saiba detalhes",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/conselho-do-corinthians-reprova-orcamento-para-2027-saiba-detalhes/",
+      "time": "15/12 · 00:50",
+      "pubDate": "Tue, 15 Dec 2026 00:50:51 +0000"
+    },
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Corinthians x Athletico-PR: veja onde assistir à final da Supercopa Sub-17",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-x-athletico-pr-veja-onde-assistir-a-final-da-supercopa-sub-17/",
+      "time": "14/12 · 23:00",
+      "pubDate": "Mon, 14 Dec 2026 23:00:22 +0000"
+    },
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Pedro Raul vê saída do Corinthians para o Vila Nova com bons olhos; entenda",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/pedro-raul-ve-saida-do-corinthians-para-o-vila-nova-com-bons-olhos-entenda/",
+      "time": "14/12 · 22:56",
+      "pubDate": "Mon, 14 Dec 2026 22:56:37 +0000"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Corinthians sobe sete posições no ranking da Conmebol",
+      "url": "https://www.tudotimao.com.br/noticia/232810/corinthians-sobe-sete-posicoes-no-ranking-da-conmebol",
+      "time": "14/12 · 22:38",
+      "pubDate": "Mon, 14 Dec 2026 19:38:00 -0300"
+    },
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Corinthians e André reiniciam conversas, mas temem desistência do Napoli",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-e-andre-reiniciam-conversas-mas-temem-napoli-retirar-proposta/",
+      "time": "14/12 · 22:13",
+      "pubDate": "Mon, 14 Dec 2026 22:13:03 +0000"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Corinthians deve mais de R$ 6 milhões e tem até 31 de dezembro para evitar perda de pontos",
+      "url": "https://www.tudotimao.com.br/noticia/232808/corinthians-deve-mais-de-r-6-milhoes-e-tem-ate-31-de-dezembro-para-evitar-perda-de-pontos",
+      "time": "14/12 · 21:46",
+      "pubDate": "Mon, 14 Dec 2026 18:46:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Matheus Bidu se recupera de cirurgia e mira pré-temporada pelo Corinthians",
+      "url": "https://www.tudotimao.com.br/noticia/232806/matheus-bidu-se-recupera-de-cirurgia-e-mira-pre-temporada-pelo-corinthians",
+      "time": "14/12 · 20:28",
+      "pubDate": "Mon, 14 Dec 2026 17:28:00 -0300"
+    },
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Lateral do Corinthians, Matheus Bidu passa por cirurgia para tratar h��rnia",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/lateral-do-corinthians-matheus-bidu-passa-por-cirurgia-para-tratar-hernia/",
+      "time": "14/12 · 20:05",
+      "pubDate": "Mon, 14 Dec 2026 20:05:03 +0000"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Corinthians se aproxima de acertar venda de André por valor reduzido; entenda",
+      "url": "https://www.tudotimao.com.br/noticia/232801/corinthians-se-aproxima-de-acertar-venda-de-andre-por-valor-reduzido-entenda",
+      "time": "14/12 · 19:44",
+      "pubDate": "Mon, 14 Dec 2026 16:44:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Fax, PDF e Mundial: presidente do Corinthians cutuca o Palmeiras após eliminação",
+      "url": "https://www.tudotimao.com.br/noticia/232790/fax-pdf-e-mundial-presidente-do-corinthians-cutuca-o-palmeiras-apos-eliminacao",
+      "time": "14/12 · 13:36",
+      "pubDate": "Mon, 14 Dec 2026 10:36:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Donelli encerra ciclo de 16 anos no Corinthians e parte rumo ao desafio nos Emirados Árabes",
+      "url": "https://www.tudotimao.com.br/noticia/232791/donelli-encerra-ciclo-de-16-anos-no-corinthians-e-parte-rumo-ao-desafio-nos-emirados-arabes",
+      "time": "14/12 · 13:33",
+      "pubDate": "Mon, 14 Dec 2026 10:33:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "54 jogos e nenhuma lesão muscular! O segredo de Gustavo Henrique no Corinthians é revelado",
+      "url": "https://www.tudotimao.com.br/noticia/232787/54-jogos-e-nenhuma-lesao-muscular-o-segredo-de-gustavo-henrique-no-corinthians-e-revelado",
+      "time": "14/12 · 11:33",
+      "pubDate": "Mon, 14 Dec 2026 08:33:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Quanto ganha o paredão? Salário de Hugo Souza no Corinthians é revelado",
+      "url": "https://www.tudotimao.com.br/noticia/232786/quanto-ganha-o-paredao-salario-de-hugo-souza-no-corinthians-e-revelado",
+      "time": "14/12 · 11:31",
+      "pubDate": "Mon, 14 Dec 2026 08:31:00 -0300"
+    },
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Em ano de altos e baixos, Garro iguala melhor marca como &#8216;garçom&#8217; pelo Corinthians",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/garro-iguala-melhor-marca-assistencias-corinthians/",
+      "time": "14/12 · 10:00",
+      "pubDate": "Mon, 14 Dec 2026 10:00:55 +0000"
+    },
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Livre no mercado, Rodrigo Caetano não será diretor do Corinthians",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-rodrigo-caetano-departamento-futebol/",
+      "time": "14/12 · 02:19",
+      "pubDate": "Mon, 14 Dec 2026 02:19:07 +0000"
+    },
     {
       "source": "Gazeta Esportiva",
       "color": "#E5820A",
@@ -11,84 +131,12 @@ const LIVE_DATA = {
       "pubDate": "Sun, 13 Dec 2026 23:06:47 +0000"
     },
     {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Novo diretor jurídico do Corinthians assume em meio a desafios legais e sanções",
-      "url": "https://www.tudotimao.com.br/noticia/232779/novo-diretor-juridico-do-corinthians-assume-em-meio-a-desafios-legais-e-sancoes",
-      "time": "13/12 · 18:49",
-      "pubDate": "Sun, 13 Dec 2026 15:49:00 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Hugo Souza é líder em estatística pelo Corinthians no Brasileirão 2026",
-      "url": "https://www.tudotimao.com.br/noticia/232778/hugo-souza-e-lider-em-estatistica-pelo-corinthians-no-brasileirao-2026",
-      "time": "13/12 · 18:25",
-      "pubDate": "Sun, 13 Dec 2026 15:25:00 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Corinthians provoca ex-goleiro nas redes sociais após eliminação no Mundial",
-      "url": "https://www.tudotimao.com.br/noticia/232772/corinthians-provoca-ex-goleiro-nas-redes-sociais-apos-eliminacao-no-mundial",
-      "time": "13/12 · 17:25",
-      "pubDate": "Sun, 13 Dec 2026 14:25:00 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Corinthians busca quantia milionária para evitar rebaixamento em 2026",
-      "url": "https://www.tudotimao.com.br/noticia/232775/corinthians-busca-quantia-milionaria-para-evitar-rebaixamento-em-2026",
-      "time": "13/12 · 16:38",
-      "pubDate": "Sun, 13 Dec 2026 13:38:00 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Corinthians lidera avaliação de mercado no Brasil com 136,8 milhões de euros",
-      "url": "https://www.tudotimao.com.br/noticia/232773/corinthians-lidera-avaliacao-de-mercado-no-brasil-com-136-8-milhoes-de-euros",
-      "time": "13/12 · 16:03",
-      "pubDate": "Sun, 13 Dec 2026 13:03:00 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "123 tentativas! Veja onde Kaio César, Garro e Memphis ficaram no ranking de dribles do Corinthians",
-      "url": "https://www.tudotimao.com.br/noticia/232767/123-tentativas-veja-onde-kaio-cesar-garro-e-memphis-ficaram-no-ranking-de-dribles-do-corinthians",
-      "time": "13/12 · 11:54",
-      "pubDate": "Sun, 13 Dec 2026 08:54:00 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Corinthians pode antecipar acordo de R$ 7 milhões para evitar perda de seis pontos",
-      "url": "https://www.tudotimao.com.br/noticia/232768/corinthians-pode-antecipar-acordo-de-r-7-milhoes-para-evitar-perda-de-seis-pontos",
-      "time": "13/12 · 11:51",
-      "pubDate": "Sun, 13 Dec 2026 08:51:00 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Título inédito e melhor ataque! Como Guilherme Nascimento fez o Corinthians campeão brasileiro sub-17",
-      "url": "https://www.tudotimao.com.br/noticia/232770/titulo-inedito-e-melhor-ataque-como-guilherme-nascimento-fez-o-corinthians-campeao-brasileiro-sub-17",
-      "time": "13/12 · 11:46",
-      "pubDate": "Sun, 13 Dec 2026 08:46:00 -0300"
-    },
-    {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Com queda do Palmeiras, Corinthians segue como último sul-americano a ganhar o Mundial",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-segue-como-ultimo-campeao-mundial-sul-americano-apos-queda-do-palmeiras/",
-      "time": "13/12 · 10:00",
-      "pubDate": "Sun, 13 Dec 2026 10:00:59 +0000"
-    },
-    {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Flamengo e Corinthians provocam eliminado Palmeiras: “Mundial é para poucos”",
-      "url": "https://www.gazetaesportiva.com/campeonatos/copa-intercontinental/flamengo-e-corinthians-provocam-eliminado-palmeiras-mundial-e-para-poucos/",
-      "time": "12/12 · 21:05",
-      "pubDate": "Sat, 12 Dec 2026 21:05:43 +0000"
+      "source": "Bolavip",
+      "color": "#0055A5",
+      "title": "Corinthians segue sendo último sul-americano campeão do mundo após queda do Palmeiras",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/corinthians-segue-sendo-ultimo-sul-americano-campeao-do-mundo-apos-queda-do-palmeiras]]>",
+      "time": "13/12 · 17:53",
+      "pubDate": "Sun, 13 Dec 2026 14:53:06 -0300"
     },
     {
       "source": "Bolavip",
@@ -115,52 +163,12 @@ const LIVE_DATA = {
       "pubDate": "Sat, 12 Dec 2026 15:02:58 -0300"
     },
     {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Há 44 anos, Corinthians derrotava o São Paulo e conquistava o Paulistão: confira fotos da campanha",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/ha-44-anos-corinthians-derrotava-o-sao-paulo-e-conquistava-o-paulistao-confira-fotos-da-campanha/",
-      "time": "12/12 · 16:53",
-      "pubDate": "Sat, 12 Dec 2026 16:53:12 +0000"
-    },
-    {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Há 18 anos, Ronaldo Fenômeno era apresentado no Corinthians; relembre a incrível trajetória pelo Timão",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/ha-18-anos-ronaldo-fenomeno-era-apresentado-no-corinthians-relembre-a-incrivel-trajetoria-pelo-timao/",
-      "time": "12/12 · 16:42",
-      "pubDate": "Sat, 12 Dec 2026 16:42:44 +0000"
-    },
-    {
       "source": "Bolavip",
       "color": "#0055A5",
       "title": "Kaio César, do Corinthians, desperta interesse de 5 clubes da Europa",
       "url": "<![CDATA[https://br.bolavip.com/corinthians/kaio-cesar-europa-corinthians]]>",
       "time": "12/12 · 11:21",
       "pubDate": "Sat, 12 Dec 2026 08:21:00 -0300"
-    },
-    {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "De artilheiro do Brasil à disputa judicial: relembre a passagem de Yuri Alberto pelo Corinthians",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/de-artilheiro-do-brasil-a-disputa-judicial-relembre-a-passagem-de-yuri-alberto-pelo-corinthians/",
-      "time": "12/12 · 10:00",
-      "pubDate": "Sat, 12 Dec 2026 10:00:54 +0000"
-    },
-    {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Corinthians vence o Bauru Basket e emplaca quinta vitória seguida no NBB",
-      "url": "https://www.gazetaesportiva.com/campeonatos/nbb-novo-basquete-brasil/corinthians-vence-o-bauru-basket-e-emplaca-quinta-vitoria-seguida-no-nbb/",
-      "time": "12/12 · 01:39",
-      "pubDate": "Sat, 12 Dec 2026 01:39:58 +0000"
-    },
-    {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Corinthians usa dinheiro da Ticketmaster para quitar dívida com empresário de Carrillo",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-usa-dinheiro-da-ticketmaster-para-quitar-divida-com-empresario-de-carrillo/",
-      "time": "11/12 · 21:29",
-      "pubDate": "Fri, 11 Dec 2026 21:29:17 +0000"
     },
     {
       "source": "Bolavip",
@@ -185,14 +193,6 @@ const LIVE_DATA = {
       "url": "<![CDATA[https://br.bolavip.com/corinthians/pedro-raul-corinthians-vila-nova]]>",
       "time": "11/12 · 14:11",
       "pubDate": "Fri, 11 Dec 2026 11:11:18 -0300"
-    },
-    {
-      "source": "Bolavip",
-      "color": "#0055A5",
-      "title": "Casagrande aponta traidores e culpados pela situação grave do Corinthians",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/casagrande-corinthians]]>",
-      "time": "11/12 · 12:41",
-      "pubDate": "Fri, 11 Dec 2026 09:41:44 -0300"
     }
   ],
   "upcoming": [],
