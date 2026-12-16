@@ -1,7 +1,127 @@
-// Gerado automaticamente em 15/12/2026, 04:08:33
+// Gerado automaticamente em 16/12/2026, 03:17:15
 const LIVE_DATA = {
-  "updatedAt": "2026-12-15T04:08:33.076Z",
+  "updatedAt": "2026-12-16T03:17:15.856Z",
   "news": [
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Goleiro do Corinthians celebra temporada após título da Supercopa sub-17",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/milane-celebra-titulos-supercopa-sub-17/",
+      "time": "16/12 · 01:27",
+      "pubDate": "Wed, 16 Dec 2026 01:27:22 +0000"
+    },
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Sob olhar de Ricardinho, Corinthians bate Athletico e ganha Supercopa sub-17",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-athletico-pr-15-12-2026-supercopa-sub-17/",
+      "time": "16/12 · 00:58",
+      "pubDate": "Wed, 16 Dec 2026 00:58:01 +0000"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Corinthians acerta contratação de executivo de saúde do clube",
+      "url": "https://www.tudotimao.com.br/noticia/232863/corinthians-acerta-contratacao-de-executivo-de-saude-do-clube",
+      "time": "15/12 · 23:41",
+      "pubDate": "Tue, 15 Dec 2026 20:41:00 -0300"
+    },
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Corinthians e André se alinham para viabilizar venda sem disputa judicial",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-acordo-andre-interesse-deportivo-la-coruna/",
+      "time": "15/12 · 22:10",
+      "pubDate": "Tue, 15 Dec 2026 22:10:54 +0000"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Corinthians arquiteta renovação com quatro jogadores; confira",
+      "url": "https://www.tudotimao.com.br/noticia/232856/corinthians-arquiteta-renovacao-com-quatro-jogadores-confira",
+      "time": "15/12 · 21:52",
+      "pubDate": "Tue, 15 Dec 2026 18:52:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Justiça nega pedido do Corinthians e mantém suspensão da posse de Sergio Janikian",
+      "url": "https://www.tudotimao.com.br/noticia/232854/justica-nega-pedido-do-corinthians-e-mantem-suspensao-da-posse-de-sergio-janikian",
+      "time": "15/12 · 21:33",
+      "pubDate": "Tue, 15 Dec 2026 18:33:00 -0300"
+    },
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Corinthians consegue liminar na Justiça e suspende rescisão contratual de Yuri Alberto",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-reverte-liminar-rescisao-yuri-alberto/",
+      "time": "15/12 · 21:16",
+      "pubDate": "Tue, 15 Dec 2026 21:16:00 +0000"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Corinthians consegue liminar e barra saída de Yuri Alberto",
+      "url": "https://www.tudotimao.com.br/noticia/232851/corinthians-consegue-liminar-e-barra-saida-de-yuri-alberto",
+      "time": "15/12 · 21:07",
+      "pubDate": "Tue, 15 Dec 2026 18:07:00 -0300"
+    },
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Justiça nega pedido do Corinthians e mantém suspensão da posse de Janikian",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/justica-mantem-posse-eleitos-corinthians-suspensa/",
+      "time": "15/12 · 20:19",
+      "pubDate": "Tue, 15 Dec 2026 20:19:30 +0000"
+    },
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Corinthians anuncia retorno de André Jorge para comandar área de saúde e performance",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-andre-jorge-executivo-saude-performance/",
+      "time": "15/12 · 18:19",
+      "pubDate": "Tue, 15 Dec 2026 18:19:39 +0000"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Quanto ganha Gustavo Henrique? Veja o peso do salário do zagueiro no Corinthians",
+      "url": "https://www.tudotimao.com.br/noticia/232828/quanto-ganha-gustavo-henrique-veja-o-peso-do-salario-do-zagueiro-no-corinthians",
+      "time": "15/12 · 13:55",
+      "pubDate": "Tue, 15 Dec 2026 10:55:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "O que aconteceu com Memphis? Atacante termina 2026 com um gol pelo Corinthians",
+      "url": "https://www.tudotimao.com.br/noticia/232829/o-que-aconteceu-com-memphis-atacante-termina-2026-com-um-gol-pelo-corinthians",
+      "time": "15/12 · 13:51",
+      "pubDate": "Tue, 15 Dec 2026 10:51:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Palmeiras cai na Intercontinental e ouve provocação do presidente do Corinthians",
+      "url": "https://www.tudotimao.com.br/noticia/232830/palmeiras-cai-na-intercontinental-e-ouve-provocacao-do-presidente-do-corinthians",
+      "time": "15/12 · 13:50",
+      "pubDate": "Tue, 15 Dec 2026 10:50:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Corinthians se prepara para oficializar contrato de 3 anos com a joia Miguel Moscardo, artilheiro sub-17",
+      "url": "https://www.tudotimao.com.br/noticia/232831/corinthians-se-prepara-para-oficializar-contrato-de-3-anos-com-a-joia-miguel-moscardo-artilheiro-sub-17",
+      "time": "15/12 · 13:48",
+      "pubDate": "Tue, 15 Dec 2026 10:48:00 -0300"
+    },
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Bidon termina 2026 como jogador de linha com mais jogos pelo Corinthians",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/bidon-termina-2026-como-jogador-de-linha-com-mais-jogos-pelo-corinthians/",
+      "time": "15/12 · 10:00",
+      "pubDate": "Tue, 15 Dec 2026 10:00:41 +0000"
+    },
     {
       "source": "Gazeta Esportiva",
       "color": "#E5820A",
@@ -9,126 +129,6 @@ const LIVE_DATA = {
       "url": "https://www.gazetaesportiva.com/times/corinthians/conselho-do-corinthians-reprova-orcamento-para-2027-saiba-detalhes/",
       "time": "15/12 · 00:50",
       "pubDate": "Tue, 15 Dec 2026 00:50:51 +0000"
-    },
-    {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Corinthians x Athletico-PR: veja onde assistir à final da Supercopa Sub-17",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-x-athletico-pr-veja-onde-assistir-a-final-da-supercopa-sub-17/",
-      "time": "14/12 · 23:00",
-      "pubDate": "Mon, 14 Dec 2026 23:00:22 +0000"
-    },
-    {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Pedro Raul vê saída do Corinthians para o Vila Nova com bons olhos; entenda",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/pedro-raul-ve-saida-do-corinthians-para-o-vila-nova-com-bons-olhos-entenda/",
-      "time": "14/12 · 22:56",
-      "pubDate": "Mon, 14 Dec 2026 22:56:37 +0000"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Corinthians sobe sete posições no ranking da Conmebol",
-      "url": "https://www.tudotimao.com.br/noticia/232810/corinthians-sobe-sete-posicoes-no-ranking-da-conmebol",
-      "time": "14/12 · 22:38",
-      "pubDate": "Mon, 14 Dec 2026 19:38:00 -0300"
-    },
-    {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Corinthians e André reiniciam conversas, mas temem desistência do Napoli",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-e-andre-reiniciam-conversas-mas-temem-napoli-retirar-proposta/",
-      "time": "14/12 · 22:13",
-      "pubDate": "Mon, 14 Dec 2026 22:13:03 +0000"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Corinthians deve mais de R$ 6 milhões e tem até 31 de dezembro para evitar perda de pontos",
-      "url": "https://www.tudotimao.com.br/noticia/232808/corinthians-deve-mais-de-r-6-milhoes-e-tem-ate-31-de-dezembro-para-evitar-perda-de-pontos",
-      "time": "14/12 · 21:46",
-      "pubDate": "Mon, 14 Dec 2026 18:46:00 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Matheus Bidu se recupera de cirurgia e mira pré-temporada pelo Corinthians",
-      "url": "https://www.tudotimao.com.br/noticia/232806/matheus-bidu-se-recupera-de-cirurgia-e-mira-pre-temporada-pelo-corinthians",
-      "time": "14/12 · 20:28",
-      "pubDate": "Mon, 14 Dec 2026 17:28:00 -0300"
-    },
-    {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Lateral do Corinthians, Matheus Bidu passa por cirurgia para tratar h��rnia",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/lateral-do-corinthians-matheus-bidu-passa-por-cirurgia-para-tratar-hernia/",
-      "time": "14/12 · 20:05",
-      "pubDate": "Mon, 14 Dec 2026 20:05:03 +0000"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Corinthians se aproxima de acertar venda de André por valor reduzido; entenda",
-      "url": "https://www.tudotimao.com.br/noticia/232801/corinthians-se-aproxima-de-acertar-venda-de-andre-por-valor-reduzido-entenda",
-      "time": "14/12 · 19:44",
-      "pubDate": "Mon, 14 Dec 2026 16:44:00 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Fax, PDF e Mundial: presidente do Corinthians cutuca o Palmeiras após eliminação",
-      "url": "https://www.tudotimao.com.br/noticia/232790/fax-pdf-e-mundial-presidente-do-corinthians-cutuca-o-palmeiras-apos-eliminacao",
-      "time": "14/12 · 13:36",
-      "pubDate": "Mon, 14 Dec 2026 10:36:00 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Donelli encerra ciclo de 16 anos no Corinthians e parte rumo ao desafio nos Emirados Árabes",
-      "url": "https://www.tudotimao.com.br/noticia/232791/donelli-encerra-ciclo-de-16-anos-no-corinthians-e-parte-rumo-ao-desafio-nos-emirados-arabes",
-      "time": "14/12 · 13:33",
-      "pubDate": "Mon, 14 Dec 2026 10:33:00 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "54 jogos e nenhuma lesão muscular! O segredo de Gustavo Henrique no Corinthians é revelado",
-      "url": "https://www.tudotimao.com.br/noticia/232787/54-jogos-e-nenhuma-lesao-muscular-o-segredo-de-gustavo-henrique-no-corinthians-e-revelado",
-      "time": "14/12 · 11:33",
-      "pubDate": "Mon, 14 Dec 2026 08:33:00 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Quanto ganha o paredão? Salário de Hugo Souza no Corinthians é revelado",
-      "url": "https://www.tudotimao.com.br/noticia/232786/quanto-ganha-o-paredao-salario-de-hugo-souza-no-corinthians-e-revelado",
-      "time": "14/12 · 11:31",
-      "pubDate": "Mon, 14 Dec 2026 08:31:00 -0300"
-    },
-    {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Em ano de altos e baixos, Garro iguala melhor marca como &#8216;garçom&#8217; pelo Corinthians",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/garro-iguala-melhor-marca-assistencias-corinthians/",
-      "time": "14/12 · 10:00",
-      "pubDate": "Mon, 14 Dec 2026 10:00:55 +0000"
-    },
-    {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Livre no mercado, Rodrigo Caetano não será diretor do Corinthians",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-rodrigo-caetano-departamento-futebol/",
-      "time": "14/12 · 02:19",
-      "pubDate": "Mon, 14 Dec 2026 02:19:07 +0000"
-    },
-    {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Presidente em exercício do Corinthians critica Yuri Alberto e promete pagar transfer ban",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/presidente-corinthians-critica-yuri-alberto-transfer-ban/",
-      "time": "13/12 · 23:06",
-      "pubDate": "Sun, 13 Dec 2026 23:06:47 +0000"
     },
     {
       "source": "Bolavip",
