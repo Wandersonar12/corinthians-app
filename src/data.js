@@ -1,7 +1,63 @@
-// Gerado automaticamente em 17/12/2026, 14:42:12
+// Gerado automaticamente em 17/12/2026, 21:33:53
 const LIVE_DATA = {
-  "updatedAt": "2026-12-17T14:42:12.349Z",
+  "updatedAt": "2026-12-17T21:33:53.423Z",
   "news": [
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Internacional oferece Alan Patrick ao Corinthians em negociação por Gui Negão",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/internacional-alan-patrick-gui-negao-corinthians-troca/",
+      "time": "17/12 · 21:03",
+      "pubDate": "Thu, 17 Dec 2026 21:03:49 +0000"
+    },
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Janikian anuncia Celso Campello como novo diretor administrativo financeiro do Corinthians",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-celso-campello-novo-diretor-financeiro/",
+      "time": "17/12 · 20:31",
+      "pubDate": "Thu, 17 Dec 2026 20:31:22 +0000"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Hypera Pharma oferece R$ 680 milhões ao Corinthians para renovar naming rights",
+      "url": "https://www.tudotimao.com.br/noticia/232930/hypera-pharma-oferece-r-680-milhoes-ao-corinthians-para-renovar-naming-rights",
+      "time": "17/12 · 20:30",
+      "pubDate": "Thu, 17 Dec 2026 17:30:00 -0300"
+    },
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Napoli faz nova proposta e se aproxima de acordo com o Corinthians por André",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-napoli-nova-proposta-andre-negociacao/",
+      "time": "17/12 · 20:21",
+      "pubDate": "Thu, 17 Dec 2026 20:21:30 +0000"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Internacional oferece destaques do elenco ao Corinthians para garantir Gui Negão",
+      "url": "https://www.tudotimao.com.br/noticia/232929/internacional-oferece-destaques-do-elenco-ao-corinthians-para-garantir-gui-negao",
+      "time": "17/12 · 20:14",
+      "pubDate": "Thu, 17 Dec 2026 17:14:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Corinthians acerta venda de André para o Napoli; confira os valores",
+      "url": "https://www.tudotimao.com.br/noticia/232928/corinthians-acerta-venda-de-andre-para-o-napoli-confira-os-valores",
+      "time": "17/12 · 18:58",
+      "pubDate": "Thu, 17 Dec 2026 15:58:00 -0300"
+    },
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Corinthians renova contrato de patrocínio com o Banco Bmg por mais uma temporada",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-renova-patrocinio-banco-bmg-2027/",
+      "time": "17/12 · 18:41",
+      "pubDate": "Thu, 17 Dec 2026 18:41:15 +0000"
+    },
     {
       "source": "Tudo Timao",
       "color": "#c8a84b",
@@ -11,12 +67,28 @@ const LIVE_DATA = {
       "pubDate": "Thu, 17 Dec 2026 11:26:00 -0300"
     },
     {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Corinthians renova patrocínio com XBRI e mira 12º título na Copa São Paulo de Futebol Júnior",
-      "url": "https://www.tudotimao.com.br/noticia/232906/corinthians-renova-patrocinio-com-xbri-e-mira-12-titulo-na-copa-sao-paulo-de-futebol-junior",
-      "time": "17/12 · 12:04",
-      "pubDate": "Thu, 17 Dec 2026 09:04:00 -0300"
+      "source": "Bolavip",
+      "color": "#0055A5",
+      "title": "Raio-X do Corinthians: duração dos vínculos do time de Seedorf",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/contratos-jogadores-corinthians]]>",
+      "time": "17/12 · 13:55",
+      "pubDate": "Thu, 17 Dec 2026 10:55:32 -0300"
+    },
+    {
+      "source": "Bolavip",
+      "color": "#0055A5",
+      "title": "Internacional oferece Alan Patrick ao Corinthians em troca por Gui Negão",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/alan-patrick-gui-negao-corinthians-internacional]]>",
+      "time": "17/12 · 13:54",
+      "pubDate": "Thu, 17 Dec 2026 10:54:03 -0300"
+    },
+    {
+      "source": "Bolavip",
+      "color": "#0055A5",
+      "title": "Corinthians recebe oferta de empréstimo do Novorizontino por Gui Negão",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/gui-negao-novorizontino-corinthians]]>",
+      "time": "17/12 · 12:16",
+      "pubDate": "Thu, 17 Dec 2026 09:16:22 -0300"
     },
     {
       "source": "Tudo Timao",
@@ -43,6 +115,14 @@ const LIVE_DATA = {
       "pubDate": "Thu, 17 Dec 2026 08:57:00 -0300"
     },
     {
+      "source": "Bolavip",
+      "color": "#0055A5",
+      "title": "Corinthians diz “não” após proposta do Vasco por Gustavo Henrique",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/gustavo-henrique-vasco-corinthians]]>",
+      "time": "17/12 · 11:53",
+      "pubDate": "Thu, 17 Dec 2026 08:53:26 -0300"
+    },
+    {
       "source": "Tudo Timao",
       "color": "#c8a84b",
       "title": "Corinthians mira R$ 14 milhões nas mangas da camisa e pode superar o Flamengo",
@@ -57,22 +137,6 @@ const LIVE_DATA = {
       "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-dividas-34-milhoes-transfer-bans-fifa-cbf/",
       "time": "17/12 · 07:00",
       "pubDate": "Thu, 17 Dec 2026 07:00:32 +0000"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "De saída: Corinthians acena positivamente por empréstimo de Gui Negão",
-      "url": "https://www.tudotimao.com.br/noticia/232903/de-saida-corinthians-acena-positivamente-por-emprestimo-de-gui-negao",
-      "time": "16/12 · 23:34",
-      "pubDate": "Wed, 16 Dec 2026 20:34:00 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Corinthians enfrenta pressão para segurar Kaio César diante de concorrência",
-      "url": "https://www.tudotimao.com.br/noticia/232900/corinthians-enfrenta-pressao-para-segurar-kaio-cesar-diante-de-concorrencia",
-      "time": "16/12 · 23:32",
-      "pubDate": "Wed, 16 Dec 2026 20:32:00 -0300"
     },
     {
       "source": "Gazeta Esportiva",
@@ -107,22 +171,6 @@ const LIVE_DATA = {
       "pubDate": "Wed, 16 Dec 2026 15:29:32 -0300"
     },
     {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Corinthians renova patrocínio máster para a disputa da Copinha de 2027",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-renova-patrocinio-master-copinha-2027/",
-      "time": "16/12 · 17:32",
-      "pubDate": "Wed, 16 Dec 2026 17:32:35 +0000"
-    },
-    {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Julgamento que pode impedir posse de Janikian no Corinthians é adiado",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/julgamento-que-pode-impedir-posse-de-janikian-no-corinthians-e-adiado/",
-      "time": "16/12 · 16:16",
-      "pubDate": "Wed, 16 Dec 2026 16:16:11 +0000"
-    },
-    {
       "source": "Bolavip",
       "color": "#0055A5",
       "title": "Corinthians vai priorizar contratação de novo centroavante para Seedorf",
@@ -139,60 +187,12 @@ const LIVE_DATA = {
       "pubDate": "Wed, 16 Dec 2026 10:56:30 -0300"
     },
     {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Corinthians quita dívidas com auxiliares de Vítor Pereira e afasta risco de rebaixamento",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-quita-dividas-com-auxiliares-de-vitor-pereira-e-afasta-risco-de-rebaixamento/",
-      "time": "16/12 · 13:42",
-      "pubDate": "Wed, 16 Dec 2026 13:42:32 +0000"
-    },
-    {
-      "source": "Bolavip",
-      "color": "#0055A5",
-      "title": "Justiça derruba rescisão de Yuri Alberto no Corinthians",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/corinthians-yuri-alberto-justica-decisao]]>",
-      "time": "16/12 · 13:19",
-      "pubDate": "Wed, 16 Dec 2026 10:19:06 -0300"
-    },
-    {
-      "source": "Bolavip",
-      "color": "#0055A5",
-      "title": "Corinthians pode emprestar Gui Negão ao Internacional",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/corinthians-pode-emprestar-gui-negao-ao-internacional]]>",
-      "time": "16/12 · 13:18",
-      "pubDate": "Wed, 16 Dec 2026 10:18:49 -0300"
-    },
-    {
       "source": "Bolavip",
       "color": "#0055A5",
       "title": "Guilherme Biro, revelado pelo Corinthians, é contatado pelo Internacional",
       "url": "<![CDATA[https://br.bolavip.com/corinthians/guilherme-biro-internacional-sharjah-corinthians]]>",
       "time": "16/12 · 12:17",
       "pubDate": "Wed, 16 Dec 2026 09:17:15 -0300"
-    },
-    {
-      "source": "Bolavip",
-      "color": "#0055A5",
-      "title": "Corinthians é pressionado pelo Napoli para concluir acordo por André",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/corinthians-napoli-andre]]>",
-      "time": "16/12 · 11:55",
-      "pubDate": "Wed, 16 Dec 2026 08:55:16 -0300"
-    },
-    {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Há 14 anos: Corinthians vencia o Mundial de Clubes de 2012: veja fotos!",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/ha-14-anos-corinthians-vencia-o-mundial-de-clubes-de-2012-veja-fotos/",
-      "time": "16/12 · 11:01",
-      "pubDate": "Wed, 16 Dec 2026 11:01:39 +0000"
-    },
-    {
-      "source": "Bolavip",
-      "color": "#0055A5",
-      "title": "Carrillo vai sair do Corinthians e recebe sondagem de Fluminense e Grêmio",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/carrillo-fluminense-gremio-vasco-corinthians]]>",
-      "time": "15/12 · 14:42",
-      "pubDate": "Tue, 15 Dec 2026 11:42:30 -0300"
     }
   ],
   "upcoming": [],
