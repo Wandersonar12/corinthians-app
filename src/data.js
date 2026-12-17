@@ -1,7 +1,63 @@
-// Gerado automaticamente em 17/12/2026, 01:57:57
+// Gerado automaticamente em 17/12/2026, 14:42:12
 const LIVE_DATA = {
-  "updatedAt": "2026-12-17T01:57:57.156Z",
+  "updatedAt": "2026-12-17T14:42:12.349Z",
   "news": [
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Com futuro de Yuri Alberto em aberto, Corinthians prioriza novo camisa 9 para Seedorf",
+      "url": "https://www.tudotimao.com.br/noticia/232916/com-futuro-de-yuri-alberto-em-aberto-corinthians-prioriza-novo-camisa-9-para-seedorf",
+      "time": "17/12 · 14:26",
+      "pubDate": "Thu, 17 Dec 2026 11:26:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Corinthians renova patrocínio com XBRI e mira 12º título na Copa São Paulo de Futebol Júnior",
+      "url": "https://www.tudotimao.com.br/noticia/232906/corinthians-renova-patrocinio-com-xbri-e-mira-12-titulo-na-copa-sao-paulo-de-futebol-junior",
+      "time": "17/12 · 12:04",
+      "pubDate": "Thu, 17 Dec 2026 09:04:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Torcida do Corinthians diz não a renovação de Carol Nogueira; 90,2% querem mudança no elenco feminino",
+      "url": "https://www.tudotimao.com.br/noticia/232907/torcida-do-corinthians-diz-nao-a-renovacao-de-carol-nogueira-90-2-querem-mudanca-no-elenco-feminino",
+      "time": "17/12 · 12:02",
+      "pubDate": "Thu, 17 Dec 2026 09:02:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Corinthians evita perda de pontos e encara dívida de R$ 14 milhões para liberar reforços",
+      "url": "https://www.tudotimao.com.br/noticia/232910/corinthians-evita-perda-de-pontos-e-encara-divida-de-r-14-milhoes-para-liberar-reforcos",
+      "time": "17/12 · 12:01",
+      "pubDate": "Thu, 17 Dec 2026 09:01:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "De Guerrero a Romero: por onde andam sete estrangeiros que passaram pelo Corinthians?",
+      "url": "https://www.tudotimao.com.br/noticia/232912/de-guerrero-a-romero-por-onde-andam-sete-estrangeiros-que-passaram-pelo-corinthians",
+      "time": "17/12 · 11:57",
+      "pubDate": "Thu, 17 Dec 2026 08:57:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Corinthians mira R$ 14 milhões nas mangas da camisa e pode superar o Flamengo",
+      "url": "https://www.tudotimao.com.br/noticia/232913/corinthians-mira-r-14-milhoes-nas-mangas-da-camisa-e-pode-superar-o-flamengo",
+      "time": "17/12 · 11:52",
+      "pubDate": "Thu, 17 Dec 2026 08:52:00 -0300"
+    },
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Veja quanto o Corinthians ainda precisa pagar para se livrar de todos os transfer bans",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-dividas-34-milhoes-transfer-bans-fifa-cbf/",
+      "time": "17/12 · 07:00",
+      "pubDate": "Thu, 17 Dec 2026 07:00:32 +0000"
+    },
     {
       "source": "Tudo Timao",
       "color": "#c8a84b",
@@ -27,36 +83,12 @@ const LIVE_DATA = {
       "pubDate": "Wed, 16 Dec 2026 22:08:58 +0000"
     },
     {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Corinthians notifica ex-presidentes para devolverem quase R$ 2 milhões ao clube",
-      "url": "https://www.tudotimao.com.br/noticia/232898/corinthians-notifica-ex-presidentes-para-devolverem-quase-r-2-milhoes-ao-clube",
-      "time": "16/12 · 21:40",
-      "pubDate": "Wed, 16 Dec 2026 18:40:00 -0300"
-    },
-    {
       "source": "Gazeta Esportiva",
       "color": "#E5820A",
       "title": "Corinthians negocia empréstimo de Gui Negão ao Internacional",
       "url": "https://www.gazetaesportiva.com/times/corinthians/internacional-negocia-gui-negao-corinthians-emprestimo/",
       "time": "16/12 · 21:08",
       "pubDate": "Wed, 16 Dec 2026 21:08:47 +0000"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Cinco jogadores importantes devem deixar o Corinthians em 2027",
-      "url": "https://www.tudotimao.com.br/noticia/232892/cinco-jogadores-importantes-devem-deixar-o-corinthians-em-2027",
-      "time": "16/12 · 20:33",
-      "pubDate": "Wed, 16 Dec 2026 17:33:00 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Corinthians usa dinheiro de renovação para quitar transfer bans",
-      "url": "https://www.tudotimao.com.br/noticia/232893/corinthians-usa-dinheiro-de-renovacao-para-quitar-transfer-bans",
-      "time": "16/12 · 19:49",
-      "pubDate": "Wed, 16 Dec 2026 16:49:00 -0300"
     },
     {
       "source": "Gazeta Esportiva",
@@ -71,8 +103,8 @@ const LIVE_DATA = {
       "color": "#0055A5",
       "title": "Santos está interessado na contratação de Raniele, do Corinthians",
       "url": "<![CDATA[https://br.bolavip.com/corinthians/raniele-santos-corinthians]]>",
-      "time": "16/12 · 18:19",
-      "pubDate": "Wed, 16 Dec 2026 15:19:17 -0300"
+      "time": "16/12 · 18:29",
+      "pubDate": "Wed, 16 Dec 2026 15:29:32 -0300"
     },
     {
       "source": "Gazeta Esportiva",
@@ -97,30 +129,6 @@ const LIVE_DATA = {
       "url": "<![CDATA[https://br.bolavip.com/corinthians/seedorf-centroavante-corinthians]]>",
       "time": "16/12 · 14:53",
       "pubDate": "Wed, 16 Dec 2026 11:53:41 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Patrocínio renovado com o BMG garante R$ 7 milhões ao Corinthians em meio a crise financeira",
-      "url": "https://www.tudotimao.com.br/noticia/232883/patrocinio-renovado-com-o-bmg-garante-r-7-milhoes-ao-corinthians-em-meio-a-crise-financeira",
-      "time": "16/12 · 14:22",
-      "pubDate": "Wed, 16 Dec 2026 11:22:00 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Seedorf revela lado exigente e avisa o que espera dos jogadores do Corinthians",
-      "url": "https://www.tudotimao.com.br/noticia/232880/seedorf-revela-lado-exigente-e-avisa-o-que-espera-dos-jogadores-do-corinthians",
-      "time": "16/12 · 14:17",
-      "pubDate": "Wed, 16 Dec 2026 11:17:00 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Dívida de R$ 6 milhões quitada: o que falta para a FIFA encerrar o caso do Corinthians?",
-      "url": "https://www.tudotimao.com.br/noticia/232882/divida-de-r-6-milhoes-quitada-o-que-falta-para-a-fifa-encerrar-o-caso-do-corinthians",
-      "time": "16/12 · 14:06",
-      "pubDate": "Wed, 16 Dec 2026 11:06:00 -0300"
     },
     {
       "source": "Bolavip",
@@ -177,14 +185,6 @@ const LIVE_DATA = {
       "url": "https://www.gazetaesportiva.com/times/corinthians/ha-14-anos-corinthians-vencia-o-mundial-de-clubes-de-2012-veja-fotos/",
       "time": "16/12 · 11:01",
       "pubDate": "Wed, 16 Dec 2026 11:01:39 +0000"
-    },
-    {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Justiça marca julgamento de Janikian, e Corinthians pode ter nova eleição",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-novas-eleicoes-condenacao-sergio-janikian/",
-      "time": "16/12 · 07:00",
-      "pubDate": "Wed, 16 Dec 2026 07:00:46 +0000"
     },
     {
       "source": "Bolavip",
