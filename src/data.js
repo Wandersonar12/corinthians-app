@@ -1,30 +1,110 @@
-// Gerado automaticamente em 18/12/2026, 14:29:13
+// Gerado automaticamente em 18/12/2026, 21:21:51
 const LIVE_DATA = {
-  "updatedAt": "2026-12-18T14:29:13.575Z",
+  "updatedAt": "2026-12-18T21:21:51.989Z",
   "news": [
     {
       "source": "Tudo Timao",
       "color": "#c8a84b",
-      "title": "Corinthians notifica Andrés, Duílio e Augusto Melo; veja quanto cobra de cada um",
-      "url": "https://www.tudotimao.com.br/noticia/232943/corinthians-notifica-andres-duilio-e-augusto-melo-veja-quanto-cobra-de-cada-um",
-      "time": "18/12 · 11:43",
-      "pubDate": "Fri, 18 Dec 2026 08:43:00 -0300"
+      "title": "Justiça de São Paulo libera Sérgio Janikian para a presidência do Corinthians",
+      "url": "https://www.tudotimao.com.br/noticia/232978/justica-de-sao-paulo-libera-sergio-janikian-para-a-presidencia-do-corinthians",
+      "time": "18/12 · 20:28",
+      "pubDate": "Fri, 18 Dec 2026 17:28:00 -0300"
+    },
+    {
+      "source": "Bolavip",
+      "color": "#0055A5",
+      "title": "Corinthians espera propostas de Fenerbahçe e Bahia por Breno Bidon",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/breno-bidon-fenerbahce-bahia-corinthians]]>",
+      "time": "18/12 · 20:24",
+      "pubDate": "Fri, 18 Dec 2026 17:24:15 -0300"
     },
     {
       "source": "Tudo Timao",
       "color": "#c8a84b",
-      "title": "Aos 16 anos e com 21 gols, Moscardo supera impasse e terá multa de € 100 milhões no Corinthians",
-      "url": "https://www.tudotimao.com.br/noticia/232946/aos-16-anos-e-com-21-gols-moscardo-supera-impasse-e-tera-multa-de-100-milhoes-no-corinthians",
-      "time": "18/12 · 11:41",
-      "pubDate": "Fri, 18 Dec 2026 08:41:00 -0300"
+      "title": "Willian José é oferecido ao Corinthians após rescisão rival",
+      "url": "https://www.tudotimao.com.br/noticia/232976/willian-jose-e-oferecido-ao-corinthians-apos-rescisao-rival",
+      "time": "18/12 · 20:14",
+      "pubDate": "Fri, 18 Dec 2026 17:14:00 -0300"
     },
     {
       "source": "Tudo Timao",
       "color": "#c8a84b",
-      "title": "Corinthians decide não renovar com Lingard; veja a meta que o inglês ficou longe de cumprir",
-      "url": "https://www.tudotimao.com.br/noticia/232950/corinthians-decide-nao-renovar-com-lingard-veja-a-meta-que-o-ingles-ficou-longe-de-cumprir",
-      "time": "18/12 · 11:39",
-      "pubDate": "Fri, 18 Dec 2026 08:39:00 -0300"
+      "title": "Corinthians desliga Ricardo Okabe da Arena e mais dois dirigentes",
+      "url": "https://www.tudotimao.com.br/noticia/232972/corinthians-desliga-ricardo-okabe-da-arena-e-mais-dois-dirigentes",
+      "time": "18/12 · 20:00",
+      "pubDate": "Fri, 18 Dec 2026 17:00:00 -0300"
+    },
+    {
+      "source": "Bolavip",
+      "color": "#0055A5",
+      "title": "Corinthians tem interesse em Thiago Borbas, que deixará o Atlético-MG",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/corinthians-interesse-thiago-borbas-deixara-atletico-mg]]>",
+      "time": "18/12 · 19:50",
+      "pubDate": "Fri, 18 Dec 2026 16:50:26 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Corinthians assina patrocínio de mais de R$20 milhões; saiba tudo",
+      "url": "https://www.tudotimao.com.br/noticia/232975/corinthians-assina-patrocinio-de-mais-de-r-20-milhoes-saiba-tudo",
+      "time": "18/12 · 19:37",
+      "pubDate": "Fri, 18 Dec 2026 16:37:00 -0300"
+    },
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Corinthians rescinde contratos de três superintendentes em meio à transição de gestão",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-rescinde-contratos-tres-superintendentes-transicao-gestao/",
+      "time": "18/12 · 17:52",
+      "pubDate": "Fri, 18 Dec 2026 17:52:26 +0000"
+    },
+    {
+      "source": "Bolavip",
+      "color": "#0055A5",
+      "title": "Justiça “libera” e Sergio Janikian vai assumir presidência do Corinthians",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/sergio-janikian-justica-corinthians]]>",
+      "time": "18/12 · 17:19",
+      "pubDate": "Fri, 18 Dec 2026 14:19:16 -0300"
+    },
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Corinthians oficializa primeiro contrato profissional de Miguel Moscardo",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-primeiro-contrato-profissional-miguel-moscardo-2029/",
+      "time": "18/12 · 17:07",
+      "pubDate": "Fri, 18 Dec 2026 17:07:35 +0000"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Corinthians na Sul-Americana: quando é o sorteio e quem pode enfrentar o Timão?",
+      "url": "https://www.tudotimao.com.br/noticia/232959/corinthians-na-sul-americana-quando-e-o-sorteio-e-quem-pode-enfrentar-o-timao",
+      "time": "18/12 · 15:58",
+      "pubDate": "Fri, 18 Dec 2026 12:58:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Celso Campello assume finanças do Corinthians em meio a R$ 2,9 bilhões de dívidas e desafios fiscais",
+      "url": "https://www.tudotimao.com.br/noticia/232955/celso-campello-assume-financas-do-corinthians-em-meio-a-r-2-9-bilhoes-de-dividas-e-desafios-fiscais",
+      "time": "18/12 · 15:54",
+      "pubDate": "Fri, 18 Dec 2026 12:54:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Justiça libera posse provisória de Sérgio Janikian no Corinthians",
+      "url": "https://www.tudotimao.com.br/noticia/232966/justica-libera-posse-provisoria-de-sergio-janikian-no-corinthians",
+      "time": "18/12 · 15:51",
+      "pubDate": "Fri, 18 Dec 2026 12:51:00 -0300"
+    },
+    {
+      "source": "Bolavip",
+      "color": "#0055A5",
+      "title": "Corinthians faz consulta por Willian José e tem forte concorrência",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/willian-jose-corinthians-bahia]]>",
+      "time": "18/12 · 13:33",
+      "pubDate": "Fri, 18 Dec 2026 10:33:56 -0300"
     },
     {
       "source": "Tudo Timao",
@@ -47,16 +127,8 @@ const LIVE_DATA = {
       "color": "#0055A5",
       "title": "Presidente do Corinthians abre o jogo sobre situação de André e Yuri Alberto",
       "url": "<![CDATA[https://br.bolavip.com/corinthians/corinthians-yuri-alberto-andre-justica]]>",
-      "time": "18/12 · 00:54",
-      "pubDate": "Thu, 17 Dec 2026 21:54:02 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Corinthians rescinde contrato de joia da base no BID; entenda",
-      "url": "https://www.tudotimao.com.br/noticia/232936/corinthians-rescinde-contrato-de-joia-da-base-no-bid-entenda",
-      "time": "17/12 · 22:31",
-      "pubDate": "Thu, 17 Dec 2026 19:31:00 -0300"
+      "time": "18/12 · 01:22",
+      "pubDate": "Thu, 17 Dec 2026 22:22:49 -0300"
     },
     {
       "source": "Gazeta Esportiva",
@@ -83,36 +155,12 @@ const LIVE_DATA = {
       "pubDate": "Thu, 17 Dec 2026 20:31:22 +0000"
     },
     {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Hypera Pharma oferece R$ 680 milhões ao Corinthians para renovar naming rights",
-      "url": "https://www.tudotimao.com.br/noticia/232930/hypera-pharma-oferece-r-680-milhoes-ao-corinthians-para-renovar-naming-rights",
-      "time": "17/12 · 20:30",
-      "pubDate": "Thu, 17 Dec 2026 17:30:00 -0300"
-    },
-    {
       "source": "Gazeta Esportiva",
       "color": "#E5820A",
       "title": "Napoli faz nova proposta e se aproxima de acordo com o Corinthians por André",
       "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-napoli-nova-proposta-andre-negociacao/",
       "time": "17/12 · 20:21",
       "pubDate": "Thu, 17 Dec 2026 20:21:30 +0000"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Internacional oferece destaques do elenco ao Corinthians para garantir Gui Negão",
-      "url": "https://www.tudotimao.com.br/noticia/232929/internacional-oferece-destaques-do-elenco-ao-corinthians-para-garantir-gui-negao",
-      "time": "17/12 · 20:14",
-      "pubDate": "Thu, 17 Dec 2026 17:14:00 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Corinthians acerta venda de André para o Napoli; confira os valores",
-      "url": "https://www.tudotimao.com.br/noticia/232928/corinthians-acerta-venda-de-andre-para-o-napoli-confira-os-valores",
-      "time": "17/12 · 18:58",
-      "pubDate": "Thu, 17 Dec 2026 15:58:00 -0300"
     },
     {
       "source": "Gazeta Esportiva",
@@ -139,60 +187,12 @@ const LIVE_DATA = {
       "pubDate": "Thu, 17 Dec 2026 13:52:15 -0300"
     },
     {
-      "source": "Bolavip",
-      "color": "#0055A5",
-      "title": "Internacional oferece Alan Patrick ao Corinthians em troca por Gui Negão",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/alan-patrick-gui-negao-corinthians-internacional]]>",
-      "time": "17/12 · 16:23",
-      "pubDate": "Thu, 17 Dec 2026 13:23:47 -0300"
-    },
-    {
-      "source": "Bolavip",
-      "color": "#0055A5",
-      "title": "Raio-X do Corinthians: duração dos vínculos do time de Seedorf",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/contratos-jogadores-corinthians]]>",
-      "time": "17/12 · 13:55",
-      "pubDate": "Thu, 17 Dec 2026 10:55:32 -0300"
-    },
-    {
-      "source": "Bolavip",
-      "color": "#0055A5",
-      "title": "Corinthians recebe oferta de empréstimo do Novorizontino por Gui Negão",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/gui-negao-novorizontino-corinthians]]>",
-      "time": "17/12 · 12:16",
-      "pubDate": "Thu, 17 Dec 2026 09:16:22 -0300"
-    },
-    {
-      "source": "Bolavip",
-      "color": "#0055A5",
-      "title": "Corinthians diz “não” após proposta do Vasco por Gustavo Henrique",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/gustavo-henrique-vasco-corinthians]]>",
-      "time": "17/12 · 11:53",
-      "pubDate": "Thu, 17 Dec 2026 08:53:26 -0300"
-    },
-    {
       "source": "Gazeta Esportiva",
       "color": "#E5820A",
       "title": "Veja quanto o Corinthians ainda precisa pagar para se livrar de todos os transfer bans",
       "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-dividas-34-milhoes-transfer-bans-fifa-cbf/",
       "time": "17/12 · 07:00",
       "pubDate": "Thu, 17 Dec 2026 07:00:32 +0000"
-    },
-    {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Justiça cobra explicações sobre Armando Mendonça e risco de vácuo de poder no Corinthians",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/justica-corinthians-armando-mendonca-presidencia/",
-      "time": "16/12 · 22:08",
-      "pubDate": "Wed, 16 Dec 2026 22:08:58 +0000"
-    },
-    {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Corinthians negocia empréstimo de Gui Negão ao Internacional",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/internacional-negocia-gui-negao-corinthians-emprestimo/",
-      "time": "16/12 · 21:08",
-      "pubDate": "Wed, 16 Dec 2026 21:08:47 +0000"
     }
   ],
   "upcoming": [],
