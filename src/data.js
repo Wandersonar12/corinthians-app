@@ -1,7 +1,55 @@
-// Gerado automaticamente em 18/12/2026, 01:03:14
+// Gerado automaticamente em 18/12/2026, 14:29:13
 const LIVE_DATA = {
-  "updatedAt": "2026-12-18T01:03:14.591Z",
+  "updatedAt": "2026-12-18T14:29:13.575Z",
   "news": [
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Corinthians notifica Andrés, Duílio e Augusto Melo; veja quanto cobra de cada um",
+      "url": "https://www.tudotimao.com.br/noticia/232943/corinthians-notifica-andres-duilio-e-augusto-melo-veja-quanto-cobra-de-cada-um",
+      "time": "18/12 · 11:43",
+      "pubDate": "Fri, 18 Dec 2026 08:43:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Aos 16 anos e com 21 gols, Moscardo supera impasse e terá multa de € 100 milhões no Corinthians",
+      "url": "https://www.tudotimao.com.br/noticia/232946/aos-16-anos-e-com-21-gols-moscardo-supera-impasse-e-tera-multa-de-100-milhoes-no-corinthians",
+      "time": "18/12 · 11:41",
+      "pubDate": "Fri, 18 Dec 2026 08:41:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Corinthians decide não renovar com Lingard; veja a meta que o inglês ficou longe de cumprir",
+      "url": "https://www.tudotimao.com.br/noticia/232950/corinthians-decide-nao-renovar-com-lingard-veja-a-meta-que-o-ingles-ficou-longe-de-cumprir",
+      "time": "18/12 · 11:39",
+      "pubDate": "Fri, 18 Dec 2026 08:39:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Corinthians abre mão da compra de Allan; veja quanto o clube deixa de gastar por mês",
+      "url": "https://www.tudotimao.com.br/noticia/232951/corinthians-abre-mao-da-compra-de-allan-veja-quanto-o-clube-deixa-de-gastar-por-mes",
+      "time": "18/12 · 11:37",
+      "pubDate": "Fri, 18 Dec 2026 08:37:00 -0300"
+    },
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Corinthians se aproxima do estafe de Yuri Alberto e busca acordo para encerrar disputa judicial",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-acordo-possivel-saida-yuri-alberto/",
+      "time": "18/12 · 07:00",
+      "pubDate": "Fri, 18 Dec 2026 07:00:46 +0000"
+    },
+    {
+      "source": "Bolavip",
+      "color": "#0055A5",
+      "title": "Presidente do Corinthians abre o jogo sobre situação de André e Yuri Alberto",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/corinthians-yuri-alberto-andre-justica]]>",
+      "time": "18/12 · 00:54",
+      "pubDate": "Thu, 17 Dec 2026 21:54:02 -0300"
+    },
     {
       "source": "Tudo Timao",
       "color": "#c8a84b",
@@ -99,14 +147,6 @@ const LIVE_DATA = {
       "pubDate": "Thu, 17 Dec 2026 13:23:47 -0300"
     },
     {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Com futuro de Yuri Alberto em aberto, Corinthians prioriza novo camisa 9 para Seedorf",
-      "url": "https://www.tudotimao.com.br/noticia/232916/com-futuro-de-yuri-alberto-em-aberto-corinthians-prioriza-novo-camisa-9-para-seedorf",
-      "time": "17/12 · 14:26",
-      "pubDate": "Thu, 17 Dec 2026 11:26:00 -0300"
-    },
-    {
       "source": "Bolavip",
       "color": "#0055A5",
       "title": "Raio-X do Corinthians: duração dos vínculos do time de Seedorf",
@@ -123,36 +163,12 @@ const LIVE_DATA = {
       "pubDate": "Thu, 17 Dec 2026 09:16:22 -0300"
     },
     {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Corinthians evita perda de pontos e encara dívida de R$ 14 milhões para liberar reforços",
-      "url": "https://www.tudotimao.com.br/noticia/232910/corinthians-evita-perda-de-pontos-e-encara-divida-de-r-14-milhoes-para-liberar-reforcos",
-      "time": "17/12 · 12:01",
-      "pubDate": "Thu, 17 Dec 2026 09:01:00 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "De Guerrero a Romero: por onde andam sete estrangeiros que passaram pelo Corinthians?",
-      "url": "https://www.tudotimao.com.br/noticia/232912/de-guerrero-a-romero-por-onde-andam-sete-estrangeiros-que-passaram-pelo-corinthians",
-      "time": "17/12 · 11:57",
-      "pubDate": "Thu, 17 Dec 2026 08:57:00 -0300"
-    },
-    {
       "source": "Bolavip",
       "color": "#0055A5",
       "title": "Corinthians diz “não” após proposta do Vasco por Gustavo Henrique",
       "url": "<![CDATA[https://br.bolavip.com/corinthians/gustavo-henrique-vasco-corinthians]]>",
       "time": "17/12 · 11:53",
       "pubDate": "Thu, 17 Dec 2026 08:53:26 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Corinthians mira R$ 14 milhões nas mangas da camisa e pode superar o Flamengo",
-      "url": "https://www.tudotimao.com.br/noticia/232913/corinthians-mira-r-14-milhoes-nas-mangas-da-camisa-e-pode-superar-o-flamengo",
-      "time": "17/12 · 11:52",
-      "pubDate": "Thu, 17 Dec 2026 08:52:00 -0300"
     },
     {
       "source": "Gazeta Esportiva",
@@ -177,22 +193,6 @@ const LIVE_DATA = {
       "url": "https://www.gazetaesportiva.com/times/corinthians/internacional-negocia-gui-negao-corinthians-emprestimo/",
       "time": "16/12 · 21:08",
       "pubDate": "Wed, 16 Dec 2026 21:08:47 +0000"
-    },
-    {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Corinthians notifica ex-presidentes e cobra ressarcimento de R$ 1,9 milhão",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-cobra-ressarcimento-ex-presidentes/",
-      "time": "16/12 · 19:36",
-      "pubDate": "Wed, 16 Dec 2026 19:36:42 +0000"
-    },
-    {
-      "source": "Bolavip",
-      "color": "#0055A5",
-      "title": "Santos está interessado na contratação de Raniele, do Corinthians",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/raniele-santos-corinthians]]>",
-      "time": "16/12 · 18:29",
-      "pubDate": "Wed, 16 Dec 2026 15:29:32 -0300"
     }
   ],
   "upcoming": [],
