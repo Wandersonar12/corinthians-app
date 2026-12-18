@@ -1,7 +1,15 @@
-// Gerado automaticamente em 17/12/2026, 21:33:53
+// Gerado automaticamente em 18/12/2026, 01:03:14
 const LIVE_DATA = {
-  "updatedAt": "2026-12-17T21:33:53.423Z",
+  "updatedAt": "2026-12-18T01:03:14.591Z",
   "news": [
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Corinthians rescinde contrato de joia da base no BID; entenda",
+      "url": "https://www.tudotimao.com.br/noticia/232936/corinthians-rescinde-contrato-de-joia-da-base-no-bid-entenda",
+      "time": "17/12 · 22:31",
+      "pubDate": "Thu, 17 Dec 2026 19:31:00 -0300"
+    },
     {
       "source": "Gazeta Esportiva",
       "color": "#E5820A",
@@ -9,6 +17,14 @@ const LIVE_DATA = {
       "url": "https://www.gazetaesportiva.com/times/corinthians/internacional-alan-patrick-gui-negao-corinthians-troca/",
       "time": "17/12 · 21:03",
       "pubDate": "Thu, 17 Dec 2026 21:03:49 +0000"
+    },
+    {
+      "source": "Bolavip",
+      "color": "#0055A5",
+      "title": "Corinthians acerta venda de André ao Napoli por até R$ 80 milhões",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/corinthians-venda-andre-napoli]]>",
+      "time": "17/12 · 21:01",
+      "pubDate": "Thu, 17 Dec 2026 18:01:16 -0300"
     },
     {
       "source": "Gazeta Esportiva",
@@ -59,6 +75,30 @@ const LIVE_DATA = {
       "pubDate": "Thu, 17 Dec 2026 18:41:15 +0000"
     },
     {
+      "source": "Bolavip",
+      "color": "#0055A5",
+      "title": "Internacional oferece Vitinho ao Corinthians para fechar com Gui Negão",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/vitinho-internacional-gui-negao-corinthians]]>",
+      "time": "17/12 · 17:21",
+      "pubDate": "Thu, 17 Dec 2026 14:21:25 -0300"
+    },
+    {
+      "source": "Bolavip",
+      "color": "#0055A5",
+      "title": "Félix Torres está fora do Corinthians e vai jogar no Tijuana, do México",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/felix-torres-tijuana-corinthians]]>",
+      "time": "17/12 · 16:52",
+      "pubDate": "Thu, 17 Dec 2026 13:52:15 -0300"
+    },
+    {
+      "source": "Bolavip",
+      "color": "#0055A5",
+      "title": "Internacional oferece Alan Patrick ao Corinthians em troca por Gui Negão",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/alan-patrick-gui-negao-corinthians-internacional]]>",
+      "time": "17/12 · 16:23",
+      "pubDate": "Thu, 17 Dec 2026 13:23:47 -0300"
+    },
+    {
       "source": "Tudo Timao",
       "color": "#c8a84b",
       "title": "Com futuro de Yuri Alberto em aberto, Corinthians prioriza novo camisa 9 para Seedorf",
@@ -77,26 +117,10 @@ const LIVE_DATA = {
     {
       "source": "Bolavip",
       "color": "#0055A5",
-      "title": "Internacional oferece Alan Patrick ao Corinthians em troca por Gui Negão",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/alan-patrick-gui-negao-corinthians-internacional]]>",
-      "time": "17/12 · 13:54",
-      "pubDate": "Thu, 17 Dec 2026 10:54:03 -0300"
-    },
-    {
-      "source": "Bolavip",
-      "color": "#0055A5",
       "title": "Corinthians recebe oferta de empréstimo do Novorizontino por Gui Negão",
       "url": "<![CDATA[https://br.bolavip.com/corinthians/gui-negao-novorizontino-corinthians]]>",
       "time": "17/12 · 12:16",
       "pubDate": "Thu, 17 Dec 2026 09:16:22 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Torcida do Corinthians diz não a renovação de Carol Nogueira; 90,2% querem mudança no elenco feminino",
-      "url": "https://www.tudotimao.com.br/noticia/232907/torcida-do-corinthians-diz-nao-a-renovacao-de-carol-nogueira-90-2-querem-mudanca-no-elenco-feminino",
-      "time": "17/12 · 12:02",
-      "pubDate": "Thu, 17 Dec 2026 09:02:00 -0300"
     },
     {
       "source": "Tudo Timao",
@@ -169,30 +193,6 @@ const LIVE_DATA = {
       "url": "<![CDATA[https://br.bolavip.com/corinthians/raniele-santos-corinthians]]>",
       "time": "16/12 · 18:29",
       "pubDate": "Wed, 16 Dec 2026 15:29:32 -0300"
-    },
-    {
-      "source": "Bolavip",
-      "color": "#0055A5",
-      "title": "Corinthians vai priorizar contratação de novo centroavante para Seedorf",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/seedorf-centroavante-corinthians]]>",
-      "time": "16/12 · 14:53",
-      "pubDate": "Wed, 16 Dec 2026 11:53:41 -0300"
-    },
-    {
-      "source": "Bolavip",
-      "color": "#0055A5",
-      "title": "Corinthians quita dívida e não vai perder pontos no Brasileirão de 2026",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/vitor-pereira-brasileirao-corinthians]]>",
-      "time": "16/12 · 13:56",
-      "pubDate": "Wed, 16 Dec 2026 10:56:30 -0300"
-    },
-    {
-      "source": "Bolavip",
-      "color": "#0055A5",
-      "title": "Guilherme Biro, revelado pelo Corinthians, é contatado pelo Internacional",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/guilherme-biro-internacional-sharjah-corinthians]]>",
-      "time": "16/12 · 12:17",
-      "pubDate": "Wed, 16 Dec 2026 09:17:15 -0300"
     }
   ],
   "upcoming": [],
