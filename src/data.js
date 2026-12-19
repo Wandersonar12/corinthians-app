@@ -1,7 +1,15 @@
-// Gerado automaticamente em 18/12/2026, 21:21:51
+// Gerado automaticamente em 19/12/2026, 00:56:53
 const LIVE_DATA = {
-  "updatedAt": "2026-12-18T21:21:51.989Z",
+  "updatedAt": "2026-12-19T00:56:53.050Z",
   "news": [
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Cadastro nacional de torcedores promete facilitar acesso e segurança em jogos do Corinthians",
+      "url": "https://www.tudotimao.com.br/noticia/232986/cadastro-nacional-de-torcedores-promete-facilitar-acesso-e-seguranca-em-jogos-do-corinthians",
+      "time": "18/12 · 23:53",
+      "pubDate": "Fri, 18 Dec 2026 20:53:00 -0300"
+    },
     {
       "source": "Tudo Timao",
       "color": "#c8a84b",
@@ -9,14 +17,6 @@ const LIVE_DATA = {
       "url": "https://www.tudotimao.com.br/noticia/232978/justica-de-sao-paulo-libera-sergio-janikian-para-a-presidencia-do-corinthians",
       "time": "18/12 · 20:28",
       "pubDate": "Fri, 18 Dec 2026 17:28:00 -0300"
-    },
-    {
-      "source": "Bolavip",
-      "color": "#0055A5",
-      "title": "Corinthians espera propostas de Fenerbahçe e Bahia por Breno Bidon",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/breno-bidon-fenerbahce-bahia-corinthians]]>",
-      "time": "18/12 · 20:24",
-      "pubDate": "Fri, 18 Dec 2026 17:24:15 -0300"
     },
     {
       "source": "Tudo Timao",
@@ -35,14 +35,6 @@ const LIVE_DATA = {
       "pubDate": "Fri, 18 Dec 2026 17:00:00 -0300"
     },
     {
-      "source": "Bolavip",
-      "color": "#0055A5",
-      "title": "Corinthians tem interesse em Thiago Borbas, que deixará o Atlético-MG",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/corinthians-interesse-thiago-borbas-deixara-atletico-mg]]>",
-      "time": "18/12 · 19:50",
-      "pubDate": "Fri, 18 Dec 2026 16:50:26 -0300"
-    },
-    {
       "source": "Tudo Timao",
       "color": "#c8a84b",
       "title": "Corinthians assina patrocínio de mais de R$20 milhões; saiba tudo",
@@ -57,14 +49,6 @@ const LIVE_DATA = {
       "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-rescinde-contratos-tres-superintendentes-transicao-gestao/",
       "time": "18/12 · 17:52",
       "pubDate": "Fri, 18 Dec 2026 17:52:26 +0000"
-    },
-    {
-      "source": "Bolavip",
-      "color": "#0055A5",
-      "title": "Justiça “libera” e Sergio Janikian vai assumir presidência do Corinthians",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/sergio-janikian-justica-corinthians]]>",
-      "time": "18/12 · 17:19",
-      "pubDate": "Fri, 18 Dec 2026 14:19:16 -0300"
     },
     {
       "source": "Gazeta Esportiva",
@@ -105,14 +89,6 @@ const LIVE_DATA = {
       "url": "<![CDATA[https://br.bolavip.com/corinthians/willian-jose-corinthians-bahia]]>",
       "time": "18/12 · 13:33",
       "pubDate": "Fri, 18 Dec 2026 10:33:56 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Corinthians abre mão da compra de Allan; veja quanto o clube deixa de gastar por mês",
-      "url": "https://www.tudotimao.com.br/noticia/232951/corinthians-abre-mao-da-compra-de-allan-veja-quanto-o-clube-deixa-de-gastar-por-mes",
-      "time": "18/12 · 11:37",
-      "pubDate": "Fri, 18 Dec 2026 08:37:00 -0300"
     },
     {
       "source": "Gazeta Esportiva",
@@ -185,6 +161,30 @@ const LIVE_DATA = {
       "url": "<![CDATA[https://br.bolavip.com/corinthians/felix-torres-tijuana-corinthians]]>",
       "time": "17/12 · 16:52",
       "pubDate": "Thu, 17 Dec 2026 13:52:15 -0300"
+    },
+    {
+      "source": "Bolavip",
+      "color": "#0055A5",
+      "title": "Internacional oferece Alan Patrick ao Corinthians em troca por Gui Negão",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/alan-patrick-gui-negao-corinthians-internacional]]>",
+      "time": "17/12 · 16:23",
+      "pubDate": "Thu, 17 Dec 2026 13:23:47 -0300"
+    },
+    {
+      "source": "Bolavip",
+      "color": "#0055A5",
+      "title": "Corinthians recebe oferta de empréstimo do Novorizontino por Gui Negão",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/gui-negao-novorizontino-corinthians]]>",
+      "time": "17/12 · 12:16",
+      "pubDate": "Thu, 17 Dec 2026 09:16:22 -0300"
+    },
+    {
+      "source": "Bolavip",
+      "color": "#0055A5",
+      "title": "Corinthians diz “não” após proposta do Vasco por Gustavo Henrique",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/gustavo-henrique-vasco-corinthians]]>",
+      "time": "17/12 · 11:53",
+      "pubDate": "Thu, 17 Dec 2026 08:53:26 -0300"
     },
     {
       "source": "Gazeta Esportiva",
