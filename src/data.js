@@ -1,7 +1,55 @@
-// Gerado automaticamente em 19/12/2026, 13:40:40
+// Gerado automaticamente em 19/12/2026, 20:39:01
 const LIVE_DATA = {
-  "updatedAt": "2026-12-19T13:40:40.756Z",
+  "updatedAt": "2026-12-19T20:39:01.998Z",
   "news": [
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Yuri Alberto cobra até R$ 158 milhões na Justiça e Corinthians busca acordo",
+      "url": "https://www.tudotimao.com.br/noticia/233006/yuri-alberto-cobra-ate-r-158-milhoes-na-justica-e-corinthians-busca-acordo",
+      "time": "19/12 · 20:14",
+      "pubDate": "Sat, 19 Dec 2026 17:14:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Corinthians pode perder três atacantes; veja situação de cada um",
+      "url": "https://www.tudotimao.com.br/noticia/233001/corinthians-pode-perder-tres-atacantes-veja-situacao-de-cada-um",
+      "time": "19/12 · 18:28",
+      "pubDate": "Sat, 19 Dec 2026 15:28:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Atacante se despede do Corinthians e leva legado de conquistas e lembranças familiares",
+      "url": "https://www.tudotimao.com.br/noticia/232997/atacante-se-despede-do-corinthians-e-leva-legado-de-conquistas-e-lembrancas-familiares",
+      "time": "19/12 · 16:50",
+      "pubDate": "Sat, 19 Dec 2026 13:50:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Torcida organizada do Corinthians exige transparência em negociação de André",
+      "url": "https://www.tudotimao.com.br/noticia/232995/torcida-organizada-do-corinthians-exige-transparencia-em-negociacao-de-andre",
+      "time": "19/12 · 16:31",
+      "pubDate": "Sat, 19 Dec 2026 13:31:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Corinthians e Internacional negociam transferência de atacantes",
+      "url": "https://www.tudotimao.com.br/noticia/232994/corinthians-e-internacional-negociam-transferencia-de-atacantes",
+      "time": "19/12 · 16:02",
+      "pubDate": "Sat, 19 Dec 2026 13:02:00 -0300"
+    },
+    {
+      "source": "Bolavip",
+      "color": "#0055A5",
+      "title": "Júlio César admite situação difícil com Yuri Alberto no Corinthians",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/julio-cesar-yuri-alberto-corinthians]]>",
+      "time": "19/12 · 13:31",
+      "pubDate": "Sat, 19 Dec 2026 10:31:16 -0300"
+    },
     {
       "source": "Tudo Timao",
       "color": "#c8a84b",
@@ -19,12 +67,20 @@ const LIVE_DATA = {
       "pubDate": "Sat, 19 Dec 2026 09:11:00 -0300"
     },
     {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Corinthians possui folha salarial acima dos R$10 milhões",
-      "url": "https://www.tudotimao.com.br/noticia/232984/corinthians-possui-folha-salarial-acima-dos-r-10-milhoes",
-      "time": "19/12 · 11:09",
-      "pubDate": "Sat, 19 Dec 2026 08:09:00 -0300"
+      "source": "Bolavip",
+      "color": "#0055A5",
+      "title": "Alan Patrick aceita jogar no Corinthians e estuda uma redução salarial",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/alan-patrick-corinthians-internacional]]>",
+      "time": "19/12 · 11:44",
+      "pubDate": "Sat, 19 Dec 2026 08:44:57 -0300"
+    },
+    {
+      "source": "Bolavip",
+      "color": "#0055A5",
+      "title": "Retrospectiva do Corinthians 2026 sobre Seedorf, Depay e Yuri Alberto",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/retrospectiva-corinthians-seedorf-depay-yuri]]>",
+      "time": "19/12 · 10:30",
+      "pubDate": "Sat, 19 Dec 2026 07:30:00 -0300"
     },
     {
       "source": "Gazeta Esportiva",
@@ -43,14 +99,6 @@ const LIVE_DATA = {
       "pubDate": "Fri, 18 Dec 2026 20:53:00 -0300"
     },
     {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Justiça de São Paulo libera Sérgio Janikian para a presidência do Corinthians",
-      "url": "https://www.tudotimao.com.br/noticia/232978/justica-de-sao-paulo-libera-sergio-janikian-para-a-presidencia-do-corinthians",
-      "time": "18/12 · 20:28",
-      "pubDate": "Fri, 18 Dec 2026 17:28:00 -0300"
-    },
-    {
       "source": "Bolavip",
       "color": "#0055A5",
       "title": "Corinthians espera propostas de Fenerbahçe e Bahia por Breno Bidon",
@@ -59,36 +107,12 @@ const LIVE_DATA = {
       "pubDate": "Fri, 18 Dec 2026 17:24:15 -0300"
     },
     {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Willian José é oferecido ao Corinthians após rescisão rival",
-      "url": "https://www.tudotimao.com.br/noticia/232976/willian-jose-e-oferecido-ao-corinthians-apos-rescisao-rival",
-      "time": "18/12 · 20:14",
-      "pubDate": "Fri, 18 Dec 2026 17:14:00 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Corinthians desliga Ricardo Okabe da Arena e mais dois dirigentes",
-      "url": "https://www.tudotimao.com.br/noticia/232972/corinthians-desliga-ricardo-okabe-da-arena-e-mais-dois-dirigentes",
-      "time": "18/12 · 20:00",
-      "pubDate": "Fri, 18 Dec 2026 17:00:00 -0300"
-    },
-    {
       "source": "Bolavip",
       "color": "#0055A5",
       "title": "Corinthians tem interesse em Thiago Borbas, que deixará o Atlético-MG",
       "url": "<![CDATA[https://br.bolavip.com/corinthians/corinthians-interesse-thiago-borbas-deixara-atletico-mg]]>",
       "time": "18/12 · 19:50",
       "pubDate": "Fri, 18 Dec 2026 16:50:26 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Corinthians assina patrocínio de mais de R$20 milhões; saiba tudo",
-      "url": "https://www.tudotimao.com.br/noticia/232975/corinthians-assina-patrocinio-de-mais-de-r-20-milhoes-saiba-tudo",
-      "time": "18/12 · 19:37",
-      "pubDate": "Fri, 18 Dec 2026 16:37:00 -0300"
     },
     {
       "source": "Gazeta Esportiva",
@@ -147,14 +171,6 @@ const LIVE_DATA = {
       "pubDate": "Thu, 17 Dec 2026 21:03:49 +0000"
     },
     {
-      "source": "Bolavip",
-      "color": "#0055A5",
-      "title": "Corinthians acerta venda de André ao Napoli por até R$ 80 milhões",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/corinthians-venda-andre-napoli]]>",
-      "time": "17/12 · 21:01",
-      "pubDate": "Thu, 17 Dec 2026 18:01:16 -0300"
-    },
-    {
       "source": "Gazeta Esportiva",
       "color": "#E5820A",
       "title": "Janikian anuncia Celso Campello como novo diretor administrativo financeiro do Corinthians",
@@ -177,22 +193,6 @@ const LIVE_DATA = {
       "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-renova-patrocinio-banco-bmg-2027/",
       "time": "17/12 · 18:41",
       "pubDate": "Thu, 17 Dec 2026 18:41:15 +0000"
-    },
-    {
-      "source": "Bolavip",
-      "color": "#0055A5",
-      "title": "Internacional oferece Vitinho ao Corinthians para fechar com Gui Negão",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/vitinho-internacional-gui-negao-corinthians]]>",
-      "time": "17/12 · 17:21",
-      "pubDate": "Thu, 17 Dec 2026 14:21:25 -0300"
-    },
-    {
-      "source": "Bolavip",
-      "color": "#0055A5",
-      "title": "Félix Torres está fora do Corinthians e vai jogar no Tijuana, do México",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/felix-torres-tijuana-corinthians]]>",
-      "time": "17/12 · 16:52",
-      "pubDate": "Thu, 17 Dec 2026 13:52:15 -0300"
     }
   ],
   "upcoming": [],
