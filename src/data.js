@@ -1,7 +1,39 @@
-// Gerado automaticamente em 20/12/2026, 13:52:25
+// Gerado automaticamente em 20/12/2026, 20:50:07
 const LIVE_DATA = {
-  "updatedAt": "2026-12-20T13:52:25.828Z",
+  "updatedAt": "2026-12-20T20:50:07.298Z",
   "news": [
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Pedro Raul aceita reduzir salário, e Corinthians encaminha saída para o Inter",
+      "url": "https://www.tudotimao.com.br/noticia/233026/pedro-raul-aceita-reduzir-salario-e-corinthians-encaminha-saida-para-o-inter",
+      "time": "20/12 · 20:44",
+      "pubDate": "Sun, 20 Dec 2026 17:44:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Corinthians é o quinto clube mais valioso do Brasil com elenco de € 150 milhões",
+      "url": "https://www.tudotimao.com.br/noticia/233019/corinthians-e-o-quinto-clube-mais-valioso-do-brasil-com-elenco-de-150-milhoes",
+      "time": "20/12 · 15:53",
+      "pubDate": "Sun, 20 Dec 2026 12:53:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Corinthians tenta negociação com Yuri Alberto para evitar prejuízo milionário",
+      "url": "https://www.tudotimao.com.br/noticia/233018/corinthians-tenta-negociacao-com-yuri-alberto-para-evitar-prejuizo-milionario",
+      "time": "20/12 · 15:31",
+      "pubDate": "Sun, 20 Dec 2026 12:31:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Corinthians pode começar 2027 com somente um atacante no elenco",
+      "url": "https://www.tudotimao.com.br/noticia/233016/corinthians-pode-comecar-2027-com-somente-um-atacante-no-elenco",
+      "time": "20/12 · 14:48",
+      "pubDate": "Sun, 20 Dec 2026 11:48:00 -0300"
+    },
     {
       "source": "Tudo Timao",
       "color": "#c8a84b",
@@ -9,6 +41,14 @@ const LIVE_DATA = {
       "url": "https://www.tudotimao.com.br/noticia/233015/corinthians-encaminha-emprestimo-de-atacante-ao-internacional",
       "time": "20/12 · 13:50",
       "pubDate": "Sun, 20 Dec 2026 10:50:00 -0300"
+    },
+    {
+      "source": "Bolavip",
+      "color": "#0055A5",
+      "title": "Corinthians enfrentará o Vasco fora de casa na estreia do Brasileirão de 2027",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/corinthians-enfrentara-o-vasco-fora-de-casa-na-estreia-do-brasileirao-de-2027]]>",
+      "time": "20/12 · 12:47",
+      "pubDate": "Sun, 20 Dec 2026 09:47:42 -0300"
     },
     {
       "source": "Tudo Timao",
@@ -35,14 +75,6 @@ const LIVE_DATA = {
       "pubDate": "Sun, 20 Dec 2026 08:31:00 -0300"
     },
     {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Corinthians conhece confrontos do primeiro turno do Brasileirão 2027",
-      "url": "https://www.tudotimao.com.br/noticia/233009/corinthians-conhece-confrontos-do-primeiro-turno-do-brasileirao-2027",
-      "time": "20/12 · 11:08",
-      "pubDate": "Sun, 20 Dec 2026 08:08:00 -0300"
-    },
-    {
       "source": "Gazeta Esportiva",
       "color": "#E5820A",
       "title": "Corinthians termina ano com ataque pouco produtivo e artilheiros de futuro incerto",
@@ -51,36 +83,12 @@ const LIVE_DATA = {
       "pubDate": "Sun, 20 Dec 2026 10:00:34 +0000"
     },
     {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Corinthians tenta garantir 50% da venda de André após oferta de € 10 milhões",
-      "url": "https://www.tudotimao.com.br/noticia/233008/corinthians-tenta-garantir-50-da-venda-de-andre-apos-oferta-de-10-milhoes",
-      "time": "19/12 · 21:56",
-      "pubDate": "Sat, 19 Dec 2026 18:56:00 -0300"
-    },
-    {
       "source": "Gazeta Esportiva",
       "color": "#E5820A",
       "title": "Marcelinho dispara contra gestão do Corinthians e cobra intervenção das autoridades",
       "url": "https://www.gazetaesportiva.com/times/corinthians/marcelinho-carioca-critica-gestao-corinthians-intervencao/",
       "time": "19/12 · 20:49",
       "pubDate": "Sat, 19 Dec 2026 20:49:56 +0000"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Yuri Alberto cobra até R$ 158 milhões na Justiça e Corinthians busca acordo",
-      "url": "https://www.tudotimao.com.br/noticia/233006/yuri-alberto-cobra-ate-r-158-milhoes-na-justica-e-corinthians-busca-acordo",
-      "time": "19/12 · 20:14",
-      "pubDate": "Sat, 19 Dec 2026 17:14:00 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Corinthians pode perder três atacantes; veja situação de cada um",
-      "url": "https://www.tudotimao.com.br/noticia/233001/corinthians-pode-perder-tres-atacantes-veja-situacao-de-cada-um",
-      "time": "19/12 · 18:28",
-      "pubDate": "Sat, 19 Dec 2026 15:28:00 -0300"
     },
     {
       "source": "Bolavip",
@@ -161,14 +169,6 @@ const LIVE_DATA = {
       "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-primeiro-contrato-profissional-miguel-moscardo-2029/",
       "time": "18/12 · 17:07",
       "pubDate": "Fri, 18 Dec 2026 17:07:35 +0000"
-    },
-    {
-      "source": "Bolavip",
-      "color": "#0055A5",
-      "title": "Corinthians faz consulta por Willian José e tem forte concorrência",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/willian-jose-corinthians-bahia]]>",
-      "time": "18/12 · 13:33",
-      "pubDate": "Fri, 18 Dec 2026 10:33:56 -0300"
     },
     {
       "source": "Gazeta Esportiva",
