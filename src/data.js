@@ -1,7 +1,55 @@
-// Gerado automaticamente em 20/12/2026, 00:13:19
+// Gerado automaticamente em 20/12/2026, 13:52:25
 const LIVE_DATA = {
-  "updatedAt": "2026-12-20T00:13:19.598Z",
+  "updatedAt": "2026-12-20T13:52:25.828Z",
   "news": [
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Corinthians encaminha empréstimo de atacante ao Internacional",
+      "url": "https://www.tudotimao.com.br/noticia/233015/corinthians-encaminha-emprestimo-de-atacante-ao-internacional",
+      "time": "20/12 · 13:50",
+      "pubDate": "Sun, 20 Dec 2026 10:50:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Corinthians jogará primeiro clássico do Brasileirão 2027 na quinta rodada",
+      "url": "https://www.tudotimao.com.br/noticia/233014/corinthians-jogara-primeiro-classico-do-brasileirao-2027-na-quinta-rodada",
+      "time": "20/12 · 12:19",
+      "pubDate": "Sun, 20 Dec 2026 09:19:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Corinthians planeja reformulação drástica para temporada de 2027",
+      "url": "https://www.tudotimao.com.br/noticia/233011/corinthians-planeja-reformulacao-drastica-para-temporada-de-2027",
+      "time": "20/12 · 11:50",
+      "pubDate": "Sun, 20 Dec 2026 08:50:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Corinthians renova contrato de Matheus Bidu",
+      "url": "https://www.tudotimao.com.br/noticia/233013/corinthians-renova-contrato-de-matheus-bidu",
+      "time": "20/12 · 11:31",
+      "pubDate": "Sun, 20 Dec 2026 08:31:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Corinthians conhece confrontos do primeiro turno do Brasileirão 2027",
+      "url": "https://www.tudotimao.com.br/noticia/233009/corinthians-conhece-confrontos-do-primeiro-turno-do-brasileirao-2027",
+      "time": "20/12 · 11:08",
+      "pubDate": "Sun, 20 Dec 2026 08:08:00 -0300"
+    },
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Corinthians termina ano com ataque pouco produtivo e artilheiros de futuro incerto",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-ataque-baixa-produtividade-artilheiros-2026/",
+      "time": "20/12 · 10:00",
+      "pubDate": "Sun, 20 Dec 2026 10:00:34 +0000"
+    },
     {
       "source": "Tudo Timao",
       "color": "#c8a84b",
@@ -51,52 +99,12 @@ const LIVE_DATA = {
       "pubDate": "Sat, 19 Dec 2026 14:39:24 -0300"
     },
     {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Atacante se despede do Corinthians e leva legado de conquistas e lembranças familiares",
-      "url": "https://www.tudotimao.com.br/noticia/232997/atacante-se-despede-do-corinthians-e-leva-legado-de-conquistas-e-lembrancas-familiares",
-      "time": "19/12 · 16:50",
-      "pubDate": "Sat, 19 Dec 2026 13:50:00 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Torcida organizada do Corinthians exige transparência em negociação de André",
-      "url": "https://www.tudotimao.com.br/noticia/232995/torcida-organizada-do-corinthians-exige-transparencia-em-negociacao-de-andre",
-      "time": "19/12 · 16:31",
-      "pubDate": "Sat, 19 Dec 2026 13:31:00 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Corinthians e Internacional negociam transferência de atacantes",
-      "url": "https://www.tudotimao.com.br/noticia/232994/corinthians-e-internacional-negociam-transferencia-de-atacantes",
-      "time": "19/12 · 16:02",
-      "pubDate": "Sat, 19 Dec 2026 13:02:00 -0300"
-    },
-    {
       "source": "Bolavip",
       "color": "#0055A5",
       "title": "Júlio César admite situação difícil com Yuri Alberto no Corinthians",
       "url": "<![CDATA[https://br.bolavip.com/corinthians/julio-cesar-yuri-alberto-corinthians]]>",
       "time": "19/12 · 13:31",
       "pubDate": "Sat, 19 Dec 2026 10:31:16 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Leo Lakoskey, a joia de seis anos que promete brilhar no Corinthians",
-      "url": "https://www.tudotimao.com.br/noticia/232991/leo-lakoskey-a-joia-de-seis-anos-que-promete-brilhar-no-corinthians",
-      "time": "19/12 · 12:14",
-      "pubDate": "Sat, 19 Dec 2026 09:14:00 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Convocação de Memphis Depay garante compensação financeira ao Corinthians",
-      "url": "https://www.tudotimao.com.br/noticia/232988/convocacao-de-memphis-depay-garante-compensacao-financeira-ao-corinthians",
-      "time": "19/12 · 12:11",
-      "pubDate": "Sat, 19 Dec 2026 09:11:00 -0300"
     },
     {
       "source": "Bolavip",
@@ -185,14 +193,6 @@ const LIVE_DATA = {
       "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-celso-campello-novo-diretor-financeiro/",
       "time": "17/12 · 20:31",
       "pubDate": "Thu, 17 Dec 2026 20:31:22 +0000"
-    },
-    {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Napoli faz nova proposta e se aproxima de acordo com o Corinthians por André",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-napoli-nova-proposta-andre-negociacao/",
-      "time": "17/12 · 20:21",
-      "pubDate": "Thu, 17 Dec 2026 20:21:30 +0000"
     }
   ],
   "upcoming": [],
