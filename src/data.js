@@ -1,7 +1,23 @@
-// Gerado automaticamente em 19/12/2026, 20:39:01
+// Gerado automaticamente em 20/12/2026, 00:13:19
 const LIVE_DATA = {
-  "updatedAt": "2026-12-19T20:39:01.998Z",
+  "updatedAt": "2026-12-20T00:13:19.598Z",
   "news": [
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Corinthians tenta garantir 50% da venda de André após oferta de € 10 milhões",
+      "url": "https://www.tudotimao.com.br/noticia/233008/corinthians-tenta-garantir-50-da-venda-de-andre-apos-oferta-de-10-milhoes",
+      "time": "19/12 · 21:56",
+      "pubDate": "Sat, 19 Dec 2026 18:56:00 -0300"
+    },
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Marcelinho dispara contra gestão do Corinthians e cobra intervenção das autoridades",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/marcelinho-carioca-critica-gestao-corinthians-intervencao/",
+      "time": "19/12 · 20:49",
+      "pubDate": "Sat, 19 Dec 2026 20:49:56 +0000"
+    },
     {
       "source": "Tudo Timao",
       "color": "#c8a84b",
@@ -17,6 +33,22 @@ const LIVE_DATA = {
       "url": "https://www.tudotimao.com.br/noticia/233001/corinthians-pode-perder-tres-atacantes-veja-situacao-de-cada-um",
       "time": "19/12 · 18:28",
       "pubDate": "Sat, 19 Dec 2026 15:28:00 -0300"
+    },
+    {
+      "source": "Bolavip",
+      "color": "#0055A5",
+      "title": "Retrospectiva do Corinthians 2026 sobre Seedorf, Depay e Yuri Alberto",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/retrospectiva-corinthians-seedorf-depay-yuri]]>",
+      "time": "19/12 · 18:04",
+      "pubDate": "Sat, 19 Dec 2026 15:04:30 -0300"
+    },
+    {
+      "source": "Bolavip",
+      "color": "#0055A5",
+      "title": "Novorizontino tem prioridade em acordo por Gui Negão, do Corinthians",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/novorizontino-gui-negao-corinthians-prioridade]]>",
+      "time": "19/12 · 17:39",
+      "pubDate": "Sat, 19 Dec 2026 14:39:24 -0300"
     },
     {
       "source": "Tudo Timao",
@@ -75,28 +107,12 @@ const LIVE_DATA = {
       "pubDate": "Sat, 19 Dec 2026 08:44:57 -0300"
     },
     {
-      "source": "Bolavip",
-      "color": "#0055A5",
-      "title": "Retrospectiva do Corinthians 2026 sobre Seedorf, Depay e Yuri Alberto",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/retrospectiva-corinthians-seedorf-depay-yuri]]>",
-      "time": "19/12 · 10:30",
-      "pubDate": "Sat, 19 Dec 2026 07:30:00 -0300"
-    },
-    {
       "source": "Gazeta Esportiva",
       "color": "#E5820A",
       "title": "Matheuzinho termina 2026 como líder de desarmes do Corinthians; veja números",
       "url": "https://www.gazetaesportiva.com/times/corinthians/matheuzinho-lidera-ranking-desarmes-corinthians-2026/",
       "time": "19/12 · 10:00",
       "pubDate": "Sat, 19 Dec 2026 10:00:40 +0000"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Cadastro nacional de torcedores promete facilitar acesso e segurança em jogos do Corinthians",
-      "url": "https://www.tudotimao.com.br/noticia/232986/cadastro-nacional-de-torcedores-promete-facilitar-acesso-e-seguranca-em-jogos-do-corinthians",
-      "time": "18/12 · 23:53",
-      "pubDate": "Fri, 18 Dec 2026 20:53:00 -0300"
     },
     {
       "source": "Bolavip",
@@ -155,14 +171,6 @@ const LIVE_DATA = {
       "pubDate": "Fri, 18 Dec 2026 07:00:46 +0000"
     },
     {
-      "source": "Bolavip",
-      "color": "#0055A5",
-      "title": "Presidente do Corinthians abre o jogo sobre situação de André e Yuri Alberto",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/corinthians-yuri-alberto-andre-justica]]>",
-      "time": "18/12 · 01:22",
-      "pubDate": "Thu, 17 Dec 2026 22:22:49 -0300"
-    },
-    {
       "source": "Gazeta Esportiva",
       "color": "#E5820A",
       "title": "Internacional oferece Alan Patrick ao Corinthians em negociação por Gui Negão",
@@ -185,14 +193,6 @@ const LIVE_DATA = {
       "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-napoli-nova-proposta-andre-negociacao/",
       "time": "17/12 · 20:21",
       "pubDate": "Thu, 17 Dec 2026 20:21:30 +0000"
-    },
-    {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Corinthians renova contrato de patrocínio com o Banco Bmg por mais uma temporada",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-renova-patrocinio-banco-bmg-2027/",
-      "time": "17/12 · 18:41",
-      "pubDate": "Thu, 17 Dec 2026 18:41:15 +0000"
     }
   ],
   "upcoming": [],
