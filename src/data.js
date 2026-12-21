@@ -1,7 +1,23 @@
-// Gerado automaticamente em 20/12/2026, 20:50:07
+// Gerado automaticamente em 21/12/2026, 00:48:06
 const LIVE_DATA = {
-  "updatedAt": "2026-12-20T20:50:07.298Z",
+  "updatedAt": "2026-12-21T00:48:06.538Z",
   "news": [
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Yuri Alberto se despede do Corinthians e manda recado à Fiel após acordo",
+      "url": "https://www.tudotimao.com.br/noticia/233038/yuri-alberto-se-despede-do-corinthians-e-manda-recado-a-fiel-apos-acordo",
+      "time": "21/12 · 00:05",
+      "pubDate": "Sun, 20 Dec 2026 21:05:00 -0300"
+    },
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Corinthians anuncia acordo com Yuri Alberto e acerta saída do atacante em janeiro",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-anuncia-acordo-com-yuri-alberto-e-acerta-saida-do-atacante-em-janeiro/",
+      "time": "20/12 · 21:22",
+      "pubDate": "Sun, 20 Dec 2026 21:22:08 +0000"
+    },
     {
       "source": "Tudo Timao",
       "color": "#c8a84b",
@@ -9,6 +25,14 @@ const LIVE_DATA = {
       "url": "https://www.tudotimao.com.br/noticia/233026/pedro-raul-aceita-reduzir-salario-e-corinthians-encaminha-saida-para-o-inter",
       "time": "20/12 · 20:44",
       "pubDate": "Sun, 20 Dec 2026 17:44:00 -0300"
+    },
+    {
+      "source": "Bolavip",
+      "color": "#0055A5",
+      "title": "Corinthians encaminha acordo com Yuri Alberto e define como pretende quitar dívida",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/corinthians-encaminha-acordo-com-yuri-alberto-e-define-como-pretende-quitar-divida]]>",
+      "time": "20/12 · 20:25",
+      "pubDate": "Sun, 20 Dec 2026 17:25:24 -0300"
     },
     {
       "source": "Tudo Timao",
@@ -57,14 +81,6 @@ const LIVE_DATA = {
       "url": "https://www.tudotimao.com.br/noticia/233014/corinthians-jogara-primeiro-classico-do-brasileirao-2027-na-quinta-rodada",
       "time": "20/12 · 12:19",
       "pubDate": "Sun, 20 Dec 2026 09:19:00 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Corinthians planeja reformulação drástica para temporada de 2027",
-      "url": "https://www.tudotimao.com.br/noticia/233011/corinthians-planeja-reformulacao-drastica-para-temporada-de-2027",
-      "time": "20/12 · 11:50",
-      "pubDate": "Sun, 20 Dec 2026 08:50:00 -0300"
     },
     {
       "source": "Tudo Timao",
@@ -155,14 +171,6 @@ const LIVE_DATA = {
       "pubDate": "Fri, 18 Dec 2026 17:52:26 +0000"
     },
     {
-      "source": "Bolavip",
-      "color": "#0055A5",
-      "title": "Justiça “libera” e Sergio Janikian vai assumir presidência do Corinthians",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/sergio-janikian-justica-corinthians]]>",
-      "time": "18/12 · 17:19",
-      "pubDate": "Fri, 18 Dec 2026 14:19:16 -0300"
-    },
-    {
       "source": "Gazeta Esportiva",
       "color": "#E5820A",
       "title": "Corinthians oficializa primeiro contrato profissional de Miguel Moscardo",
@@ -185,14 +193,6 @@ const LIVE_DATA = {
       "url": "https://www.gazetaesportiva.com/times/corinthians/internacional-alan-patrick-gui-negao-corinthians-troca/",
       "time": "17/12 · 21:03",
       "pubDate": "Thu, 17 Dec 2026 21:03:49 +0000"
-    },
-    {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Janikian anuncia Celso Campello como novo diretor administrativo financeiro do Corinthians",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-celso-campello-novo-diretor-financeiro/",
-      "time": "17/12 · 20:31",
-      "pubDate": "Thu, 17 Dec 2026 20:31:22 +0000"
     }
   ],
   "upcoming": [],
