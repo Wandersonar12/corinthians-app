@@ -1,7 +1,23 @@
-// Gerado automaticamente em 21/12/2026, 17:19:31
+// Gerado automaticamente em 21/12/2026, 23:51:52
 const LIVE_DATA = {
-  "updatedAt": "2026-12-21T17:19:31.431Z",
+  "updatedAt": "2026-12-21T23:51:52.246Z",
   "news": [
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Mais de R$600 milhões: Hypera Pharma faz oferta astronômica para renovar com o Corinthians",
+      "url": "https://www.tudotimao.com.br/noticia/233064/mais-de-r-600-milhoes-hypera-pharma-faz-oferta-astronomica-para-renovar-com-o-corinthians",
+      "time": "21/12 · 21:21",
+      "pubDate": "Mon, 21 Dec 2026 18:21:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Corinthians fecha maior venda do futebol feminino brasileiro",
+      "url": "https://www.tudotimao.com.br/noticia/233058/corinthians-fecha-maior-venda-do-futebol-feminino-brasileiro",
+      "time": "21/12 · 19:55",
+      "pubDate": "Mon, 21 Dec 2026 16:55:00 -0300"
+    },
     {
       "source": "Tudo Timao",
       "color": "#c8a84b",
@@ -45,14 +61,6 @@ const LIVE_DATA = {
     {
       "source": "Tudo Timao",
       "color": "#c8a84b",
-      "title": "Corinthians faz reestruturação e se despede da maior artilheira da história, Vic Albuquerque",
-      "url": "https://www.tudotimao.com.br/noticia/233027/corinthians-faz-reestruturacao-e-se-despede-da-maior-artilheira-da-historia-vic-albuquerque",
-      "time": "21/12 · 12:40",
-      "pubDate": "Mon, 21 Dec 2026 09:40:00 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
       "title": "Yuri Alberto se despede do Corinthians e manda recado à Fiel após acordo",
       "url": "https://www.tudotimao.com.br/noticia/233038/yuri-alberto-se-despede-do-corinthians-e-manda-recado-a-fiel-apos-acordo",
       "time": "21/12 · 00:05",
@@ -73,14 +81,6 @@ const LIVE_DATA = {
       "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-anuncia-acordo-com-yuri-alberto-e-acerta-saida-do-atacante-em-janeiro/",
       "time": "20/12 · 21:22",
       "pubDate": "Sun, 20 Dec 2026 21:22:08 +0000"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Pedro Raul aceita reduzir salário, e Corinthians encaminha saída para o Inter",
-      "url": "https://www.tudotimao.com.br/noticia/233026/pedro-raul-aceita-reduzir-salario-e-corinthians-encaminha-saida-para-o-inter",
-      "time": "20/12 · 20:44",
-      "pubDate": "Sun, 20 Dec 2026 17:44:00 -0300"
     },
     {
       "source": "Bolavip",
