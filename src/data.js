@@ -1,7 +1,55 @@
-// Gerado automaticamente em 21/12/2026, 00:48:06
+// Gerado automaticamente em 21/12/2026, 17:19:31
 const LIVE_DATA = {
-  "updatedAt": "2026-12-21T00:48:06.538Z",
+  "updatedAt": "2026-12-21T17:19:31.431Z",
   "news": [
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "680 milhões: Corinthians negocia com montadora e banco e pode mudar nome da Arena",
+      "url": "https://www.tudotimao.com.br/noticia/233047/680-milhoes-corinthians-negocia-com-montadora-e-banco-e-pode-mudar-nome-da-arena",
+      "time": "21/12 · 15:09",
+      "pubDate": "Mon, 21 Dec 2026 12:09:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Yuri Alberto tem seis interessados e Corinthians pode lucrar com transferência",
+      "url": "https://www.tudotimao.com.br/noticia/233045/yuri-alberto-tem-seis-interessados-e-corinthians-pode-lucrar-com-transferencia",
+      "time": "21/12 · 15:07",
+      "pubDate": "Mon, 21 Dec 2026 12:07:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Do título à luta contra o rebaixamento: o que deu errado no Corinthians em 2026?",
+      "url": "https://www.tudotimao.com.br/noticia/233042/do-titulo-a-luta-contra-o-rebaixamento-o-que-deu-errado-no-corinthians-em-2026",
+      "time": "21/12 · 12:44",
+      "pubDate": "Mon, 21 Dec 2026 09:44:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Conmebol pune Corinthians e desconta dinheiro da premiação da Libertadores",
+      "url": "https://www.tudotimao.com.br/noticia/233040/conmebol-pune-corinthians-e-desconta-dinheiro-da-premiacao-da-libertadores",
+      "time": "21/12 · 12:42",
+      "pubDate": "Mon, 21 Dec 2026 09:42:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Yuri Alberto abre mão de R$ 164 milhões e garante permanência no Corinthians até janeiro",
+      "url": "https://www.tudotimao.com.br/noticia/233035/yuri-alberto-abre-mao-de-r-164-milhoes-e-garante-permanencia-no-corinthians-ate-janeiro",
+      "time": "21/12 · 12:40",
+      "pubDate": "Mon, 21 Dec 2026 09:40:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Corinthians faz reestruturação e se despede da maior artilheira da história, Vic Albuquerque",
+      "url": "https://www.tudotimao.com.br/noticia/233027/corinthians-faz-reestruturacao-e-se-despede-da-maior-artilheira-da-historia-vic-albuquerque",
+      "time": "21/12 · 12:40",
+      "pubDate": "Mon, 21 Dec 2026 09:40:00 -0300"
+    },
     {
       "source": "Tudo Timao",
       "color": "#c8a84b",
@@ -9,6 +57,14 @@ const LIVE_DATA = {
       "url": "https://www.tudotimao.com.br/noticia/233038/yuri-alberto-se-despede-do-corinthians-e-manda-recado-a-fiel-apos-acordo",
       "time": "21/12 · 00:05",
       "pubDate": "Sun, 20 Dec 2026 21:05:00 -0300"
+    },
+    {
+      "source": "Bolavip",
+      "color": "#0055A5",
+      "title": "Yuri Alberto abre mão de R$ 164 milhões e publica despedida ao Corinthians",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/yuri-alberto-abre-mao-de-r-164-milhoes-e-publica-despedida-ao-corinthians]]>",
+      "time": "20/12 · 22:37",
+      "pubDate": "Sun, 20 Dec 2026 19:37:11 -0300"
     },
     {
       "source": "Gazeta Esportiva",
@@ -35,60 +91,12 @@ const LIVE_DATA = {
       "pubDate": "Sun, 20 Dec 2026 17:25:24 -0300"
     },
     {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Corinthians é o quinto clube mais valioso do Brasil com elenco de € 150 milhões",
-      "url": "https://www.tudotimao.com.br/noticia/233019/corinthians-e-o-quinto-clube-mais-valioso-do-brasil-com-elenco-de-150-milhoes",
-      "time": "20/12 · 15:53",
-      "pubDate": "Sun, 20 Dec 2026 12:53:00 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Corinthians tenta negociação com Yuri Alberto para evitar prejuízo milionário",
-      "url": "https://www.tudotimao.com.br/noticia/233018/corinthians-tenta-negociacao-com-yuri-alberto-para-evitar-prejuizo-milionario",
-      "time": "20/12 · 15:31",
-      "pubDate": "Sun, 20 Dec 2026 12:31:00 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Corinthians pode começar 2027 com somente um atacante no elenco",
-      "url": "https://www.tudotimao.com.br/noticia/233016/corinthians-pode-comecar-2027-com-somente-um-atacante-no-elenco",
-      "time": "20/12 · 14:48",
-      "pubDate": "Sun, 20 Dec 2026 11:48:00 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Corinthians encaminha empréstimo de atacante ao Internacional",
-      "url": "https://www.tudotimao.com.br/noticia/233015/corinthians-encaminha-emprestimo-de-atacante-ao-internacional",
-      "time": "20/12 · 13:50",
-      "pubDate": "Sun, 20 Dec 2026 10:50:00 -0300"
-    },
-    {
       "source": "Bolavip",
       "color": "#0055A5",
       "title": "Corinthians enfrentará o Vasco fora de casa na estreia do Brasileirão de 2027",
       "url": "<![CDATA[https://br.bolavip.com/corinthians/corinthians-enfrentara-o-vasco-fora-de-casa-na-estreia-do-brasileirao-de-2027]]>",
       "time": "20/12 · 12:47",
       "pubDate": "Sun, 20 Dec 2026 09:47:42 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Corinthians jogará primeiro clássico do Brasileirão 2027 na quinta rodada",
-      "url": "https://www.tudotimao.com.br/noticia/233014/corinthians-jogara-primeiro-classico-do-brasileirao-2027-na-quinta-rodada",
-      "time": "20/12 · 12:19",
-      "pubDate": "Sun, 20 Dec 2026 09:19:00 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Corinthians renova contrato de Matheus Bidu",
-      "url": "https://www.tudotimao.com.br/noticia/233013/corinthians-renova-contrato-de-matheus-bidu",
-      "time": "20/12 · 11:31",
-      "pubDate": "Sun, 20 Dec 2026 08:31:00 -0300"
     },
     {
       "source": "Gazeta Esportiva",
@@ -145,14 +153,6 @@ const LIVE_DATA = {
       "url": "https://www.gazetaesportiva.com/times/corinthians/matheuzinho-lidera-ranking-desarmes-corinthians-2026/",
       "time": "19/12 · 10:00",
       "pubDate": "Sat, 19 Dec 2026 10:00:40 +0000"
-    },
-    {
-      "source": "Bolavip",
-      "color": "#0055A5",
-      "title": "Corinthians espera propostas de Fenerbahçe e Bahia por Breno Bidon",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/breno-bidon-fenerbahce-bahia-corinthians]]>",
-      "time": "18/12 · 20:24",
-      "pubDate": "Fri, 18 Dec 2026 17:24:15 -0300"
     },
     {
       "source": "Bolavip",
