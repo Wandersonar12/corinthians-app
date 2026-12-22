@@ -1,70 +1,94 @@
-// Gerado automaticamente em 21/12/2026, 23:51:52
+// Gerado automaticamente em 22/12/2026, 15:21:24
 const LIVE_DATA = {
-  "updatedAt": "2026-12-21T23:51:52.246Z",
+  "updatedAt": "2026-12-22T15:21:24.981Z",
   "news": [
     {
       "source": "Tudo Timao",
       "color": "#c8a84b",
-      "title": "Mais de R$600 milhões: Hypera Pharma faz oferta astronômica para renovar com o Corinthians",
-      "url": "https://www.tudotimao.com.br/noticia/233064/mais-de-r-600-milhoes-hypera-pharma-faz-oferta-astronomica-para-renovar-com-o-corinthians",
-      "time": "21/12 · 21:21",
-      "pubDate": "Mon, 21 Dec 2026 18:21:00 -0300"
+      "title": "Renegociação de Depay entra na pauta da nova gestão do Corinthians em busca de sustentabilidade financeira",
+      "url": "https://www.tudotimao.com.br/noticia/233083/renegociacao-de-depay-entra-na-pauta-da-nova-gestao-do-corinthians-em-busca-de-sustentabilidade-financeira",
+      "time": "22/12 · 15:06",
+      "pubDate": "Tue, 22 Dec 2026 12:06:00 -0300"
     },
     {
       "source": "Tudo Timao",
       "color": "#c8a84b",
-      "title": "Corinthians fecha maior venda do futebol feminino brasileiro",
-      "url": "https://www.tudotimao.com.br/noticia/233058/corinthians-fecha-maior-venda-do-futebol-feminino-brasileiro",
-      "time": "21/12 · 19:55",
-      "pubDate": "Mon, 21 Dec 2026 16:55:00 -0300"
+      "title": "Breno Bidon entra na mira de cinco clubes europeus e Corinthians pode receber oferta milionária",
+      "url": "https://www.tudotimao.com.br/noticia/233099/breno-bidon-entra-na-mira-de-cinco-clubes-europeus-e-corinthians-pode-receber-oferta-milionaria",
+      "time": "22/12 · 14:15",
+      "pubDate": "Tue, 22 Dec 2026 11:15:00 -0300"
     },
     {
       "source": "Tudo Timao",
       "color": "#c8a84b",
-      "title": "680 milhões: Corinthians negocia com montadora e banco e pode mudar nome da Arena",
-      "url": "https://www.tudotimao.com.br/noticia/233047/680-milhoes-corinthians-negocia-com-montadora-e-banco-e-pode-mudar-nome-da-arena",
-      "time": "21/12 · 15:09",
-      "pubDate": "Mon, 21 Dec 2026 12:09:00 -0300"
+      "title": "André Ramalho aceita negociar corte de quase 50% no salário para ficar no Corinthians",
+      "url": "https://www.tudotimao.com.br/noticia/233098/andre-ramalho-aceita-negociar-corte-de-quase-50-no-salario-para-ficar-no-corinthians",
+      "time": "22/12 · 14:14",
+      "pubDate": "Tue, 22 Dec 2026 11:14:00 -0300"
+    },
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Corinthians avalia retorno de Cássio para a temporada de 2027",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-avalia-retorno-de-cassio-para-a-temporada-de-2027/",
+      "time": "22/12 · 12:51",
+      "pubDate": "Tue, 22 Dec 2026 12:51:47 +0000"
     },
     {
       "source": "Tudo Timao",
       "color": "#c8a84b",
-      "title": "Yuri Alberto tem seis interessados e Corinthians pode lucrar com transferência",
-      "url": "https://www.tudotimao.com.br/noticia/233045/yuri-alberto-tem-seis-interessados-e-corinthians-pode-lucrar-com-transferencia",
-      "time": "21/12 · 15:07",
-      "pubDate": "Mon, 21 Dec 2026 12:07:00 -0300"
+      "title": "Gui Negão negocia com Novorizontino, mas Corinthians pode fechar negócio com europeus",
+      "url": "https://www.tudotimao.com.br/noticia/233096/gui-negao-negocia-com-novorizontino-mas-corinthians-pode-fechar-negocio-com-europeus",
+      "time": "22/12 · 12:19",
+      "pubDate": "Tue, 22 Dec 2026 09:19:00 -0300"
     },
     {
       "source": "Tudo Timao",
       "color": "#c8a84b",
-      "title": "Do título à luta contra o rebaixamento: o que deu errado no Corinthians em 2026?",
-      "url": "https://www.tudotimao.com.br/noticia/233042/do-titulo-a-luta-contra-o-rebaixamento-o-que-deu-errado-no-corinthians-em-2026",
-      "time": "21/12 · 12:44",
-      "pubDate": "Mon, 21 Dec 2026 09:44:00 -0300"
+      "title": "Corinthians acumula cinco meses de atrasos, deixa funcionários sem 13º completo e sofre dois transfer bans",
+      "url": "https://www.tudotimao.com.br/noticia/233095/corinthians-acumula-cinco-meses-de-atrasos-deixa-funcionarios-sem-13-completo-e-sofre-dois-transfer-bans",
+      "time": "22/12 · 12:17",
+      "pubDate": "Tue, 22 Dec 2026 09:17:00 -0300"
     },
     {
       "source": "Tudo Timao",
       "color": "#c8a84b",
-      "title": "Conmebol pune Corinthians e desconta dinheiro da premiação da Libertadores",
-      "url": "https://www.tudotimao.com.br/noticia/233040/conmebol-pune-corinthians-e-desconta-dinheiro-da-premiacao-da-libertadores",
-      "time": "21/12 · 12:42",
-      "pubDate": "Mon, 21 Dec 2026 09:42:00 -0300"
+      "title": "Matheus Pereira pode deixar o Corinthians após investimento milionário",
+      "url": "https://www.tudotimao.com.br/noticia/233090/matheus-pereira-pode-deixar-o-corinthians-apos-investimento-milionario",
+      "time": "22/12 · 12:15",
+      "pubDate": "Tue, 22 Dec 2026 09:15:00 -0300"
     },
     {
       "source": "Tudo Timao",
       "color": "#c8a84b",
-      "title": "Yuri Alberto abre mão de R$ 164 milhões e garante permanência no Corinthians até janeiro",
-      "url": "https://www.tudotimao.com.br/noticia/233035/yuri-alberto-abre-mao-de-r-164-milhoes-e-garante-permanencia-no-corinthians-ate-janeiro",
-      "time": "21/12 · 12:40",
-      "pubDate": "Mon, 21 Dec 2026 09:40:00 -0300"
+      "title": "Corinthians terá sete saídas e encaminha venda milionária que pode entrar para a história",
+      "url": "https://www.tudotimao.com.br/noticia/233092/corinthians-tera-sete-saidas-e-encaminha-venda-milionaria-que-pode-entrar-para-a-historia",
+      "time": "22/12 · 12:12",
+      "pubDate": "Tue, 22 Dec 2026 09:12:00 -0300"
     },
     {
       "source": "Tudo Timao",
       "color": "#c8a84b",
-      "title": "Yuri Alberto se despede do Corinthians e manda recado à Fiel após acordo",
-      "url": "https://www.tudotimao.com.br/noticia/233038/yuri-alberto-se-despede-do-corinthians-e-manda-recado-a-fiel-apos-acordo",
-      "time": "21/12 · 00:05",
-      "pubDate": "Sun, 20 Dec 2026 21:05:00 -0300"
+      "title": "Corinthians terá dez jogadores com 30 anos ou mais e Seedorf enfrenta desafio para 2027",
+      "url": "https://www.tudotimao.com.br/noticia/233094/corinthians-tera-dez-jogadores-com-30-anos-ou-mais-e-seedorf-enfrenta-desafio-para-2027",
+      "time": "22/12 · 12:09",
+      "pubDate": "Tue, 22 Dec 2026 09:09:00 -0300"
+    },
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Do campo aos bastidores: apostas do Corinthians que não vingaram em 2026",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-apostas-nao-vingaram-2026/",
+      "time": "22/12 · 10:00",
+      "pubDate": "Tue, 22 Dec 2026 10:00:20 +0000"
+    },
+    {
+      "source": "Bolavip",
+      "color": "#0055A5",
+      "title": "Corinthians chega a cinco meses de atrasos em direitos de imagem",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/corinthians-nao-paga-direitos-imagem-cinco-meses]]>",
+      "time": "21/12 · 18:57",
+      "pubDate": "Mon, 21 Dec 2026 15:57:07 -0300"
     },
     {
       "source": "Bolavip",
@@ -155,14 +179,6 @@ const LIVE_DATA = {
       "pubDate": "Sat, 19 Dec 2026 10:00:40 +0000"
     },
     {
-      "source": "Bolavip",
-      "color": "#0055A5",
-      "title": "Corinthians tem interesse em Thiago Borbas, que deixará o Atlético-MG",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/corinthians-interesse-thiago-borbas-deixara-atletico-mg]]>",
-      "time": "18/12 · 19:50",
-      "pubDate": "Fri, 18 Dec 2026 16:50:26 -0300"
-    },
-    {
       "source": "Gazeta Esportiva",
       "color": "#E5820A",
       "title": "Corinthians rescinde contratos de três superintendentes em meio à transição de gestão",
@@ -177,22 +193,6 @@ const LIVE_DATA = {
       "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-primeiro-contrato-profissional-miguel-moscardo-2029/",
       "time": "18/12 · 17:07",
       "pubDate": "Fri, 18 Dec 2026 17:07:35 +0000"
-    },
-    {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Corinthians se aproxima do estafe de Yuri Alberto e busca acordo para encerrar disputa judicial",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-acordo-possivel-saida-yuri-alberto/",
-      "time": "18/12 · 07:00",
-      "pubDate": "Fri, 18 Dec 2026 07:00:46 +0000"
-    },
-    {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Internacional oferece Alan Patrick ao Corinthians em negociação por Gui Negão",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/internacional-alan-patrick-gui-negao-corinthians-troca/",
-      "time": "17/12 · 21:03",
-      "pubDate": "Thu, 17 Dec 2026 21:03:49 +0000"
     }
   ],
   "upcoming": [],
