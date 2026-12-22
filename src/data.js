@@ -1,14 +1,62 @@
-// Gerado automaticamente em 22/12/2026, 15:21:24
+// Gerado automaticamente em 22/12/2026, 22:32:59
 const LIVE_DATA = {
-  "updatedAt": "2026-12-22T15:21:24.981Z",
+  "updatedAt": "2026-12-22T22:32:59.784Z",
   "news": [
     {
       "source": "Tudo Timao",
       "color": "#c8a84b",
-      "title": "Renegociação de Depay entra na pauta da nova gestão do Corinthians em busca de sustentabilidade financeira",
-      "url": "https://www.tudotimao.com.br/noticia/233083/renegociacao-de-depay-entra-na-pauta-da-nova-gestao-do-corinthians-em-busca-de-sustentabilidade-financeira",
-      "time": "22/12 · 15:06",
-      "pubDate": "Tue, 22 Dec 2026 12:06:00 -0300"
+      "title": "Léo Mana retorna ao Corinthians após empréstimo e ganha nova chance",
+      "url": "https://www.tudotimao.com.br/noticia/233118/leo-mana-retorna-ao-corinthians-apos-emprestimo-e-ganha-nova-chance",
+      "time": "22/12 · 19:55",
+      "pubDate": "Tue, 22 Dec 2026 16:55:00 -0300"
+    },
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Corinthians define data para reapresentação do elenco em 2027",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-reapresentacao-temporada-2027/",
+      "time": "22/12 · 19:41",
+      "pubDate": "Tue, 22 Dec 2026 19:41:44 +0000"
+    },
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Presidente do Cuiabá rebate Armando Mendonça e cobra dívida do Corinthians",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/cuiaba-cobra-corinthians-divida-raniele/",
+      "time": "22/12 · 19:09",
+      "pubDate": "Tue, 22 Dec 2026 19:09:20 +0000"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "BYD: Janikian mira R$ 1 bilhão e pode mudar o futuro da Arena do Corinthians",
+      "url": "https://www.tudotimao.com.br/noticia/233112/byd-janikian-mira-r-1-bilhao-e-pode-mudar-o-futuro-da-arena-do-corinthians",
+      "time": "22/12 · 16:35",
+      "pubDate": "Tue, 22 Dec 2026 13:35:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Corinthians é o clube com mais lesões da Série A e números de Memphis impressionam",
+      "url": "https://www.tudotimao.com.br/noticia/233102/corinthians-e-o-clube-com-mais-lesoes-da-serie-a-e-numeros-de-memphis-impressionam",
+      "time": "22/12 · 15:32",
+      "pubDate": "Tue, 22 Dec 2026 12:32:00 -0300"
+    },
+    {
+      "source": "Bolavip",
+      "color": "#0055A5",
+      "title": "Memphis Depay conversa com Neymar e topa trocar Corinthians por Santos",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/memphis-depay-neymar-corinthians-santos]]>",
+      "time": "22/12 · 14:55",
+      "pubDate": "Tue, 22 Dec 2026 11:55:04 -0300"
+    },
+    {
+      "source": "Bolavip",
+      "color": "#0055A5",
+      "title": "Corinthians trabalha para manter Kaio César, Vitinho e Angileri em 2027",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/corinthians-kaio-cesar-vitinho-angileri]]>",
+      "time": "22/12 · 14:23",
+      "pubDate": "Tue, 22 Dec 2026 11:23:40 -0300"
     },
     {
       "source": "Tudo Timao",
@@ -27,9 +75,17 @@ const LIVE_DATA = {
       "pubDate": "Tue, 22 Dec 2026 11:14:00 -0300"
     },
     {
+      "source": "Bolavip",
+      "color": "#0055A5",
+      "title": "André Ramalho aceita redução salarial de 50% e vai renovar no Corinthians",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/andre-ramalho-corinthians-mercado]]>",
+      "time": "22/12 · 13:49",
+      "pubDate": "Tue, 22 Dec 2026 10:49:20 -0300"
+    },
+    {
       "source": "Gazeta Esportiva",
       "color": "#E5820A",
-      "title": "Corinthians avalia retorno de Cássio para a temporada de 2027",
+      "title": "Corinthians avalia, mas estafe de Cássio descarta retorno em 2027",
       "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-avalia-retorno-de-cassio-para-a-temporada-de-2027/",
       "time": "22/12 · 12:51",
       "pubDate": "Tue, 22 Dec 2026 12:51:47 +0000"
@@ -49,22 +105,6 @@ const LIVE_DATA = {
       "url": "https://www.tudotimao.com.br/noticia/233095/corinthians-acumula-cinco-meses-de-atrasos-deixa-funcionarios-sem-13-completo-e-sofre-dois-transfer-bans",
       "time": "22/12 · 12:17",
       "pubDate": "Tue, 22 Dec 2026 09:17:00 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Matheus Pereira pode deixar o Corinthians após investimento milionário",
-      "url": "https://www.tudotimao.com.br/noticia/233090/matheus-pereira-pode-deixar-o-corinthians-apos-investimento-milionario",
-      "time": "22/12 · 12:15",
-      "pubDate": "Tue, 22 Dec 2026 09:15:00 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Corinthians terá sete saídas e encaminha venda milionária que pode entrar para a história",
-      "url": "https://www.tudotimao.com.br/noticia/233092/corinthians-tera-sete-saidas-e-encaminha-venda-milionaria-que-pode-entrar-para-a-historia",
-      "time": "22/12 · 12:12",
-      "pubDate": "Tue, 22 Dec 2026 09:12:00 -0300"
     },
     {
       "source": "Tudo Timao",
@@ -141,34 +181,10 @@ const LIVE_DATA = {
     {
       "source": "Bolavip",
       "color": "#0055A5",
-      "title": "Retrospectiva do Corinthians 2026 sobre Seedorf, Depay e Yuri Alberto",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/retrospectiva-corinthians-seedorf-depay-yuri]]>",
-      "time": "19/12 · 18:04",
-      "pubDate": "Sat, 19 Dec 2026 15:04:30 -0300"
-    },
-    {
-      "source": "Bolavip",
-      "color": "#0055A5",
       "title": "Novorizontino tem prioridade em acordo por Gui Negão, do Corinthians",
       "url": "<![CDATA[https://br.bolavip.com/corinthians/novorizontino-gui-negao-corinthians-prioridade]]>",
       "time": "19/12 · 17:39",
       "pubDate": "Sat, 19 Dec 2026 14:39:24 -0300"
-    },
-    {
-      "source": "Bolavip",
-      "color": "#0055A5",
-      "title": "Júlio César admite situação difícil com Yuri Alberto no Corinthians",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/julio-cesar-yuri-alberto-corinthians]]>",
-      "time": "19/12 · 13:31",
-      "pubDate": "Sat, 19 Dec 2026 10:31:16 -0300"
-    },
-    {
-      "source": "Bolavip",
-      "color": "#0055A5",
-      "title": "Alan Patrick aceita jogar no Corinthians e estuda uma redução salarial",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/alan-patrick-corinthians-internacional]]>",
-      "time": "19/12 · 11:44",
-      "pubDate": "Sat, 19 Dec 2026 08:44:57 -0300"
     },
     {
       "source": "Gazeta Esportiva",
@@ -177,22 +193,6 @@ const LIVE_DATA = {
       "url": "https://www.gazetaesportiva.com/times/corinthians/matheuzinho-lidera-ranking-desarmes-corinthians-2026/",
       "time": "19/12 · 10:00",
       "pubDate": "Sat, 19 Dec 2026 10:00:40 +0000"
-    },
-    {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Corinthians rescinde contratos de três superintendentes em meio à transição de gestão",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-rescinde-contratos-tres-superintendentes-transicao-gestao/",
-      "time": "18/12 · 17:52",
-      "pubDate": "Fri, 18 Dec 2026 17:52:26 +0000"
-    },
-    {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Corinthians oficializa primeiro contrato profissional de Miguel Moscardo",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-primeiro-contrato-profissional-miguel-moscardo-2029/",
-      "time": "18/12 · 17:07",
-      "pubDate": "Fri, 18 Dec 2026 17:07:35 +0000"
     }
   ],
   "upcoming": [],
