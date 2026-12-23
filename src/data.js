@@ -1,7 +1,55 @@
-// Gerado automaticamente em 23/12/2026, 15:17:07
+// Gerado automaticamente em 23/12/2026, 22:20:10
 const LIVE_DATA = {
-  "updatedAt": "2026-12-23T15:17:07.813Z",
+  "updatedAt": "2026-12-23T22:20:10.175Z",
   "news": [
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Morre Rosenberg, dirigente lendário do Corinthians",
+      "url": "https://www.tudotimao.com.br/noticia/233158/morre-rosenberg-dirigente-lendario-do-corinthians",
+      "time": "23/12 · 21:35",
+      "pubDate": "Wed, 23 Dec 2026 18:35:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Corinthians realiza pagamento do vale de Natal após atraso",
+      "url": "https://www.tudotimao.com.br/noticia/233155/corinthians-realiza-pagamento-do-vale-de-natal-apos-atraso",
+      "time": "23/12 · 20:35",
+      "pubDate": "Wed, 23 Dec 2026 17:35:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Corinthians adia volta para 2 de janeiro e busca acordo com XP",
+      "url": "https://www.tudotimao.com.br/noticia/233154/corinthians-adia-volta-para-2-de-janeiro-e-busca-acordo-com-xp",
+      "time": "23/12 · 18:35",
+      "pubDate": "Wed, 23 Dec 2026 15:35:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Zenit avalia acionar a FIFA após Corinthians e Yuri Alberto entrarem em acordo",
+      "url": "https://www.tudotimao.com.br/noticia/233153/zenit-avalia-acionar-a-fifa-apos-corinthians-e-yuri-alberto-entrarem-em-acordo",
+      "time": "23/12 · 18:35",
+      "pubDate": "Wed, 23 Dec 2026 15:35:00 -0300"
+    },
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Corinthians recebe proposta de clube turco por Gui Negão",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-proposta-clube-turco-gui-negao/",
+      "time": "23/12 · 16:28",
+      "pubDate": "Wed, 23 Dec 2026 16:28:21 +0000"
+    },
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Corinthians anuncia saída de diretora do futebol feminino",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-anuncia-saida-iris-sesso-futebol-feminino/",
+      "time": "23/12 · 16:20",
+      "pubDate": "Wed, 23 Dec 2026 16:20:45 +0000"
+    },
     {
       "source": "Tudo Timao",
       "color": "#c8a84b",
@@ -11,12 +59,36 @@ const LIVE_DATA = {
       "pubDate": "Wed, 23 Dec 2026 11:54:00 -0300"
     },
     {
+      "source": "Bolavip",
+      "color": "#0055A5",
+      "title": "Yuri Alberto, do Corinthians, interessa ao Atlético-MG para 2027",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/yuri-alberto-atletico-mineiro-corinthians]]>",
+      "time": "23/12 · 14:41",
+      "pubDate": "Wed, 23 Dec 2026 11:41:08 -0300"
+    },
+    {
+      "source": "Bolavip",
+      "color": "#0055A5",
+      "title": "Memphis Depay sempre trouxe prejuízo ao Corinthians, diz Casagrande",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/memphis-depay-casagrande-corinthians]]>",
+      "time": "23/12 · 13:52",
+      "pubDate": "Wed, 23 Dec 2026 10:52:53 -0300"
+    },
+    {
       "source": "Tudo Timao",
       "color": "#c8a84b",
       "title": "Zenit pode complicar a vida do Corinthians após saída de Yuri Alberto com risco de indenização milionária",
       "url": "https://www.tudotimao.com.br/noticia/233145/zenit-pode-complicar-a-vida-do-corinthians-apos-saida-de-yuri-alberto-com-risco-de-indenizacao-milionaria",
       "time": "23/12 · 13:34",
       "pubDate": "Wed, 23 Dec 2026 10:34:00 -0300"
+    },
+    {
+      "source": "Bolavip",
+      "color": "#0055A5",
+      "title": "Corinthians recebe proposta do Erzurumspor, da Turquia, por Gui Negão",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/erzurumspor-gui-negao-corinthians]]>",
+      "time": "23/12 · 13:28",
+      "pubDate": "Wed, 23 Dec 2026 10:28:47 -0300"
     },
     {
       "source": "Tudo Timao",
@@ -43,38 +115,6 @@ const LIVE_DATA = {
       "pubDate": "Wed, 23 Dec 2026 06:35:00 -0300"
     },
     {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Após caso Yuri Alberto, Corinthians monta força-tarefa para evitar novos problemas na Justiça",
-      "url": "https://www.tudotimao.com.br/noticia/233135/apos-caso-yuri-alberto-corinthians-monta-forca-tarefa-para-evitar-novos-problemas-na-justica",
-      "time": "23/12 · 08:54",
-      "pubDate": "Wed, 23 Dec 2026 05:54:00 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Gabriel Medina reafirma paixão pelo Corinthians após polêmica com bandeira",
-      "url": "https://www.tudotimao.com.br/noticia/233133/gabriel-medina-reafirma-paixao-pelo-corinthians-apos-polemica-com-bandeira",
-      "time": "23/12 · 03:14",
-      "pubDate": "Wed, 23 Dec 2026 00:14:00 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Janikian afirma que Flamengo e Palmeiras têm inveja do Corinthians",
-      "url": "https://www.tudotimao.com.br/noticia/233132/janikian-afirma-que-flamengo-e-palmeiras-tem-inveja-do-corinthians",
-      "time": "23/12 · 02:54",
-      "pubDate": "Tue, 22 Dec 2026 23:54:00 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Jogadores cogitam não voltar aos treinos e Corinthians muda data de reapresentação",
-      "url": "https://www.tudotimao.com.br/noticia/233130/jogadores-cogitam-nao-voltar-aos-treinos-e-corinthians-muda-data-de-reapresentacao",
-      "time": "23/12 · 01:55",
-      "pubDate": "Tue, 22 Dec 2026 22:55:00 -0300"
-    },
-    {
       "source": "Bolavip",
       "color": "#0055A5",
       "title": "Cristiano Dresch rebate presidente do Corinthians: “Vai desaparecer”",
@@ -97,14 +137,6 @@ const LIVE_DATA = {
       "url": "https://www.gazetaesportiva.com/times/corinthians/cuiaba-cobra-corinthians-divida-raniele/",
       "time": "22/12 · 19:09",
       "pubDate": "Tue, 22 Dec 2026 19:09:20 +0000"
-    },
-    {
-      "source": "Bolavip",
-      "color": "#0055A5",
-      "title": "André Ramalho aceita redução salarial de 50% e vai renovar no Corinthians",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/andre-ramalho-corinthians-mercado]]>",
-      "time": "22/12 · 18:40",
-      "pubDate": "Tue, 22 Dec 2026 15:40:27 -0300"
     },
     {
       "source": "Bolavip",
@@ -155,44 +187,12 @@ const LIVE_DATA = {
       "pubDate": "Tue, 22 Dec 2026 10:00:20 +0000"
     },
     {
-      "source": "Bolavip",
-      "color": "#0055A5",
-      "title": "Corinthians chega a cinco meses de atrasos em direitos de imagem",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/corinthians-nao-paga-direitos-imagem-cinco-meses]]>",
-      "time": "21/12 · 18:57",
-      "pubDate": "Mon, 21 Dec 2026 15:57:07 -0300"
-    },
-    {
-      "source": "Bolavip",
-      "color": "#0055A5",
-      "title": "Yuri Alberto abre mão de R$ 164 milhões e publica despedida ao Corinthians",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/yuri-alberto-abre-mao-de-r-164-milhoes-e-publica-despedida-ao-corinthians]]>",
-      "time": "20/12 · 22:37",
-      "pubDate": "Sun, 20 Dec 2026 19:37:11 -0300"
-    },
-    {
       "source": "Gazeta Esportiva",
       "color": "#E5820A",
       "title": "Corinthians anuncia acordo com Yuri Alberto e acerta saída do atacante em janeiro",
       "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-anuncia-acordo-com-yuri-alberto-e-acerta-saida-do-atacante-em-janeiro/",
       "time": "20/12 · 21:22",
       "pubDate": "Sun, 20 Dec 2026 21:22:08 +0000"
-    },
-    {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Corinthians termina ano com ataque pouco produtivo e artilheiros de futuro incerto",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-ataque-baixa-produtividade-artilheiros-2026/",
-      "time": "20/12 · 10:00",
-      "pubDate": "Sun, 20 Dec 2026 10:00:34 +0000"
-    },
-    {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Marcelinho dispara contra gestão do Corinthians e cobra intervenção das autoridades",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/marcelinho-carioca-critica-gestao-corinthians-intervencao/",
-      "time": "19/12 · 20:49",
-      "pubDate": "Sat, 19 Dec 2026 20:49:56 +0000"
     }
   ],
   "upcoming": [],
