@@ -1,7 +1,55 @@
-// Gerado automaticamente em 24/12/2026, 15:10:32
+// Gerado automaticamente em 24/12/2026, 22:15:44
 const LIVE_DATA = {
-  "updatedAt": "2026-12-24T15:10:32.416Z",
+  "updatedAt": "2026-12-24T22:15:44.703Z",
   "news": [
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Gui Amorim renova com o Corinthians até 2028 após se destacar no sub-20",
+      "url": "https://www.tudotimao.com.br/noticia/233183/gui-amorim-renova-com-o-corinthians-ate-2028-apos-se-destacar-no-sub-20",
+      "time": "24/12 · 15:15",
+      "pubDate": "Thu, 24 Dec 2026 12:15:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Jovens promessas do Corinthians despontam como solução em meio a restrições",
+      "url": "https://www.tudotimao.com.br/noticia/233182/jovens-promessas-do-corinthians-despontam-como-solucao-em-meio-a-restricoes",
+      "time": "24/12 · 15:15",
+      "pubDate": "Thu, 24 Dec 2026 12:15:00 -0300"
+    },
+    {
+      "source": "Bolavip",
+      "color": "#0055A5",
+      "title": "Gustagol, ex-Corinthians, recebe sondagens para voltar ao Brasil em 2027",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/gustagol-corinthians-henan-fc]]>",
+      "time": "24/12 · 14:29",
+      "pubDate": "Thu, 24 Dec 2026 11:29:09 -0300"
+    },
+    {
+      "source": "Bolavip",
+      "color": "#0055A5",
+      "title": "Corinthians se livra de seis bans da Fifa e evita perder pontos",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/fifa-retira-seis-bans-corinthians-afasta-ameaca-perda-seis-pontos]]>",
+      "time": "24/12 · 13:57",
+      "pubDate": "Thu, 24 Dec 2026 10:57:44 -0300"
+    },
+    {
+      "source": "Bolavip",
+      "color": "#0055A5",
+      "title": "Gui Negão, do Corinthians, é contatado pelo Konyaspor, da Turquia",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/gui-negao-corinthians-konyaspor]]>",
+      "time": "24/12 · 13:44",
+      "pubDate": "Thu, 24 Dec 2026 10:44:55 -0300"
+    },
+    {
+      "source": "Bolavip",
+      "color": "#0055A5",
+      "title": "Júlio César indica substitutos após demissões anunciadas no Corinthians",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/julio-cesar-demissoes-corinthians]]>",
+      "time": "24/12 · 13:43",
+      "pubDate": "Thu, 24 Dec 2026 10:43:22 -0300"
+    },
     {
       "source": "Gazeta Esportiva",
       "color": "#E5820A",
@@ -33,6 +81,14 @@ const LIVE_DATA = {
       "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-quatro-jogadores-destaques-temporada-2026/",
       "time": "24/12 · 09:00",
       "pubDate": "Thu, 24 Dec 2026 09:00:58 +0000"
+    },
+    {
+      "source": "Bolavip",
+      "color": "#0055A5",
+      "title": "Atraso na reapresentação do Corinthians repercute na imprensa espanhola",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/corinthians-atraso-reapresentacao-imprensa-espanhola]]>",
+      "time": "23/12 · 22:42",
+      "pubDate": "Wed, 23 Dec 2026 19:42:58 -0300"
     },
     {
       "source": "Tudo Timao",
@@ -107,52 +163,12 @@ const LIVE_DATA = {
       "pubDate": "Wed, 23 Dec 2026 16:20:45 +0000"
     },
     {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "André Ramalho renova contrato com Corinthians até 2027 e reduz salário em 50%",
-      "url": "https://www.tudotimao.com.br/noticia/233148/andre-ramalho-renova-contrato-com-corinthians-ate-2027-e-reduz-salario-em-50",
-      "time": "23/12 · 14:54",
-      "pubDate": "Wed, 23 Dec 2026 11:54:00 -0300"
-    },
-    {
-      "source": "Bolavip",
-      "color": "#0055A5",
-      "title": "Memphis Depay sempre trouxe prejuízo ao Corinthians, diz Casagrande",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/memphis-depay-casagrande-corinthians]]>",
-      "time": "23/12 · 13:52",
-      "pubDate": "Wed, 23 Dec 2026 10:52:53 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Zenit pode complicar a vida do Corinthians após saída de Yuri Alberto com risco de indenização milionária",
-      "url": "https://www.tudotimao.com.br/noticia/233145/zenit-pode-complicar-a-vida-do-corinthians-apos-saida-de-yuri-alberto-com-risco-de-indenizacao-milionaria",
-      "time": "23/12 · 13:34",
-      "pubDate": "Wed, 23 Dec 2026 10:34:00 -0300"
-    },
-    {
-      "source": "Bolavip",
-      "color": "#0055A5",
-      "title": "Corinthians recebe proposta do Erzurumspor, da Turquia, por Gui Negão",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/erzurumspor-gui-negao-corinthians]]>",
-      "time": "23/12 · 13:28",
-      "pubDate": "Wed, 23 Dec 2026 10:28:47 -0300"
-    },
-    {
       "source": "Gazeta Esportiva",
       "color": "#E5820A",
       "title": "De Cacá a Donelli: veja o desempenho dos emprestados pelo Corinthians em 2026",
       "url": "https://www.gazetaesportiva.com/times/corinthians/emprestados-corinthians-desempenho-2026/",
       "time": "23/12 · 10:00",
       "pubDate": "Wed, 23 Dec 2026 10:00:23 +0000"
-    },
-    {
-      "source": "Bolavip",
-      "color": "#0055A5",
-      "title": "Cristiano Dresch rebate presidente do Corinthians: “Vai desaparecer”",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/cristiano-dresch-armando-mendonca-corinthians-cuiaba]]>",
-      "time": "22/12 · 20:33",
-      "pubDate": "Tue, 22 Dec 2026 17:33:32 -0300"
     },
     {
       "source": "Gazeta Esportiva",
@@ -169,22 +185,6 @@ const LIVE_DATA = {
       "url": "https://www.gazetaesportiva.com/times/corinthians/cuiaba-cobra-corinthians-divida-raniele/",
       "time": "22/12 · 19:09",
       "pubDate": "Tue, 22 Dec 2026 19:09:20 +0000"
-    },
-    {
-      "source": "Bolavip",
-      "color": "#0055A5",
-      "title": "Cássio no Corinthians em 2027 foi descartado pelo estafe do goleiro",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/cassio-cruzeiro-corinthians-staff]]>",
-      "time": "22/12 · 18:39",
-      "pubDate": "Tue, 22 Dec 2026 15:39:30 -0300"
-    },
-    {
-      "source": "Bolavip",
-      "color": "#0055A5",
-      "title": "Corinthians e Cruzeiro disputam contratação do lateral-esquerdo Maicon",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/maicon-cruzeiro-corinthians-levski-sofia]]>",
-      "time": "22/12 · 15:52",
-      "pubDate": "Tue, 22 Dec 2026 12:52:56 -0300"
     },
     {
       "source": "Gazeta Esportiva",
