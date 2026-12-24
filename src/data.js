@@ -1,7 +1,39 @@
-// Gerado automaticamente em 23/12/2026, 22:20:10
+// Gerado automaticamente em 24/12/2026, 15:10:32
 const LIVE_DATA = {
-  "updatedAt": "2026-12-23T22:20:10.175Z",
+  "updatedAt": "2026-12-24T15:10:32.416Z",
   "news": [
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Morre Luis Paulo Rosenberg, ex-vice-presidente do Corinthians, aos 82 anos",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/morre-luis-paulo-rosenberg-ex-vice-presidente-do-corinthians-aos-82-anos/",
+      "time": "24/12 · 13:41",
+      "pubDate": "Thu, 24 Dec 2026 13:41:19 +0000"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Corinthians confirma saída e anuncia reestruturação no feminino",
+      "url": "https://www.tudotimao.com.br/noticia/233179/corinthians-confirma-saida-e-anuncia-reestruturacao-no-feminino",
+      "time": "24/12 · 12:54",
+      "pubDate": "Thu, 24 Dec 2026 09:54:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Relembre as contratações históricas do Corinthians no século",
+      "url": "https://www.tudotimao.com.br/noticia/233178/relembre-as-contratacoes-historicas-do-corinthians-no-seculo",
+      "time": "24/12 · 11:54",
+      "pubDate": "Thu, 24 Dec 2026 08:54:00 -0300"
+    },
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Quarteto se salva em ano decepcionante do Corinthians",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-quatro-jogadores-destaques-temporada-2026/",
+      "time": "24/12 · 09:00",
+      "pubDate": "Thu, 24 Dec 2026 09:00:58 +0000"
+    },
     {
       "source": "Tudo Timao",
       "color": "#c8a84b",
@@ -19,6 +51,14 @@ const LIVE_DATA = {
       "pubDate": "Wed, 23 Dec 2026 17:35:00 -0300"
     },
     {
+      "source": "Bolavip",
+      "color": "#0055A5",
+      "title": "Yuri Alberto, do Corinthians, interessa ao Atlético-MG para 2027",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/yuri-alberto-atletico-mineiro-corinthians]]>",
+      "time": "23/12 · 19:14",
+      "pubDate": "Wed, 23 Dec 2026 16:14:00 -0300"
+    },
+    {
       "source": "Tudo Timao",
       "color": "#c8a84b",
       "title": "Corinthians adia volta para 2 de janeiro e busca acordo com XP",
@@ -33,6 +73,22 @@ const LIVE_DATA = {
       "url": "https://www.tudotimao.com.br/noticia/233153/zenit-avalia-acionar-a-fifa-apos-corinthians-e-yuri-alberto-entrarem-em-acordo",
       "time": "23/12 · 18:35",
       "pubDate": "Wed, 23 Dec 2026 15:35:00 -0300"
+    },
+    {
+      "source": "Bolavip",
+      "color": "#0055A5",
+      "title": "Memphis Depay fica no Corinthians em 2027 após decisão da diretoria",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/memphis-depay-corinthians-2027]]>",
+      "time": "23/12 · 18:19",
+      "pubDate": "Wed, 23 Dec 2026 15:19:25 -0300"
+    },
+    {
+      "source": "Bolavip",
+      "color": "#0055A5",
+      "title": "Corinthians adia reapresentação após recusa do elenco por pagamentos atrasados",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/corinthians-elenco-reapresentacao-salarios-atrasados]]>",
+      "time": "23/12 · 16:35",
+      "pubDate": "Wed, 23 Dec 2026 13:35:21 -0300"
     },
     {
       "source": "Gazeta Esportiva",
@@ -61,14 +117,6 @@ const LIVE_DATA = {
     {
       "source": "Bolavip",
       "color": "#0055A5",
-      "title": "Yuri Alberto, do Corinthians, interessa ao Atlético-MG para 2027",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/yuri-alberto-atletico-mineiro-corinthians]]>",
-      "time": "23/12 · 14:41",
-      "pubDate": "Wed, 23 Dec 2026 11:41:08 -0300"
-    },
-    {
-      "source": "Bolavip",
-      "color": "#0055A5",
       "title": "Memphis Depay sempre trouxe prejuízo ao Corinthians, diz Casagrande",
       "url": "<![CDATA[https://br.bolavip.com/corinthians/memphis-depay-casagrande-corinthians]]>",
       "time": "23/12 · 13:52",
@@ -91,28 +139,12 @@ const LIVE_DATA = {
       "pubDate": "Wed, 23 Dec 2026 10:28:47 -0300"
     },
     {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Indicado por Memphis, Labyad tem futuro definido no Corinthians",
-      "url": "https://www.tudotimao.com.br/noticia/233141/indicado-por-memphis-labyad-tem-futuro-definido-no-corinthians",
-      "time": "23/12 · 10:55",
-      "pubDate": "Wed, 23 Dec 2026 07:55:00 -0300"
-    },
-    {
       "source": "Gazeta Esportiva",
       "color": "#E5820A",
       "title": "De Cacá a Donelli: veja o desempenho dos emprestados pelo Corinthians em 2026",
       "url": "https://www.gazetaesportiva.com/times/corinthians/emprestados-corinthians-desempenho-2026/",
       "time": "23/12 · 10:00",
       "pubDate": "Wed, 23 Dec 2026 10:00:23 +0000"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Corinthians promove 216 cortes na base e mira economia de R$ 14 milhões",
-      "url": "https://www.tudotimao.com.br/noticia/233138/corinthians-promove-216-cortes-na-base-e-mira-economia-de-r-14-milhoes",
-      "time": "23/12 · 09:35",
-      "pubDate": "Wed, 23 Dec 2026 06:35:00 -0300"
     },
     {
       "source": "Bolavip",
@@ -155,44 +187,12 @@ const LIVE_DATA = {
       "pubDate": "Tue, 22 Dec 2026 12:52:56 -0300"
     },
     {
-      "source": "Bolavip",
-      "color": "#0055A5",
-      "title": "Memphis Depay conversa com Neymar e topa trocar Corinthians por Santos",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/memphis-depay-neymar-corinthians-santos]]>",
-      "time": "22/12 · 14:55",
-      "pubDate": "Tue, 22 Dec 2026 11:55:04 -0300"
-    },
-    {
-      "source": "Bolavip",
-      "color": "#0055A5",
-      "title": "Corinthians trabalha para manter Kaio César, Vitinho e Angileri em 2027",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/corinthians-kaio-cesar-vitinho-angileri]]>",
-      "time": "22/12 · 14:23",
-      "pubDate": "Tue, 22 Dec 2026 11:23:40 -0300"
-    },
-    {
       "source": "Gazeta Esportiva",
       "color": "#E5820A",
       "title": "Corinthians avalia, mas estafe de Cássio descarta retorno em 2027",
       "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-avalia-retorno-de-cassio-para-a-temporada-de-2027/",
       "time": "22/12 · 12:51",
       "pubDate": "Tue, 22 Dec 2026 12:51:47 +0000"
-    },
-    {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Do campo aos bastidores: apostas do Corinthians que não vingaram em 2026",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-apostas-nao-vingaram-2026/",
-      "time": "22/12 · 10:00",
-      "pubDate": "Tue, 22 Dec 2026 10:00:20 +0000"
-    },
-    {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Corinthians anuncia acordo com Yuri Alberto e acerta saída do atacante em janeiro",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-anuncia-acordo-com-yuri-alberto-e-acerta-saida-do-atacante-em-janeiro/",
-      "time": "20/12 · 21:22",
-      "pubDate": "Sun, 20 Dec 2026 21:22:08 +0000"
     }
   ],
   "upcoming": [],
