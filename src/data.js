@@ -1,7 +1,47 @@
-// Gerado automaticamente em 25/12/2026, 15:17:15
+// Gerado automaticamente em 25/12/2026, 22:14:31
 const LIVE_DATA = {
-  "updatedAt": "2026-12-25T15:17:15.406Z",
+  "updatedAt": "2026-12-25T22:14:31.726Z",
   "news": [
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Corinthians conquista 2 títulos no sub-17 e fecha ano com 141 gols",
+      "url": "https://www.tudotimao.com.br/noticia/233207/corinthians-conquista-2-titulos-no-sub-17-e-fecha-ano-com-141-gols",
+      "time": "25/12 · 15:15",
+      "pubDate": "Fri, 25 Dec 2026 12:15:00 -0300"
+    },
+    {
+      "source": "Bolavip",
+      "color": "#0055A5",
+      "title": "Corinthians recebe R$ 40 milhões e paga salários e União",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/corinthians-recebe-40-milhoes-xp-salarios-uniao]]>",
+      "time": "25/12 · 13:57",
+      "pubDate": "Fri, 25 Dec 2026 10:57:11 -0300"
+    },
+    {
+      "source": "Bolavip",
+      "color": "#0055A5",
+      "title": "Rodrigo Garro, do Corinthians, é pedido como reforço no Racing-ARG",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/rodrigo-garro-racing-corinthians]]>",
+      "time": "25/12 · 13:51",
+      "pubDate": "Fri, 25 Dec 2026 10:51:33 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Corinthians antecipa R$ 40 milhões da TV de 2027 com a XP",
+      "url": "https://www.tudotimao.com.br/noticia/233204/corinthians-antecipa-r-40-milhoes-da-tv-de-2027-com-a-xp",
+      "time": "25/12 · 11:58",
+      "pubDate": "Fri, 25 Dec 2026 08:58:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Jovem promessa do Corinthians pode defender tanto o Brasil quanto a Itália",
+      "url": "https://www.tudotimao.com.br/noticia/233203/jovem-promessa-do-corinthians-pode-defender-tanto-o-brasil-quanto-a-italia",
+      "time": "25/12 · 11:57",
+      "pubDate": "Fri, 25 Dec 2026 08:57:00 -0300"
+    },
     {
       "source": "Gazeta Esportiva",
       "color": "#E5820A",
@@ -21,18 +61,26 @@ const LIVE_DATA = {
     {
       "source": "Bolavip",
       "color": "#0055A5",
-      "title": "Corinthians recebe R$ 40 milhões e paga salários e União",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/corinthians-recebe-40-milhoes-xp-salarios-uniao]]>",
-      "time": "24/12 · 19:45",
-      "pubDate": "Thu, 24 Dec 2026 16:45:05 -0300"
-    },
-    {
-      "source": "Bolavip",
-      "color": "#0055A5",
       "title": "Gui Negão, do Corinthians, é contatado pelo Konyaspor, da Turquia",
       "url": "<![CDATA[https://br.bolavip.com/corinthians/gui-negao-corinthians-konyaspor]]>",
       "time": "24/12 · 15:25",
       "pubDate": "Thu, 24 Dec 2026 12:25:34 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Gui Amorim renova com o Corinthians até 2028 após se destacar no sub-20",
+      "url": "https://www.tudotimao.com.br/noticia/233183/gui-amorim-renova-com-o-corinthians-ate-2028-apos-se-destacar-no-sub-20",
+      "time": "24/12 · 15:15",
+      "pubDate": "Thu, 24 Dec 2026 12:15:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Jovens promessas do Corinthians despontam como solução em meio a restrições",
+      "url": "https://www.tudotimao.com.br/noticia/233182/jovens-promessas-do-corinthians-despontam-como-solucao-em-meio-a-restricoes",
+      "time": "24/12 · 15:15",
+      "pubDate": "Thu, 24 Dec 2026 12:15:00 -0300"
     },
     {
       "source": "Bolavip",
@@ -67,6 +115,22 @@ const LIVE_DATA = {
       "pubDate": "Thu, 24 Dec 2026 13:41:19 +0000"
     },
     {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Corinthians confirma saída e anuncia reestruturação no feminino",
+      "url": "https://www.tudotimao.com.br/noticia/233179/corinthians-confirma-saida-e-anuncia-reestruturacao-no-feminino",
+      "time": "24/12 · 12:54",
+      "pubDate": "Thu, 24 Dec 2026 09:54:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Relembre as contratações históricas do Corinthians no século",
+      "url": "https://www.tudotimao.com.br/noticia/233178/relembre-as-contratacoes-historicas-do-corinthians-no-seculo",
+      "time": "24/12 · 11:54",
+      "pubDate": "Thu, 24 Dec 2026 08:54:00 -0300"
+    },
+    {
       "source": "Gazeta Esportiva",
       "color": "#E5820A",
       "title": "Quarteto se salva em ano decepcionante do Corinthians",
@@ -83,12 +147,12 @@ const LIVE_DATA = {
       "pubDate": "Wed, 23 Dec 2026 19:42:58 -0300"
     },
     {
-      "source": "Bolavip",
-      "color": "#0055A5",
-      "title": "Memphis Depay fica no Corinthians em 2027 após decisão da diretoria",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/memphis-depay-corinthians-2027]]>",
-      "time": "23/12 · 18:19",
-      "pubDate": "Wed, 23 Dec 2026 15:19:25 -0300"
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Morre Rosenberg, dirigente lendário do Corinthians",
+      "url": "https://www.tudotimao.com.br/noticia/233158/morre-rosenberg-dirigente-lendario-do-corinthians",
+      "time": "23/12 · 21:35",
+      "pubDate": "Wed, 23 Dec 2026 18:35:00 -0300"
     },
     {
       "source": "Gazeta Esportiva",
