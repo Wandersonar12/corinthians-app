@@ -1,7 +1,63 @@
-// Gerado automaticamente em 26/12/2026, 14:30:13
+// Gerado automaticamente em 26/12/2026, 21:07:45
 const LIVE_DATA = {
-  "updatedAt": "2026-12-26T14:30:13.645Z",
+  "updatedAt": "2026-12-26T21:07:45.063Z",
   "news": [
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Corinthians negocia redução de 50% no salário de André Ramalho para renovar contrato",
+      "url": "https://www.tudotimao.com.br/noticia/233217/corinthians-negocia-reducao-de-50-no-salario-de-andre-ramalho-para-renovar-contrato",
+      "time": "26/12 · 20:39",
+      "pubDate": "Sat, 26 Dec 2026 17:39:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Dodi entra na mira do Corinthians e pode chegar de graça",
+      "url": "https://www.tudotimao.com.br/noticia/233216/dodi-entra-na-mira-do-corinthians-e-pode-chegar-de-graca",
+      "time": "26/12 · 20:37",
+      "pubDate": "Sat, 26 Dec 2026 17:37:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Zagueiro do Corinthians homenageia Fenômeno e brilha na base",
+      "url": "https://www.tudotimao.com.br/noticia/233215/zagueiro-do-corinthians-homenageia-fenomeno-e-brilha-na-base",
+      "time": "26/12 · 15:55",
+      "pubDate": "Sat, 26 Dec 2026 12:55:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Aporte de R$ 40 milhões alivia Corinthians, mas pendências financeiras ainda atormentam o clube",
+      "url": "https://www.tudotimao.com.br/noticia/233213/aporte-de-r-40-milhoes-alivia-corinthians-mas-pendencias-financeiras-ainda-atormentam-o-clube",
+      "time": "26/12 · 13:15",
+      "pubDate": "Sat, 26 Dec 2026 10:15:00 -0300"
+    },
+    {
+      "source": "Bolavip",
+      "color": "#0055A5",
+      "title": "Dieguinho, do Corinthians, interessa ao Fortaleza e Red Bull Bragantino",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/dieguinho-fortaleza-red-bull-bragantino-corinthians]]>",
+      "time": "26/12 · 12:07",
+      "pubDate": "Sat, 26 Dec 2026 09:07:52 -0300"
+    },
+    {
+      "source": "Bolavip",
+      "color": "#0055A5",
+      "title": "Corinthians discute valores pela contratação de Dodi, volante do Grêmio",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/dodi-gremio-corinthians]]>",
+      "time": "26/12 · 11:49",
+      "pubDate": "Sat, 26 Dec 2026 08:49:32 -0300"
+    },
+    {
+      "source": "Bolavip",
+      "color": "#0055A5",
+      "title": "Favorito ao Paulistão? O que esperar do Corinthians no estadual em 2027",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/campeonato-paulista-corinthians]]>",
+      "time": "26/12 · 10:30",
+      "pubDate": "Sat, 26 Dec 2026 07:30:00 -0300"
+    },
     {
       "source": "Gazeta Esportiva",
       "color": "#E5820A",
@@ -67,22 +123,6 @@ const LIVE_DATA = {
       "pubDate": "Fri, 25 Dec 2026 10:51:33 -0300"
     },
     {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Corinthians antecipa R$ 40 milhões da TV de 2027 com a XP",
-      "url": "https://www.tudotimao.com.br/noticia/233204/corinthians-antecipa-r-40-milhoes-da-tv-de-2027-com-a-xp",
-      "time": "25/12 · 11:58",
-      "pubDate": "Fri, 25 Dec 2026 08:58:00 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Jovem promessa do Corinthians pode defender tanto o Brasil quanto a Itália",
-      "url": "https://www.tudotimao.com.br/noticia/233203/jovem-promessa-do-corinthians-pode-defender-tanto-o-brasil-quanto-a-italia",
-      "time": "25/12 · 11:57",
-      "pubDate": "Fri, 25 Dec 2026 08:57:00 -0300"
-    },
-    {
       "source": "Gazeta Esportiva",
       "color": "#E5820A",
       "title": "Veja os principais presentes que o Corinthians gostaria de ganhar de Natal",
@@ -99,52 +139,12 @@ const LIVE_DATA = {
       "pubDate": "Thu, 24 Dec 2026 17:02:51 -0300"
     },
     {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Carinho da torcida por Kaio César pressiona Corinthians a mantê-lo",
-      "url": "https://www.tudotimao.com.br/noticia/233189/carinho-da-torcida-por-kaio-cesar-pressiona-corinthians-a-mante-lo",
-      "time": "24/12 · 18:55",
-      "pubDate": "Thu, 24 Dec 2026 15:55:00 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Ex-Corinthians renova com time do Catar até 2030",
-      "url": "https://www.tudotimao.com.br/noticia/233186/ex-corinthians-renova-com-time-do-catar-ate-2030",
-      "time": "24/12 · 16:55",
-      "pubDate": "Thu, 24 Dec 2026 13:55:00 -0300"
-    },
-    {
-      "source": "Bolavip",
-      "color": "#0055A5",
-      "title": "Gui Negão, do Corinthians, é contatado pelo Konyaspor, da Turquia",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/gui-negao-corinthians-konyaspor]]>",
-      "time": "24/12 · 15:25",
-      "pubDate": "Thu, 24 Dec 2026 12:25:34 -0300"
-    },
-    {
       "source": "Bolavip",
       "color": "#0055A5",
       "title": "Gustagol, ex-Corinthians, recebe sondagens para voltar ao Brasil em 2027",
       "url": "<![CDATA[https://br.bolavip.com/corinthians/gustagol-corinthians-henan-fc]]>",
       "time": "24/12 · 14:29",
       "pubDate": "Thu, 24 Dec 2026 11:29:09 -0300"
-    },
-    {
-      "source": "Bolavip",
-      "color": "#0055A5",
-      "title": "Corinthians se livra de seis bans da Fifa e evita perder pontos",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/fifa-retira-seis-bans-corinthians-afasta-ameaca-perda-seis-pontos]]>",
-      "time": "24/12 · 13:57",
-      "pubDate": "Thu, 24 Dec 2026 10:57:44 -0300"
-    },
-    {
-      "source": "Bolavip",
-      "color": "#0055A5",
-      "title": "Júlio César indica substitutos após demissões anunciadas no Corinthians",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/julio-cesar-demissoes-corinthians]]>",
-      "time": "24/12 · 13:43",
-      "pubDate": "Thu, 24 Dec 2026 10:43:22 -0300"
     },
     {
       "source": "Gazeta Esportiva",
