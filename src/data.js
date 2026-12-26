@@ -1,12 +1,52 @@
-// Gerado automaticamente em 25/12/2026, 22:14:31
+// Gerado automaticamente em 26/12/2026, 14:30:13
 const LIVE_DATA = {
-  "updatedAt": "2026-12-25T22:14:31.726Z",
+  "updatedAt": "2026-12-26T14:30:13.645Z",
   "news": [
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Em ano difícil, veja quais reforços se salvaram no Corinthians em 2026",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/em-ano-dificil-veja-quais-reforcos-se-salvaram-no-corinthians-em-2026/",
+      "time": "26/12 · 10:00",
+      "pubDate": "Sat, 26 Dec 2026 10:00:48 +0000"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Corinthians inicia reestruturação no departamento de futebol",
+      "url": "https://www.tudotimao.com.br/noticia/233210/corinthians-inicia-reestruturacao-no-departamento-de-futebol",
+      "time": "25/12 · 20:55",
+      "pubDate": "Fri, 25 Dec 2026 17:55:00 -0300"
+    },
+    {
+      "source": "Bolavip",
+      "color": "#0055A5",
+      "title": "Gui Negão não vai sair e está confirmado no Corinthians para 2027",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/gui-negao-sergio-janikian-corinthians-mercado]]>",
+      "time": "25/12 · 20:30",
+      "pubDate": "Fri, 25 Dec 2026 17:30:09 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Corinthians inicia Paulistão 2027 pressionado por finanças e calendário",
+      "url": "https://www.tudotimao.com.br/noticia/233209/corinthians-inicia-paulistao-2027-pressionado-por-financas-e-calendario",
+      "time": "25/12 · 19:15",
+      "pubDate": "Fri, 25 Dec 2026 16:15:00 -0300"
+    },
     {
       "source": "Tudo Timao",
       "color": "#c8a84b",
       "title": "Corinthians conquista 2 títulos no sub-17 e fecha ano com 141 gols",
       "url": "https://www.tudotimao.com.br/noticia/233207/corinthians-conquista-2-titulos-no-sub-17-e-fecha-ano-com-141-gols",
+      "time": "25/12 · 15:15",
+      "pubDate": "Fri, 25 Dec 2026 12:15:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Corinthians conhece adversário da estreia na Copinha 2027",
+      "url": "https://www.tudotimao.com.br/noticia/233206/corinthians-conhece-adversario-da-estreia-na-copinha-2027",
       "time": "25/12 · 15:15",
       "pubDate": "Fri, 25 Dec 2026 12:15:00 -0300"
     },
@@ -59,28 +99,28 @@ const LIVE_DATA = {
       "pubDate": "Thu, 24 Dec 2026 17:02:51 -0300"
     },
     {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Carinho da torcida por Kaio César pressiona Corinthians a mantê-lo",
+      "url": "https://www.tudotimao.com.br/noticia/233189/carinho-da-torcida-por-kaio-cesar-pressiona-corinthians-a-mante-lo",
+      "time": "24/12 · 18:55",
+      "pubDate": "Thu, 24 Dec 2026 15:55:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Ex-Corinthians renova com time do Catar até 2030",
+      "url": "https://www.tudotimao.com.br/noticia/233186/ex-corinthians-renova-com-time-do-catar-ate-2030",
+      "time": "24/12 · 16:55",
+      "pubDate": "Thu, 24 Dec 2026 13:55:00 -0300"
+    },
+    {
       "source": "Bolavip",
       "color": "#0055A5",
       "title": "Gui Negão, do Corinthians, é contatado pelo Konyaspor, da Turquia",
       "url": "<![CDATA[https://br.bolavip.com/corinthians/gui-negao-corinthians-konyaspor]]>",
       "time": "24/12 · 15:25",
       "pubDate": "Thu, 24 Dec 2026 12:25:34 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Gui Amorim renova com o Corinthians até 2028 após se destacar no sub-20",
-      "url": "https://www.tudotimao.com.br/noticia/233183/gui-amorim-renova-com-o-corinthians-ate-2028-apos-se-destacar-no-sub-20",
-      "time": "24/12 · 15:15",
-      "pubDate": "Thu, 24 Dec 2026 12:15:00 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Jovens promessas do Corinthians despontam como solução em meio a restrições",
-      "url": "https://www.tudotimao.com.br/noticia/233182/jovens-promessas-do-corinthians-despontam-como-solucao-em-meio-a-restricoes",
-      "time": "24/12 · 15:15",
-      "pubDate": "Thu, 24 Dec 2026 12:15:00 -0300"
     },
     {
       "source": "Bolavip",
@@ -115,44 +155,12 @@ const LIVE_DATA = {
       "pubDate": "Thu, 24 Dec 2026 13:41:19 +0000"
     },
     {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Corinthians confirma saída e anuncia reestruturação no feminino",
-      "url": "https://www.tudotimao.com.br/noticia/233179/corinthians-confirma-saida-e-anuncia-reestruturacao-no-feminino",
-      "time": "24/12 · 12:54",
-      "pubDate": "Thu, 24 Dec 2026 09:54:00 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Relembre as contratações históricas do Corinthians no século",
-      "url": "https://www.tudotimao.com.br/noticia/233178/relembre-as-contratacoes-historicas-do-corinthians-no-seculo",
-      "time": "24/12 · 11:54",
-      "pubDate": "Thu, 24 Dec 2026 08:54:00 -0300"
-    },
-    {
       "source": "Gazeta Esportiva",
       "color": "#E5820A",
       "title": "Quarteto se salva em ano decepcionante do Corinthians",
       "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-quatro-jogadores-destaques-temporada-2026/",
       "time": "24/12 · 09:00",
       "pubDate": "Thu, 24 Dec 2026 09:00:58 +0000"
-    },
-    {
-      "source": "Bolavip",
-      "color": "#0055A5",
-      "title": "Atraso na reapresentação do Corinthians repercute na imprensa espanhola",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/corinthians-atraso-reapresentacao-imprensa-espanhola]]>",
-      "time": "23/12 · 22:42",
-      "pubDate": "Wed, 23 Dec 2026 19:42:58 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Morre Rosenberg, dirigente lendário do Corinthians",
-      "url": "https://www.tudotimao.com.br/noticia/233158/morre-rosenberg-dirigente-lendario-do-corinthians",
-      "time": "23/12 · 21:35",
-      "pubDate": "Wed, 23 Dec 2026 18:35:00 -0300"
     },
     {
       "source": "Gazeta Esportiva",
@@ -185,14 +193,6 @@ const LIVE_DATA = {
       "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-reapresentacao-temporada-2027/",
       "time": "22/12 · 19:41",
       "pubDate": "Tue, 22 Dec 2026 19:41:44 +0000"
-    },
-    {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Presidente do Cuiabá rebate Armando Mendonça e cobra dívida do Corinthians",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/cuiaba-cobra-corinthians-divida-raniele/",
-      "time": "22/12 · 19:09",
-      "pubDate": "Tue, 22 Dec 2026 19:09:20 +0000"
     }
   ],
   "upcoming": [],
