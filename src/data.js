@@ -1,7 +1,15 @@
-// Gerado automaticamente em 26/12/2026, 21:07:45
+// Gerado automaticamente em 27/12/2026, 01:04:15
 const LIVE_DATA = {
-  "updatedAt": "2026-12-26T21:07:45.063Z",
+  "updatedAt": "2026-12-27T01:04:15.299Z",
   "news": [
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Sylvinho revela negociação com o Corinthians em 2026 e explica por que não voltou",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/sylvinho-revela-conversas-corinthians-retorno-2026/",
+      "time": "26/12 · 21:33",
+      "pubDate": "Sat, 26 Dec 2026 21:33:57 +0000"
+    },
     {
       "source": "Tudo Timao",
       "color": "#c8a84b",
@@ -185,14 +193,6 @@ const LIVE_DATA = {
       "url": "https://www.gazetaesportiva.com/times/corinthians/emprestados-corinthians-desempenho-2026/",
       "time": "23/12 · 10:00",
       "pubDate": "Wed, 23 Dec 2026 10:00:23 +0000"
-    },
-    {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Corinthians define data para reapresentação do elenco em 2027",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-reapresentacao-temporada-2027/",
-      "time": "22/12 · 19:41",
-      "pubDate": "Tue, 22 Dec 2026 19:41:44 +0000"
     }
   ],
   "upcoming": [],
