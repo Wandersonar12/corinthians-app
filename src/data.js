@@ -1,7 +1,23 @@
-// Gerado automaticamente em 27/12/2026, 01:04:15
+// Gerado automaticamente em 27/12/2026, 14:54:34
 const LIVE_DATA = {
-  "updatedAt": "2026-12-27T01:04:15.299Z",
+  "updatedAt": "2026-12-27T14:54:34.438Z",
   "news": [
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Veja lista de quem mais jogou pelo Corinthians em 2026",
+      "url": "https://www.tudotimao.com.br/noticia/233218/veja-lista-de-quem-mais-jogou-pelo-corinthians-em-2026",
+      "time": "27/12 · 13:15",
+      "pubDate": "Sun, 27 Dec 2026 10:15:00 -0300"
+    },
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Memphis e mais: veja jogadores do Corinthians que decepcionaram em 2026",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/memphis-e-mais-veja-jogadores-do-corinthians-que-decepcionaram-em-2026/",
+      "time": "27/12 · 10:00",
+      "pubDate": "Sun, 27 Dec 2026 10:00:14 +0000"
+    },
     {
       "source": "Gazeta Esportiva",
       "color": "#E5820A",
@@ -27,6 +43,14 @@ const LIVE_DATA = {
       "pubDate": "Sat, 26 Dec 2026 17:37:00 -0300"
     },
     {
+      "source": "Bolavip",
+      "color": "#0055A5",
+      "title": "Corinthians discute valores pela contratação de Dodi, volante do Grêmio",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/dodi-gremio-corinthians]]>",
+      "time": "26/12 · 16:50",
+      "pubDate": "Sat, 26 Dec 2026 13:50:36 -0300"
+    },
+    {
       "source": "Tudo Timao",
       "color": "#c8a84b",
       "title": "Zagueiro do Corinthians homenageia Fenômeno e brilha na base",
@@ -49,14 +73,6 @@ const LIVE_DATA = {
       "url": "<![CDATA[https://br.bolavip.com/corinthians/dieguinho-fortaleza-red-bull-bragantino-corinthians]]>",
       "time": "26/12 · 12:07",
       "pubDate": "Sat, 26 Dec 2026 09:07:52 -0300"
-    },
-    {
-      "source": "Bolavip",
-      "color": "#0055A5",
-      "title": "Corinthians discute valores pela contratação de Dodi, volante do Grêmio",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/dodi-gremio-corinthians]]>",
-      "time": "26/12 · 11:49",
-      "pubDate": "Sat, 26 Dec 2026 08:49:32 -0300"
     },
     {
       "source": "Bolavip",
@@ -103,14 +119,6 @@ const LIVE_DATA = {
       "color": "#c8a84b",
       "title": "Corinthians conquista 2 títulos no sub-17 e fecha ano com 141 gols",
       "url": "https://www.tudotimao.com.br/noticia/233207/corinthians-conquista-2-titulos-no-sub-17-e-fecha-ano-com-141-gols",
-      "time": "25/12 · 15:15",
-      "pubDate": "Fri, 25 Dec 2026 12:15:00 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Corinthians conhece adversário da estreia na Copinha 2027",
-      "url": "https://www.tudotimao.com.br/noticia/233206/corinthians-conhece-adversario-da-estreia-na-copinha-2027",
       "time": "25/12 · 15:15",
       "pubDate": "Fri, 25 Dec 2026 12:15:00 -0300"
     },
@@ -185,14 +193,6 @@ const LIVE_DATA = {
       "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-anuncia-saida-iris-sesso-futebol-feminino/",
       "time": "23/12 · 16:20",
       "pubDate": "Wed, 23 Dec 2026 16:20:45 +0000"
-    },
-    {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "De Cacá a Donelli: veja o desempenho dos emprestados pelo Corinthians em 2026",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/emprestados-corinthians-desempenho-2026/",
-      "time": "23/12 · 10:00",
-      "pubDate": "Wed, 23 Dec 2026 10:00:23 +0000"
     }
   ],
   "upcoming": [],
