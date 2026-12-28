@@ -1,7 +1,23 @@
-// Gerado automaticamente em 27/12/2026, 21:37:30
+// Gerado automaticamente em 28/12/2026, 01:45:17
 const LIVE_DATA = {
-  "updatedAt": "2026-12-27T21:37:30.912Z",
+  "updatedAt": "2026-12-28T01:45:17.446Z",
   "news": [
+    {
+      "source": "Bolavip",
+      "color": "#0055A5",
+      "title": "Corinthians fica otimista por permanência de Kaio César após desistência do Vasco",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/corinthians-fica-otimista-por-permanencia-de-kaio-cesar-apos-desistencia-do-vasco]]>",
+      "time": "27/12 · 21:18",
+      "pubDate": "Sun, 27 Dec 2026 18:18:55 -0300"
+    },
+    {
+      "source": "Bolavip",
+      "color": "#0055A5",
+      "title": "Inter vai tentar Gui Negão, do Corinthians, após o Paulista",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/gui-negao-inter-nova-tentativa]]>",
+      "time": "27/12 · 19:54",
+      "pubDate": "Sun, 27 Dec 2026 16:54:18 -0300"
+    },
     {
       "source": "Tudo Timao",
       "color": "#c8a84b",
@@ -17,6 +33,14 @@ const LIVE_DATA = {
       "url": "https://www.tudotimao.com.br/noticia/233224/corinthians-aparece-no-top-50-clubes-com-maior-media-de-torcedores-no-estadio",
       "time": "27/12 · 17:46",
       "pubDate": "Sun, 27 Dec 2026 14:46:00 -0300"
+    },
+    {
+      "source": "Bolavip",
+      "color": "#0055A5",
+      "title": "Sylvinho revela que teve conversas para retornar ao Corinthians em 2026",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/sylvinho-revela-que-teve-conversas-para-retornar-ao-corinthians-em-2026]]>",
+      "time": "27/12 · 16:50",
+      "pubDate": "Sun, 27 Dec 2026 13:50:22 -0300"
     },
     {
       "source": "Gazeta Esportiva",
@@ -41,14 +65,6 @@ const LIVE_DATA = {
       "url": "https://www.tudotimao.com.br/noticia/233220/carrillo-aceita-proposta-de-novo-clube-e-deixa-o-corinthians-de-graca",
       "time": "27/12 · 15:53",
       "pubDate": "Sun, 27 Dec 2026 12:53:00 -0300"
-    },
-    {
-      "source": "Bolavip",
-      "color": "#0055A5",
-      "title": "Sylvinho revela que teve conversas para retornar ao Corinthians em 2026",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/sylvinho-revela-que-teve-conversas-para-retornar-ao-corinthians-em-2026]]>",
-      "time": "27/12 · 14:12",
-      "pubDate": "Sun, 27 Dec 2026 11:12:17 -0300"
     },
     {
       "source": "Tudo Timao",
@@ -141,14 +157,6 @@ const LIVE_DATA = {
     {
       "source": "Bolavip",
       "color": "#0055A5",
-      "title": "Corinthians recebe R$ 40 milhões e paga salários e União",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/corinthians-recebe-40-milhoes-xp-salarios-uniao]]>",
-      "time": "25/12 · 13:57",
-      "pubDate": "Fri, 25 Dec 2026 10:57:11 -0300"
-    },
-    {
-      "source": "Bolavip",
-      "color": "#0055A5",
       "title": "Rodrigo Garro, do Corinthians, é pedido como reforço no Racing-ARG",
       "url": "<![CDATA[https://br.bolavip.com/corinthians/rodrigo-garro-racing-corinthians]]>",
       "time": "25/12 · 13:51",
@@ -161,14 +169,6 @@ const LIVE_DATA = {
       "url": "https://www.gazetaesportiva.com/times/corinthians/veja-os-principais-presentes-que-o-corinthians-gostaria-de-ganhar-de-natal/",
       "time": "25/12 · 10:00",
       "pubDate": "Fri, 25 Dec 2026 10:00:17 +0000"
-    },
-    {
-      "source": "Bolavip",
-      "color": "#0055A5",
-      "title": "Hugo vai sair do Corinthians e já recebeu contatos do Brasil e Japão",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/hugo-brasil-japao-corinthians]]>",
-      "time": "24/12 · 20:02",
-      "pubDate": "Thu, 24 Dec 2026 17:02:51 -0300"
     },
     {
       "source": "Gazeta Esportiva",
