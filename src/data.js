@@ -1,14 +1,86 @@
-// Gerado automaticamente em 28/12/2026, 01:45:17
+// Gerado automaticamente em 28/12/2026, 18:15:17
 const LIVE_DATA = {
-  "updatedAt": "2026-12-28T01:45:17.446Z",
+  "updatedAt": "2026-12-28T18:15:17.597Z",
   "news": [
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Léo Mana no Corinthians é reintegrado e será avaliado por Seedorf em 2027",
+      "url": "https://www.tudotimao.com.br/noticia/233231/leo-mana-no-corinthians-e-reintegrado-e-sera-avaliado-por-seedorf-em-2027",
+      "time": "28/12 · 12:18",
+      "pubDate": "Mon, 28 Dec 2026 09:18:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Sergio Janikian no Corinthians toma posse em 4 de janeiro no Parque São Jorge",
+      "url": "https://www.tudotimao.com.br/noticia/233230/sergio-janikian-no-corinthians-toma-posse-em-4-de-janeiro-no-parque-sao-jorge",
+      "time": "28/12 · 12:15",
+      "pubDate": "Mon, 28 Dec 2026 09:15:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Cristian no Corinthians conversa para trabalhar nas categorias de base",
+      "url": "https://www.tudotimao.com.br/noticia/233229/cristian-no-corinthians-conversa-para-trabalhar-nas-categorias-de-base",
+      "time": "28/12 · 12:13",
+      "pubDate": "Mon, 28 Dec 2026 09:13:00 -0300"
+    },
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Seedorf revela que encontrou Corinthians &#8220;desconectado&#8221; e detalha trabalho para recuperar elenco",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/seedorf-revela-que-encontrou-corinthians-desconectado-e-detalha-trabalho-para-recuperar-elenco/",
+      "time": "28/12 · 12:11",
+      "pubDate": "Mon, 28 Dec 2026 12:11:31 +0000"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Hugo Souza no Corinthians revela reunião da nova gestão com líderes do elenco",
+      "url": "https://www.tudotimao.com.br/noticia/233228/hugo-souza-no-corinthians-revela-reuniao-da-nova-gestao-com-lideres-do-elenco",
+      "time": "28/12 · 12:11",
+      "pubDate": "Mon, 28 Dec 2026 09:11:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "André no Napoli: Corinthians encaminha venda por 11 milhões de euros",
+      "url": "https://www.tudotimao.com.br/noticia/233227/andre-no-napoli-corinthians-encaminha-venda-por-11-milhoes-de-euros",
+      "time": "28/12 · 12:09",
+      "pubDate": "Mon, 28 Dec 2026 09:09:00 -0300"
+    },
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Corinthians dá espaço a jogadores da base, mas promove apenas uma estreia em 2026",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/uso-de-jogadores-da-base-no-corinthians-apenas-uma-estreia-em-2026/",
+      "time": "28/12 · 10:00",
+      "pubDate": "Mon, 28 Dec 2026 10:00:21 +0000"
+    },
     {
       "source": "Bolavip",
       "color": "#0055A5",
       "title": "Corinthians fica otimista por permanência de Kaio César após desistência do Vasco",
       "url": "<![CDATA[https://br.bolavip.com/corinthians/corinthians-fica-otimista-por-permanencia-de-kaio-cesar-apos-desistencia-do-vasco]]>",
-      "time": "27/12 · 21:18",
-      "pubDate": "Sun, 27 Dec 2026 18:18:55 -0300"
+      "time": "28/12 · 01:18",
+      "pubDate": "Sun, 27 Dec 2026 22:18:48 -0300"
+    },
+    {
+      "source": "Bolavip",
+      "color": "#0055A5",
+      "title": "Hugo Souza analisa saída de Yuri Alberto do Corinthians",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/hugo-souza-lamenta-saida-yuri-alberto-corinthians]]>",
+      "time": "28/12 · 01:17",
+      "pubDate": "Sun, 27 Dec 2026 22:17:07 -0300"
+    },
+    {
+      "source": "Bolavip",
+      "color": "#0055A5",
+      "title": "Marcelinho Carioca critica Depay: “Não tem história no Corinthians”",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/marcelinho-carioca-dispara-depay-corinthians]]>",
+      "time": "27/12 · 21:43",
+      "pubDate": "Sun, 27 Dec 2026 18:43:52 -0300"
     },
     {
       "source": "Bolavip",
@@ -59,22 +131,6 @@ const LIVE_DATA = {
       "pubDate": "Sun, 27 Dec 2026 12:56:00 -0300"
     },
     {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Carrillo aceita proposta de novo clube e deixa o Corinthians de graça",
-      "url": "https://www.tudotimao.com.br/noticia/233220/carrillo-aceita-proposta-de-novo-clube-e-deixa-o-corinthians-de-graca",
-      "time": "27/12 · 15:53",
-      "pubDate": "Sun, 27 Dec 2026 12:53:00 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Veja lista de quem mais jogou pelo Corinthians em 2026",
-      "url": "https://www.tudotimao.com.br/noticia/233218/veja-lista-de-quem-mais-jogou-pelo-corinthians-em-2026",
-      "time": "27/12 · 13:15",
-      "pubDate": "Sun, 27 Dec 2026 10:15:00 -0300"
-    },
-    {
       "source": "Gazeta Esportiva",
       "color": "#E5820A",
       "title": "Memphis e mais: veja jogadores do Corinthians que decepcionaram em 2026",
@@ -91,36 +147,12 @@ const LIVE_DATA = {
       "pubDate": "Sat, 26 Dec 2026 21:33:57 +0000"
     },
     {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Corinthians negocia redução de 50% no salário de André Ramalho para renovar contrato",
-      "url": "https://www.tudotimao.com.br/noticia/233217/corinthians-negocia-reducao-de-50-no-salario-de-andre-ramalho-para-renovar-contrato",
-      "time": "26/12 · 20:39",
-      "pubDate": "Sat, 26 Dec 2026 17:39:00 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Dodi entra na mira do Corinthians e pode chegar de graça",
-      "url": "https://www.tudotimao.com.br/noticia/233216/dodi-entra-na-mira-do-corinthians-e-pode-chegar-de-graca",
-      "time": "26/12 · 20:37",
-      "pubDate": "Sat, 26 Dec 2026 17:37:00 -0300"
-    },
-    {
       "source": "Bolavip",
       "color": "#0055A5",
       "title": "Corinthians discute valores pela contratação de Dodi, volante do Grêmio",
       "url": "<![CDATA[https://br.bolavip.com/corinthians/dodi-gremio-corinthians]]>",
       "time": "26/12 · 16:50",
       "pubDate": "Sat, 26 Dec 2026 13:50:36 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Zagueiro do Corinthians homenageia Fenômeno e brilha na base",
-      "url": "https://www.tudotimao.com.br/noticia/233215/zagueiro-do-corinthians-homenageia-fenomeno-e-brilha-na-base",
-      "time": "26/12 · 15:55",
-      "pubDate": "Sat, 26 Dec 2026 12:55:00 -0300"
     },
     {
       "source": "Bolavip",
@@ -147,22 +179,6 @@ const LIVE_DATA = {
       "pubDate": "Sat, 26 Dec 2026 10:00:48 +0000"
     },
     {
-      "source": "Bolavip",
-      "color": "#0055A5",
-      "title": "Gui Negão não vai sair e está confirmado no Corinthians para 2027",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/gui-negao-sergio-janikian-corinthians-mercado]]>",
-      "time": "25/12 · 20:30",
-      "pubDate": "Fri, 25 Dec 2026 17:30:09 -0300"
-    },
-    {
-      "source": "Bolavip",
-      "color": "#0055A5",
-      "title": "Rodrigo Garro, do Corinthians, é pedido como reforço no Racing-ARG",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/rodrigo-garro-racing-corinthians]]>",
-      "time": "25/12 · 13:51",
-      "pubDate": "Fri, 25 Dec 2026 10:51:33 -0300"
-    },
-    {
       "source": "Gazeta Esportiva",
       "color": "#E5820A",
       "title": "Veja os principais presentes que o Corinthians gostaria de ganhar de Natal",
@@ -177,22 +193,6 @@ const LIVE_DATA = {
       "url": "https://www.gazetaesportiva.com/times/corinthians/morre-luis-paulo-rosenberg-ex-vice-presidente-do-corinthians-aos-82-anos/",
       "time": "24/12 · 13:41",
       "pubDate": "Thu, 24 Dec 2026 13:41:19 +0000"
-    },
-    {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Quarteto se salva em ano decepcionante do Corinthians",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-quatro-jogadores-destaques-temporada-2026/",
-      "time": "24/12 · 09:00",
-      "pubDate": "Thu, 24 Dec 2026 09:00:58 +0000"
-    },
-    {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Corinthians recebe proposta de clube turco por Gui Negão",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-proposta-clube-turco-gui-negao/",
-      "time": "23/12 · 16:28",
-      "pubDate": "Wed, 23 Dec 2026 16:28:21 +0000"
     }
   ],
   "upcoming": [],
