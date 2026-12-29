@@ -1,54 +1,118 @@
-// Gerado automaticamente em 29/12/2026, 16:01:46
+// Gerado automaticamente em 29/12/2026, 22:54:00
 const LIVE_DATA = {
-  "updatedAt": "2026-12-29T16:01:46.721Z",
+  "updatedAt": "2026-12-29T22:54:00.274Z",
   "news": [
     {
       "source": "Tudo Timao",
       "color": "#c8a84b",
-      "title": "Arena arrecada bem menos e Corinthians corta mordomias no Parque São Jorge",
-      "url": "https://www.tudotimao.com.br/noticia/233242/arena-arrecada-bem-menos-e-corinthians-corta-mordomias-no-parque-sao-jorge",
-      "time": "29/12 · 14:17",
-      "pubDate": "Tue, 29 Dec 2026 11:17:00 -0300"
+      "title": "Sob o comando de Janikian, Corinthians tem mais de 15 mudanças no clube",
+      "url": "https://www.tudotimao.com.br/noticia/233251/sob-o-comando-de-janikian-corinthians-tem-mais-de-15-mudancas-no-clube",
+      "time": "29/12 · 21:45",
+      "pubDate": "Tue, 29 Dec 2026 18:45:00 -0300"
     },
     {
       "source": "Tudo Timao",
       "color": "#c8a84b",
-      "title": "Corinthians travado no mercado: os valores dos bans que impedem reforços",
-      "url": "https://www.tudotimao.com.br/noticia/233241/corinthians-travado-no-mercado-os-valores-dos-bans-que-impedem-reforcos",
-      "time": "29/12 · 14:16",
-      "pubDate": "Tue, 29 Dec 2026 11:16:00 -0300"
+      "title": "Presidente do Corinthians revela que teria rescindido com Memphis após polêmica",
+      "url": "https://www.tudotimao.com.br/noticia/233250/presidente-do-corinthians-revela-que-teria-rescindido-com-memphis-apos-polemica",
+      "time": "29/12 · 20:57",
+      "pubDate": "Tue, 29 Dec 2026 17:57:00 -0300"
     },
     {
       "source": "Tudo Timao",
       "color": "#c8a84b",
-      "title": "Seedorf revela o que fez no vestiário para salvar o Corinthians",
-      "url": "https://www.tudotimao.com.br/noticia/233240/seedorf-revela-o-que-fez-no-vestiario-para-salvar-o-corinthians",
-      "time": "29/12 · 14:13",
-      "pubDate": "Tue, 29 Dec 2026 11:13:00 -0300"
+      "title": "Seedorf de olho: joias do Corinthians podem largar a Copinha no meio do caminho",
+      "url": "https://www.tudotimao.com.br/noticia/233249/seedorf-de-olho-joias-do-corinthians-podem-largar-a-copinha-no-meio-do-caminho",
+      "time": "29/12 · 20:37",
+      "pubDate": "Tue, 29 Dec 2026 17:37:00 -0300"
     },
     {
       "source": "Tudo Timao",
       "color": "#c8a84b",
-      "title": "Cria do Corinthians, Wesley não se firma no Cruzeiro e Timão monitora a situação",
-      "url": "https://www.tudotimao.com.br/noticia/233239/cria-do-corinthians-wesley-nao-se-firma-no-cruzeiro-e-timao-monitora-a-situacao",
-      "time": "29/12 · 11:57",
-      "pubDate": "Tue, 29 Dec 2026 08:57:00 -0300"
+      "title": "Malafaia não fica no Corinthians e um velho conhecido pode voltar ao futsal",
+      "url": "https://www.tudotimao.com.br/noticia/233248/malafaia-nao-fica-no-corinthians-e-um-velho-conhecido-pode-voltar-ao-futsal",
+      "time": "29/12 · 20:35",
+      "pubDate": "Tue, 29 Dec 2026 17:35:00 -0300"
+    },
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Corinthians muda negócio e pode vender Gui Negão a clube turco; veja detalhes",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-negociacao-venda-gui-negao-clube-turco/",
+      "time": "29/12 · 20:25",
+      "pubDate": "Tue, 29 Dec 2026 20:25:20 +0000"
     },
     {
       "source": "Tudo Timao",
       "color": "#c8a84b",
-      "title": "Presidente do Corinthians diz que demitiria Memphis Depay por escudo pegando fogo em clipe: \"Inadmissível\"",
-      "url": "https://www.tudotimao.com.br/noticia/233238/presidente-do-corinthians-diz-que-demitiria-memphis-depay-por-escudo-pegando-fogo-em-clipe-inadmissivel",
-      "time": "29/12 · 11:47",
-      "pubDate": "Tue, 29 Dec 2026 08:47:00 -0300"
+      "title": "Corinthians acerta venda de André por 13 milhões de euros",
+      "url": "https://www.tudotimao.com.br/noticia/233247/corinthians-acerta-venda-de-andre-por-13-milhoes-de-euros",
+      "time": "29/12 · 20:18",
+      "pubDate": "Tue, 29 Dec 2026 17:18:00 -0300"
+    },
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Corinthians libera André para viajar à Itália e realizar exames no Napoli",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-libera-andre-exames-napoli-italia/",
+      "time": "29/12 · 20:08",
+      "pubDate": "Tue, 29 Dec 2026 20:08:03 +0000"
     },
     {
       "source": "Tudo Timao",
       "color": "#c8a84b",
-      "title": "Duda Sampaio faz história: Corinthians acerta a maior venda do futebol feminino brasileiro",
-      "url": "https://www.tudotimao.com.br/noticia/233237/duda-sampaio-faz-historia-corinthians-acerta-a-maior-venda-do-futebol-feminino-brasileiro",
-      "time": "29/12 · 11:44",
-      "pubDate": "Tue, 29 Dec 2026 08:44:00 -0300"
+      "title": "Corinthians monitora Wesley e pode repatriar atacante eem 2027",
+      "url": "https://www.tudotimao.com.br/noticia/233246/corinthians-monitora-wesley-e-pode-repatriar-atacante-eem-2027",
+      "time": "29/12 · 19:55",
+      "pubDate": "Tue, 29 Dec 2026 16:55:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Gui Negão pode trocar o Corinthians pela Turquia em negócio que mudou de última hora",
+      "url": "https://www.tudotimao.com.br/noticia/233245/gui-negao-pode-trocar-o-corinthians-pela-turquia-em-negocio-que-mudou-de-ultima-hora",
+      "time": "29/12 · 18:37",
+      "pubDate": "Tue, 29 Dec 2026 15:37:00 -0300"
+    },
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Técnico do Corinthians demonstra otimismo para Copinha e valoriza integração com profissional",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/tecnico-do-corinthians-demonstra-otimismo-para-copinha-e-valoriza-integracao-com-profissional/",
+      "time": "29/12 · 16:13",
+      "pubDate": "Tue, 29 Dec 2026 16:13:14 +0000"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Cinco técnicos e recorde de lesões: os números que explicam o ano do Corinthians",
+      "url": "https://www.tudotimao.com.br/noticia/233244/cinco-tecnicos-e-recorde-de-lesoes-os-numeros-que-explicam-o-ano-do-corinthians",
+      "time": "29/12 · 16:13",
+      "pubDate": "Tue, 29 Dec 2026 13:13:00 -0300"
+    },
+    {
+      "source": "Bolavip",
+      "color": "#0055A5",
+      "title": "Corinthians projeta R$39,6 milhões com vendas até a posse de Janikian",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/corinthians-projeta-39-6-milhoes-vendas-posse-janikian]]>",
+      "time": "29/12 · 15:15",
+      "pubDate": "Tue, 29 Dec 2026 12:15:05 -0300"
+    },
+    {
+      "source": "Bolavip",
+      "color": "#0055A5",
+      "title": "Presidente do Corinthians afirma que teria rescindido com Memphis",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/corinthians-memphis-depay-polemica]]>",
+      "time": "29/12 · 15:13",
+      "pubDate": "Tue, 29 Dec 2026 12:13:17 -0300"
+    },
+    {
+      "source": "Bolavip",
+      "color": "#0055A5",
+      "title": "Corinthians muda estratégia com joias da base para manter fatia maior em vendas",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/corinthians-muda-estrategia-direitos-economicos-base]]>",
+      "time": "29/12 · 14:09",
+      "pubDate": "Tue, 29 Dec 2026 11:09:13 -0300"
     },
     {
       "source": "Gazeta Esportiva",
@@ -83,28 +147,12 @@ const LIVE_DATA = {
       "pubDate": "Mon, 28 Dec 2026 18:13:29 -0300"
     },
     {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Trio retorna ao Corinthians após empréstimos com futuro indefinido",
-      "url": "https://www.tudotimao.com.br/noticia/233234/trio-retorna-ao-corinthians-apos-emprestimos-com-futuro-indefinido",
-      "time": "28/12 · 20:44",
-      "pubDate": "Mon, 28 Dec 2026 17:44:00 -0300"
-    },
-    {
       "source": "Gazeta Esportiva",
       "color": "#E5820A",
       "title": "Corinthians encerra acesso gratuito de convidados e veículos ao Parque São Jorge",
       "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-fim-entrada-gratuita-parque-sao-jorge/",
       "time": "28/12 · 20:12",
       "pubDate": "Mon, 28 Dec 2026 20:12:17 +0000"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Corinthians recua em venda de Gui Negão e cogita manter o atacante",
-      "url": "https://www.tudotimao.com.br/noticia/233233/corinthians-recua-em-venda-de-gui-negao-e-cogita-manter-o-atacante",
-      "time": "28/12 · 19:19",
-      "pubDate": "Mon, 28 Dec 2026 16:19:00 -0300"
     },
     {
       "source": "Gazeta Esportiva",
@@ -121,22 +169,6 @@ const LIVE_DATA = {
       "url": "<![CDATA[https://br.bolavip.com/corinthians/tuma-frustrado-transparencia-legado-conselho-corintiano]]>",
       "time": "28/12 · 18:28",
       "pubDate": "Mon, 28 Dec 2026 15:28:00 -0300"
-    },
-    {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Corinthians chega a acordo com Napoli por André e aguarda assinatura",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-acerta-venda-andre-napoli-66-milhoes/",
-      "time": "28/12 · 18:18",
-      "pubDate": "Mon, 28 Dec 2026 18:18:13 +0000"
-    },
-    {
-      "source": "Bolavip",
-      "color": "#0055A5",
-      "title": "Hugo Souza analisa saída de Yuri Alberto do Corinthians",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/hugo-souza-lamenta-saida-yuri-alberto-corinthians]]>",
-      "time": "28/12 · 18:05",
-      "pubDate": "Mon, 28 Dec 2026 15:05:31 -0300"
     },
     {
       "source": "Bolavip",
@@ -161,38 +193,6 @@ const LIVE_DATA = {
       "url": "<![CDATA[https://br.bolavip.com/corinthians/edilson-sheik-marcelinho-comentam-saida-yuri-alberto-corinthians]]>",
       "time": "28/12 · 15:04",
       "pubDate": "Mon, 28 Dec 2026 12:04:41 -0300"
-    },
-    {
-      "source": "Bolavip",
-      "color": "#0055A5",
-      "title": "Cristian quer autonomia caso assuma função na base do Corinthians",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/cristian-sinaliza-condicao-atuar-base-corinthians]]>",
-      "time": "28/12 · 13:51",
-      "pubDate": "Mon, 28 Dec 2026 10:51:44 -0300"
-    },
-    {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Seedorf revela que encontrou Corinthians &#8220;desconectado&#8221; e detalha trabalho para recuperar elenco",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/seedorf-revela-que-encontrou-corinthians-desconectado-e-detalha-trabalho-para-recuperar-elenco/",
-      "time": "28/12 · 12:11",
-      "pubDate": "Mon, 28 Dec 2026 12:11:31 +0000"
-    },
-    {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Corinthians dá espaço a jogadores da base, mas promove apenas uma estreia em 2026",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/uso-de-jogadores-da-base-no-corinthians-apenas-uma-estreia-em-2026/",
-      "time": "28/12 · 10:00",
-      "pubDate": "Mon, 28 Dec 2026 10:00:21 +0000"
-    },
-    {
-      "source": "Bolavip",
-      "color": "#0055A5",
-      "title": "Marcelinho Carioca critica Depay: “Não tem história no Corinthians”",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/marcelinho-carioca-dispara-depay-corinthians]]>",
-      "time": "27/12 · 21:43",
-      "pubDate": "Sun, 27 Dec 2026 18:43:52 -0300"
     }
   ],
   "upcoming": [],
