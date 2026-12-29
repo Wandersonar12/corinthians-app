@@ -1,7 +1,63 @@
-// Gerado automaticamente em 29/12/2026, 04:03:03
+// Gerado automaticamente em 29/12/2026, 16:01:46
 const LIVE_DATA = {
-  "updatedAt": "2026-12-29T04:03:03.061Z",
+  "updatedAt": "2026-12-29T16:01:46.721Z",
   "news": [
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Arena arrecada bem menos e Corinthians corta mordomias no Parque São Jorge",
+      "url": "https://www.tudotimao.com.br/noticia/233242/arena-arrecada-bem-menos-e-corinthians-corta-mordomias-no-parque-sao-jorge",
+      "time": "29/12 · 14:17",
+      "pubDate": "Tue, 29 Dec 2026 11:17:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Corinthians travado no mercado: os valores dos bans que impedem reforços",
+      "url": "https://www.tudotimao.com.br/noticia/233241/corinthians-travado-no-mercado-os-valores-dos-bans-que-impedem-reforcos",
+      "time": "29/12 · 14:16",
+      "pubDate": "Tue, 29 Dec 2026 11:16:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Seedorf revela o que fez no vestiário para salvar o Corinthians",
+      "url": "https://www.tudotimao.com.br/noticia/233240/seedorf-revela-o-que-fez-no-vestiario-para-salvar-o-corinthians",
+      "time": "29/12 · 14:13",
+      "pubDate": "Tue, 29 Dec 2026 11:13:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Cria do Corinthians, Wesley não se firma no Cruzeiro e Timão monitora a situação",
+      "url": "https://www.tudotimao.com.br/noticia/233239/cria-do-corinthians-wesley-nao-se-firma-no-cruzeiro-e-timao-monitora-a-situacao",
+      "time": "29/12 · 11:57",
+      "pubDate": "Tue, 29 Dec 2026 08:57:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Presidente do Corinthians diz que demitiria Memphis Depay por escudo pegando fogo em clipe: \"Inadmissível\"",
+      "url": "https://www.tudotimao.com.br/noticia/233238/presidente-do-corinthians-diz-que-demitiria-memphis-depay-por-escudo-pegando-fogo-em-clipe-inadmissivel",
+      "time": "29/12 · 11:47",
+      "pubDate": "Tue, 29 Dec 2026 08:47:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Duda Sampaio faz história: Corinthians acerta a maior venda do futebol feminino brasileiro",
+      "url": "https://www.tudotimao.com.br/noticia/233237/duda-sampaio-faz-historia-corinthians-acerta-a-maior-venda-do-futebol-feminino-brasileiro",
+      "time": "29/12 · 11:44",
+      "pubDate": "Tue, 29 Dec 2026 08:44:00 -0300"
+    },
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Conheça quatro joias da base do Corinthians para ficar de olho em 2027",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-promessas-base-oportunidades-2027/",
+      "time": "29/12 · 08:00",
+      "pubDate": "Tue, 29 Dec 2026 08:00:36 +0000"
+    },
     {
       "source": "Gazeta Esportiva",
       "color": "#E5820A",
@@ -17,6 +73,14 @@ const LIVE_DATA = {
       "url": "https://www.gazetaesportiva.com/videos/novo-executivo-do-corinthians-ricardinho-se-reune-com-comissao-tecnica-de-olho-em-2027/",
       "time": "28/12 · 21:18",
       "pubDate": "Mon, 28 Dec 2026 21:18:02 +0000"
+    },
+    {
+      "source": "Bolavip",
+      "color": "#0055A5",
+      "title": "Corinthians anuncia mudanças e inicia planejamento de 2027 com Ricardinho",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/corinthians-confirma-mudancas-futebol-ricardinho-2027]]>",
+      "time": "28/12 · 21:13",
+      "pubDate": "Mon, 28 Dec 2026 18:13:29 -0300"
     },
     {
       "source": "Tudo Timao",
@@ -49,6 +113,14 @@ const LIVE_DATA = {
       "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-reapresentacao-2027-reuniao-ricardinho/",
       "time": "28/12 · 19:01",
       "pubDate": "Mon, 28 Dec 2026 19:01:21 +0000"
+    },
+    {
+      "source": "Bolavip",
+      "color": "#0055A5",
+      "title": "Tuma diz que Conselho do Corinthians foi mais difícil que a Polícia",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/tuma-frustrado-transparencia-legado-conselho-corintiano]]>",
+      "time": "28/12 · 18:28",
+      "pubDate": "Mon, 28 Dec 2026 15:28:00 -0300"
     },
     {
       "source": "Gazeta Esportiva",
@@ -99,52 +171,12 @@ const LIVE_DATA = {
       "pubDate": "Mon, 28 Dec 2026 10:51:44 -0300"
     },
     {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Léo Mana no Corinthians é reintegrado e será avaliado por Seedorf em 2027",
-      "url": "https://www.tudotimao.com.br/noticia/233231/leo-mana-no-corinthians-e-reintegrado-e-sera-avaliado-por-seedorf-em-2027",
-      "time": "28/12 · 12:18",
-      "pubDate": "Mon, 28 Dec 2026 09:18:00 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Sergio Janikian no Corinthians toma posse em 4 de janeiro no Parque São Jorge",
-      "url": "https://www.tudotimao.com.br/noticia/233230/sergio-janikian-no-corinthians-toma-posse-em-4-de-janeiro-no-parque-sao-jorge",
-      "time": "28/12 · 12:15",
-      "pubDate": "Mon, 28 Dec 2026 09:15:00 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Cristian no Corinthians conversa para trabalhar nas categorias de base",
-      "url": "https://www.tudotimao.com.br/noticia/233229/cristian-no-corinthians-conversa-para-trabalhar-nas-categorias-de-base",
-      "time": "28/12 · 12:13",
-      "pubDate": "Mon, 28 Dec 2026 09:13:00 -0300"
-    },
-    {
       "source": "Gazeta Esportiva",
       "color": "#E5820A",
       "title": "Seedorf revela que encontrou Corinthians &#8220;desconectado&#8221; e detalha trabalho para recuperar elenco",
       "url": "https://www.gazetaesportiva.com/times/corinthians/seedorf-revela-que-encontrou-corinthians-desconectado-e-detalha-trabalho-para-recuperar-elenco/",
       "time": "28/12 · 12:11",
       "pubDate": "Mon, 28 Dec 2026 12:11:31 +0000"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Hugo Souza no Corinthians revela reunião da nova gestão com líderes do elenco",
-      "url": "https://www.tudotimao.com.br/noticia/233228/hugo-souza-no-corinthians-revela-reuniao-da-nova-gestao-com-lideres-do-elenco",
-      "time": "28/12 · 12:11",
-      "pubDate": "Mon, 28 Dec 2026 09:11:00 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "André no Napoli: Corinthians encaminha venda por 11 milhões de euros",
-      "url": "https://www.tudotimao.com.br/noticia/233227/andre-no-napoli-corinthians-encaminha-venda-por-11-milhoes-de-euros",
-      "time": "28/12 · 12:09",
-      "pubDate": "Mon, 28 Dec 2026 09:09:00 -0300"
     },
     {
       "source": "Gazeta Esportiva",
@@ -157,42 +189,10 @@ const LIVE_DATA = {
     {
       "source": "Bolavip",
       "color": "#0055A5",
-      "title": "Corinthians fica otimista por permanência de Kaio César após desistência do Vasco",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/corinthians-fica-otimista-por-permanencia-de-kaio-cesar-apos-desistencia-do-vasco]]>",
-      "time": "28/12 · 01:18",
-      "pubDate": "Sun, 27 Dec 2026 22:18:48 -0300"
-    },
-    {
-      "source": "Bolavip",
-      "color": "#0055A5",
       "title": "Marcelinho Carioca critica Depay: “Não tem história no Corinthians”",
       "url": "<![CDATA[https://br.bolavip.com/corinthians/marcelinho-carioca-dispara-depay-corinthians]]>",
       "time": "27/12 · 21:43",
       "pubDate": "Sun, 27 Dec 2026 18:43:52 -0300"
-    },
-    {
-      "source": "Bolavip",
-      "color": "#0055A5",
-      "title": "Inter vai tentar Gui Negão, do Corinthians, após o Paulista",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/gui-negao-inter-nova-tentativa]]>",
-      "time": "27/12 · 19:54",
-      "pubDate": "Sun, 27 Dec 2026 16:54:18 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Corinthians quita 13º e salários com verba da XP",
-      "url": "https://www.tudotimao.com.br/noticia/233225/corinthians-quita-13-e-salarios-com-verba-da-xp",
-      "time": "27/12 · 19:54",
-      "pubDate": "Sun, 27 Dec 2026 16:54:00 -0300"
-    },
-    {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Corinthians vira sobre o União Corinthians pelo NBB e garante vaga na Copa Super 8",
-      "url": "https://www.gazetaesportiva.com/campeonatos/nbb-novo-basquete-brasil/corinthians-vira-sobre-o-uniao-corinthians-pelo-nbb-e-garante-vaga-na-copa-super-8/",
-      "time": "27/12 · 16:30",
-      "pubDate": "Sun, 27 Dec 2026 16:30:50 +0000"
     }
   ],
   "upcoming": [],
