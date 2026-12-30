@@ -1,7 +1,71 @@
-// Gerado automaticamente em 29/12/2026, 22:54:00
+// Gerado automaticamente em 30/12/2026, 15:38:42
 const LIVE_DATA = {
-  "updatedAt": "2026-12-29T22:54:00.274Z",
+  "updatedAt": "2026-12-30T15:38:42.161Z",
   "news": [
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Quem é Gabriel Amaral, o escolhido para comandar a base campeã do Corinthians?",
+      "url": "https://www.tudotimao.com.br/noticia/233259/quem-e-gabriel-amaral-o-escolhido-para-comandar-a-base-campea-do-corinthians",
+      "time": "30/12 · 14:38",
+      "pubDate": "Wed, 30 Dec 2026 11:38:00 -0300"
+    },
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Corinthians anuncia novo patrocinador para a camisa até 2029",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-anuncia-patrocinio-ademicon-tres-anos/",
+      "time": "30/12 · 13:04",
+      "pubDate": "Wed, 30 Dec 2026 13:04:30 +0000"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Matheus Pereira deixa o Corinthians e abre vaga para um retorno inesperado",
+      "url": "https://www.tudotimao.com.br/noticia/233257/matheus-pereira-deixa-o-corinthians-e-abre-vaga-para-um-retorno-inesperado",
+      "time": "30/12 · 12:41",
+      "pubDate": "Wed, 30 Dec 2026 09:41:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Demissão por telefone no Corinthians? Bastidores da faxina incomodam",
+      "url": "https://www.tudotimao.com.br/noticia/233256/demissao-por-telefone-no-corinthians-bastidores-da-faxina-incomodam",
+      "time": "30/12 · 10:41",
+      "pubDate": "Wed, 30 Dec 2026 07:41:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "André já tem data para deixar o Corinthians rumo à Itália",
+      "url": "https://www.tudotimao.com.br/noticia/233255/andre-ja-tem-data-para-deixar-o-corinthians-rumo-a-italia",
+      "time": "30/12 · 10:39",
+      "pubDate": "Wed, 30 Dec 2026 07:39:00 -0300"
+    },
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Raio-X do Corinthians em 2026: aproveitamento, artilheiros e números da temporada",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/raio-x-do-corinthians-em-2026-aproveitamento-artilheiros-e-numeros-da-temporada/",
+      "time": "30/12 · 10:00",
+      "pubDate": "Wed, 30 Dec 2026 10:00:36 +0000"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Novaes brilha, Corinthians vence o Caxias e garante algo importante no NBB",
+      "url": "https://www.tudotimao.com.br/noticia/233254/novaes-brilha-corinthians-vence-o-caxias-e-garante-algo-importante-no-nbb",
+      "time": "30/12 · 02:39",
+      "pubDate": "Tue, 29 Dec 2026 23:39:00 -0300"
+    },
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Técnico do sub-20 pede paciência com nova geração do Corinthians antes da Copinha",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/tecnico-do-sub-20-pede-paciencia-com-nova-geracao-do-corinthians-antes-da-copinha/",
+      "time": "29/12 · 23:00",
+      "pubDate": "Tue, 29 Dec 2026 23:00:55 +0000"
+    },
     {
       "source": "Tudo Timao",
       "color": "#c8a84b",
@@ -27,14 +91,6 @@ const LIVE_DATA = {
       "pubDate": "Tue, 29 Dec 2026 17:37:00 -0300"
     },
     {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Malafaia não fica no Corinthians e um velho conhecido pode voltar ao futsal",
-      "url": "https://www.tudotimao.com.br/noticia/233248/malafaia-nao-fica-no-corinthians-e-um-velho-conhecido-pode-voltar-ao-futsal",
-      "time": "29/12 · 20:35",
-      "pubDate": "Tue, 29 Dec 2026 17:35:00 -0300"
-    },
-    {
       "source": "Gazeta Esportiva",
       "color": "#E5820A",
       "title": "Corinthians muda negócio e pode vender Gui Negão a clube turco; veja detalhes",
@@ -43,12 +99,12 @@ const LIVE_DATA = {
       "pubDate": "Tue, 29 Dec 2026 20:25:20 +0000"
     },
     {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Corinthians acerta venda de André por 13 milhões de euros",
-      "url": "https://www.tudotimao.com.br/noticia/233247/corinthians-acerta-venda-de-andre-por-13-milhoes-de-euros",
-      "time": "29/12 · 20:18",
-      "pubDate": "Tue, 29 Dec 2026 17:18:00 -0300"
+      "source": "Bolavip",
+      "color": "#0055A5",
+      "title": "Corinthians libera André para viajar à Itália e fazer exames no Napoli",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/corinthians-libera-andre-para-viajar-a-italia-e-fazer-exames-no-napoli]]>",
+      "time": "29/12 · 20:16",
+      "pubDate": "Tue, 29 Dec 2026 17:16:43 -0300"
     },
     {
       "source": "Gazeta Esportiva",
@@ -59,20 +115,12 @@ const LIVE_DATA = {
       "pubDate": "Tue, 29 Dec 2026 20:08:03 +0000"
     },
     {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Corinthians monitora Wesley e pode repatriar atacante eem 2027",
-      "url": "https://www.tudotimao.com.br/noticia/233246/corinthians-monitora-wesley-e-pode-repatriar-atacante-eem-2027",
-      "time": "29/12 · 19:55",
-      "pubDate": "Tue, 29 Dec 2026 16:55:00 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Gui Negão pode trocar o Corinthians pela Turquia em negócio que mudou de última hora",
-      "url": "https://www.tudotimao.com.br/noticia/233245/gui-negao-pode-trocar-o-corinthians-pela-turquia-em-negocio-que-mudou-de-ultima-hora",
-      "time": "29/12 · 18:37",
-      "pubDate": "Tue, 29 Dec 2026 15:37:00 -0300"
+      "source": "Bolavip",
+      "color": "#0055A5",
+      "title": "Corinthians debate futuro de trio que retorna de empréstimo",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/corinthians-debate-futuro-de-trio-que-retorna-de-emprestimo]]>",
+      "time": "29/12 · 18:04",
+      "pubDate": "Tue, 29 Dec 2026 15:04:33 -0300"
     },
     {
       "source": "Gazeta Esportiva",
@@ -81,14 +129,6 @@ const LIVE_DATA = {
       "url": "https://www.gazetaesportiva.com/times/corinthians/tecnico-do-corinthians-demonstra-otimismo-para-copinha-e-valoriza-integracao-com-profissional/",
       "time": "29/12 · 16:13",
       "pubDate": "Tue, 29 Dec 2026 16:13:14 +0000"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Cinco técnicos e recorde de lesões: os números que explicam o ano do Corinthians",
-      "url": "https://www.tudotimao.com.br/noticia/233244/cinco-tecnicos-e-recorde-de-lesoes-os-numeros-que-explicam-o-ano-do-corinthians",
-      "time": "29/12 · 16:13",
-      "pubDate": "Tue, 29 Dec 2026 13:13:00 -0300"
     },
     {
       "source": "Bolavip",
@@ -131,36 +171,12 @@ const LIVE_DATA = {
       "pubDate": "Mon, 28 Dec 2026 21:33:36 +0000"
     },
     {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Novo executivo do Corinthians, Ricardinho se reúne com comissão técnica de olho em 2027",
-      "url": "https://www.gazetaesportiva.com/videos/novo-executivo-do-corinthians-ricardinho-se-reune-com-comissao-tecnica-de-olho-em-2027/",
-      "time": "28/12 · 21:18",
-      "pubDate": "Mon, 28 Dec 2026 21:18:02 +0000"
-    },
-    {
       "source": "Bolavip",
       "color": "#0055A5",
       "title": "Corinthians anuncia mudanças e inicia planejamento de 2027 com Ricardinho",
       "url": "<![CDATA[https://br.bolavip.com/corinthians/corinthians-confirma-mudancas-futebol-ricardinho-2027]]>",
       "time": "28/12 · 21:13",
       "pubDate": "Mon, 28 Dec 2026 18:13:29 -0300"
-    },
-    {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Corinthians encerra acesso gratuito de convidados e veículos ao Parque São Jorge",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-fim-entrada-gratuita-parque-sao-jorge/",
-      "time": "28/12 · 20:12",
-      "pubDate": "Mon, 28 Dec 2026 20:12:17 +0000"
-    },
-    {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Ricardinho comanda reunião no CT e Corinthians anuncia mudanças no departamento de futebol",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-reapresentacao-2027-reuniao-ricardinho/",
-      "time": "28/12 · 19:01",
-      "pubDate": "Mon, 28 Dec 2026 19:01:21 +0000"
     },
     {
       "source": "Bolavip",
@@ -173,26 +189,10 @@ const LIVE_DATA = {
     {
       "source": "Bolavip",
       "color": "#0055A5",
-      "title": "Corinthians muda de ideia e tenta manter Gui Negão para 2027",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/corinthians-muda-de-ideia-e-tenta-manter-gui-negao-para-2027]]>",
-      "time": "28/12 · 18:02",
-      "pubDate": "Mon, 28 Dec 2026 15:02:16 -0300"
-    },
-    {
-      "source": "Bolavip",
-      "color": "#0055A5",
       "title": "Seedorf encontrou no Corinthians grupo desconectado e de alta qualidade humana",
       "url": "<![CDATA[https://br.bolavip.com/corinthians/seedorf-encontrou-corinthians-grupo-desconectado-alta-qualidade-humana]]>",
       "time": "28/12 · 17:58",
       "pubDate": "Mon, 28 Dec 2026 14:58:40 -0300"
-    },
-    {
-      "source": "Bolavip",
-      "color": "#0055A5",
-      "title": "Edilson, Sheik e Marcelinho comentam saída de Yuri Alberto do Corinthians",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/edilson-sheik-marcelinho-comentam-saida-yuri-alberto-corinthians]]>",
-      "time": "28/12 · 15:04",
-      "pubDate": "Mon, 28 Dec 2026 12:04:41 -0300"
     }
   ],
   "upcoming": [],
