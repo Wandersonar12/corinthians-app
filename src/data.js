@@ -1,7 +1,63 @@
-// Gerado automaticamente em 30/12/2026, 15:38:42
+// Gerado automaticamente em 30/12/2026, 23:00:36
 const LIVE_DATA = {
-  "updatedAt": "2026-12-30T15:38:42.161Z",
+  "updatedAt": "2026-12-30T23:00:36.541Z",
   "news": [
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Ídola: Duda Sampaio chegou a ter mais taças do que derrotas pelo Corinthians",
+      "url": "https://www.tudotimao.com.br/noticia/233265/idola-duda-sampaio-chegou-a-ter-mais-tacas-do-que-derrotas-pelo-corinthians",
+      "time": "30/12 · 22:03",
+      "pubDate": "Wed, 30 Dec 2026 19:03:00 -0300"
+    },
+    {
+      "source": "Bolavip",
+      "color": "#0055A5",
+      "title": "Corinthians vende Duda Sampaio por €1,05 milhão, recorde no feminino",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/duda-sampaio-corinthians-venda-recorde-kansas-city]]>",
+      "time": "30/12 · 21:10",
+      "pubDate": "Wed, 30 Dec 2026 18:10:10 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Corinthians fecha novo patrocínio para a camisa e valores chamam atenção",
+      "url": "https://www.tudotimao.com.br/noticia/233263/corinthians-fecha-novo-patrocinio-para-a-camisa-e-valores-chamam-atencao",
+      "time": "30/12 · 20:35",
+      "pubDate": "Wed, 30 Dec 2026 17:35:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Corinthians fecha maior venda do futebol feminino brasileiro",
+      "url": "https://www.tudotimao.com.br/noticia/233261/corinthians-fecha-maior-venda-do-futebol-feminino-brasileiro",
+      "time": "30/12 · 19:55",
+      "pubDate": "Wed, 30 Dec 2026 16:55:00 -0300"
+    },
+    {
+      "source": "Bolavip",
+      "color": "#0055A5",
+      "title": "Sevilla inicia contatos com Yuri Alberto, do Corinthians",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/sevilla-inicia-contatos-com-yuri-alberto-do-corinthians]]>",
+      "time": "30/12 · 18:26",
+      "pubDate": "Wed, 30 Dec 2026 15:26:25 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Alan Patrick, Everton Ribeiro e mais seis nomes movimentam o mercado do Corinthians",
+      "url": "https://www.tudotimao.com.br/noticia/233260/alan-patrick-everton-ribeiro-e-mais-seis-nomes-movimentam-o-mercado-do-corinthians",
+      "time": "30/12 · 16:47",
+      "pubDate": "Wed, 30 Dec 2026 13:47:00 -0300"
+    },
+    {
+      "source": "Bolavip",
+      "color": "#0055A5",
+      "title": "Marcelo Paz não descarta retorno ao Corinthians no futuro",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/marcelo-paz-nao-descarta-retorno-ao-corinthians-no-futuro]]>",
+      "time": "30/12 · 15:14",
+      "pubDate": "Wed, 30 Dec 2026 12:14:42 -0300"
+    },
     {
       "source": "Tudo Timao",
       "color": "#c8a84b",
@@ -51,44 +107,12 @@ const LIVE_DATA = {
       "pubDate": "Wed, 30 Dec 2026 10:00:36 +0000"
     },
     {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Novaes brilha, Corinthians vence o Caxias e garante algo importante no NBB",
-      "url": "https://www.tudotimao.com.br/noticia/233254/novaes-brilha-corinthians-vence-o-caxias-e-garante-algo-importante-no-nbb",
-      "time": "30/12 · 02:39",
-      "pubDate": "Tue, 29 Dec 2026 23:39:00 -0300"
-    },
-    {
       "source": "Gazeta Esportiva",
       "color": "#E5820A",
       "title": "Técnico do sub-20 pede paciência com nova geração do Corinthians antes da Copinha",
       "url": "https://www.gazetaesportiva.com/times/corinthians/tecnico-do-sub-20-pede-paciencia-com-nova-geracao-do-corinthians-antes-da-copinha/",
       "time": "29/12 · 23:00",
       "pubDate": "Tue, 29 Dec 2026 23:00:55 +0000"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Sob o comando de Janikian, Corinthians tem mais de 15 mudanças no clube",
-      "url": "https://www.tudotimao.com.br/noticia/233251/sob-o-comando-de-janikian-corinthians-tem-mais-de-15-mudancas-no-clube",
-      "time": "29/12 · 21:45",
-      "pubDate": "Tue, 29 Dec 2026 18:45:00 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Presidente do Corinthians revela que teria rescindido com Memphis após polêmica",
-      "url": "https://www.tudotimao.com.br/noticia/233250/presidente-do-corinthians-revela-que-teria-rescindido-com-memphis-apos-polemica",
-      "time": "29/12 · 20:57",
-      "pubDate": "Tue, 29 Dec 2026 17:57:00 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Seedorf de olho: joias do Corinthians podem largar a Copinha no meio do caminho",
-      "url": "https://www.tudotimao.com.br/noticia/233249/seedorf-de-olho-joias-do-corinthians-podem-largar-a-copinha-no-meio-do-caminho",
-      "time": "29/12 · 20:37",
-      "pubDate": "Tue, 29 Dec 2026 17:37:00 -0300"
     },
     {
       "source": "Gazeta Esportiva",
@@ -169,30 +193,6 @@ const LIVE_DATA = {
       "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-mendonca-demitido-memphis-depay-polemica/",
       "time": "28/12 · 21:33",
       "pubDate": "Mon, 28 Dec 2026 21:33:36 +0000"
-    },
-    {
-      "source": "Bolavip",
-      "color": "#0055A5",
-      "title": "Corinthians anuncia mudanças e inicia planejamento de 2027 com Ricardinho",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/corinthians-confirma-mudancas-futebol-ricardinho-2027]]>",
-      "time": "28/12 · 21:13",
-      "pubDate": "Mon, 28 Dec 2026 18:13:29 -0300"
-    },
-    {
-      "source": "Bolavip",
-      "color": "#0055A5",
-      "title": "Tuma diz que Conselho do Corinthians foi mais difícil que a Polícia",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/tuma-frustrado-transparencia-legado-conselho-corintiano]]>",
-      "time": "28/12 · 18:28",
-      "pubDate": "Mon, 28 Dec 2026 15:28:00 -0300"
-    },
-    {
-      "source": "Bolavip",
-      "color": "#0055A5",
-      "title": "Seedorf encontrou no Corinthians grupo desconectado e de alta qualidade humana",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/seedorf-encontrou-corinthians-grupo-desconectado-alta-qualidade-humana]]>",
-      "time": "28/12 · 17:58",
-      "pubDate": "Mon, 28 Dec 2026 14:58:40 -0300"
     }
   ],
   "upcoming": [],
