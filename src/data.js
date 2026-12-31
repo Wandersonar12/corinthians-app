@@ -1,7 +1,87 @@
-// Gerado automaticamente em 30/12/2026, 23:00:36
+// Gerado automaticamente em 31/12/2026, 15:49:52
 const LIVE_DATA = {
-  "updatedAt": "2026-12-30T23:00:36.541Z",
+  "updatedAt": "2026-12-31T15:49:52.666Z",
   "news": [
+    {
+      "source": "Bolavip",
+      "color": "#0055A5",
+      "title": "Luís Castro revela ter sido procurado pelo Corinthians",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/luis-castro-revela-ter-sido-procurado-pelo-corinthians]]>",
+      "time": "31/12 · 14:28",
+      "pubDate": "Thu, 31 Dec 2026 11:28:28 -0300"
+    },
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Corinthians oficializa venda de André ao Napoli após imbróglio; veja detalhes",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-oficializa-venda-andre-napoli/",
+      "time": "31/12 · 14:18",
+      "pubDate": "Thu, 31 Dec 2026 14:18:05 +0000"
+    },
+    {
+      "source": "Bolavip",
+      "color": "#0055A5",
+      "title": "Corinthians perde jogadores para 2027; veja quem sai",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/corinthians-perde-nove-jogadores-2027-saidas]]>",
+      "time": "31/12 · 13:20",
+      "pubDate": "Thu, 31 Dec 2026 10:20:10 -0300"
+    },
+    {
+      "source": "Bolavip",
+      "color": "#0055A5",
+      "title": "Sevilla inicia contatos com Yuri Alberto, do Corinthians",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/sevilla-inicia-contatos-com-yuri-alberto-do-corinthians]]>",
+      "time": "31/12 · 13:14",
+      "pubDate": "Thu, 31 Dec 2026 10:14:27 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Raissa Santos se despede do Corinthians e um detalhe do contrato explica a saída",
+      "url": "https://www.tudotimao.com.br/noticia/233365/raissa-santos-se-despede-do-corinthians-e-um-detalhe-do-contrato-explica-a-saida",
+      "time": "31/12 · 12:47",
+      "pubDate": "Thu, 31 Dec 2026 09:47:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Seis jogadores deixam o Corinthians de uma vez e a reformulação no futsal só está começando",
+      "url": "https://www.tudotimao.com.br/noticia/233363/seis-jogadores-deixam-o-corinthians-de-uma-vez-e-a-reformulacao-no-futsal-so-esta-comecando",
+      "time": "31/12 · 12:45",
+      "pubDate": "Thu, 31 Dec 2026 09:45:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Faxina no Corinthians chega a mais um setor e dois nomes deixam o clube",
+      "url": "https://www.tudotimao.com.br/noticia/233358/faxina-no-corinthians-chega-a-mais-um-setor-e-dois-nomes-deixam-o-clube",
+      "time": "31/12 · 10:48",
+      "pubDate": "Thu, 31 Dec 2026 07:48:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Corinthians fecha 2026 com um balanço que a Fiel não vai esquecer tão cedo",
+      "url": "https://www.tudotimao.com.br/noticia/233357/corinthians-fecha-2026-com-um-balanco-que-a-fiel-nao-vai-esquecer-tao-cedo",
+      "time": "31/12 · 10:46",
+      "pubDate": "Thu, 31 Dec 2026 07:46:00 -0300"
+    },
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Corinthians anuncia venda de Duda Sampaio por valor recorde",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-vende-duda-sampaio-kansas-city-current/",
+      "time": "31/12 · 08:59",
+      "pubDate": "Thu, 31 Dec 2026 08:59:50 +0000"
+    },
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Retrospectiva: Corinthians vai de título a luta contra o rebaixamento em ano caótico",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-2026-retrospectiva-titulo-crises-rebaixamento/",
+      "time": "31/12 · 07:00",
+      "pubDate": "Thu, 31 Dec 2026 07:00:59 +0000"
+    },
     {
       "source": "Tudo Timao",
       "color": "#c8a84b",
@@ -35,14 +115,6 @@ const LIVE_DATA = {
       "pubDate": "Wed, 30 Dec 2026 16:55:00 -0300"
     },
     {
-      "source": "Bolavip",
-      "color": "#0055A5",
-      "title": "Sevilla inicia contatos com Yuri Alberto, do Corinthians",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/sevilla-inicia-contatos-com-yuri-alberto-do-corinthians]]>",
-      "time": "30/12 · 18:26",
-      "pubDate": "Wed, 30 Dec 2026 15:26:25 -0300"
-    },
-    {
       "source": "Tudo Timao",
       "color": "#c8a84b",
       "title": "Alan Patrick, Everton Ribeiro e mais seis nomes movimentam o mercado do Corinthians",
@@ -59,44 +131,12 @@ const LIVE_DATA = {
       "pubDate": "Wed, 30 Dec 2026 12:14:42 -0300"
     },
     {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Quem é Gabriel Amaral, o escolhido para comandar a base campeã do Corinthians?",
-      "url": "https://www.tudotimao.com.br/noticia/233259/quem-e-gabriel-amaral-o-escolhido-para-comandar-a-base-campea-do-corinthians",
-      "time": "30/12 · 14:38",
-      "pubDate": "Wed, 30 Dec 2026 11:38:00 -0300"
-    },
-    {
       "source": "Gazeta Esportiva",
       "color": "#E5820A",
       "title": "Corinthians anuncia novo patrocinador para a camisa até 2029",
       "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-anuncia-patrocinio-ademicon-tres-anos/",
       "time": "30/12 · 13:04",
       "pubDate": "Wed, 30 Dec 2026 13:04:30 +0000"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Matheus Pereira deixa o Corinthians e abre vaga para um retorno inesperado",
-      "url": "https://www.tudotimao.com.br/noticia/233257/matheus-pereira-deixa-o-corinthians-e-abre-vaga-para-um-retorno-inesperado",
-      "time": "30/12 · 12:41",
-      "pubDate": "Wed, 30 Dec 2026 09:41:00 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Demissão por telefone no Corinthians? Bastidores da faxina incomodam",
-      "url": "https://www.tudotimao.com.br/noticia/233256/demissao-por-telefone-no-corinthians-bastidores-da-faxina-incomodam",
-      "time": "30/12 · 10:41",
-      "pubDate": "Wed, 30 Dec 2026 07:41:00 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "André já tem data para deixar o Corinthians rumo à Itália",
-      "url": "https://www.tudotimao.com.br/noticia/233255/andre-ja-tem-data-para-deixar-o-corinthians-rumo-a-italia",
-      "time": "30/12 · 10:39",
-      "pubDate": "Wed, 30 Dec 2026 07:39:00 -0300"
     },
     {
       "source": "Gazeta Esportiva",
@@ -147,52 +187,12 @@ const LIVE_DATA = {
       "pubDate": "Tue, 29 Dec 2026 15:04:33 -0300"
     },
     {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Técnico do Corinthians demonstra otimismo para Copinha e valoriza integração com profissional",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/tecnico-do-corinthians-demonstra-otimismo-para-copinha-e-valoriza-integracao-com-profissional/",
-      "time": "29/12 · 16:13",
-      "pubDate": "Tue, 29 Dec 2026 16:13:14 +0000"
-    },
-    {
-      "source": "Bolavip",
-      "color": "#0055A5",
-      "title": "Corinthians projeta R$39,6 milhões com vendas até a posse de Janikian",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/corinthians-projeta-39-6-milhoes-vendas-posse-janikian]]>",
-      "time": "29/12 · 15:15",
-      "pubDate": "Tue, 29 Dec 2026 12:15:05 -0300"
-    },
-    {
       "source": "Bolavip",
       "color": "#0055A5",
       "title": "Presidente do Corinthians afirma que teria rescindido com Memphis",
       "url": "<![CDATA[https://br.bolavip.com/corinthians/corinthians-memphis-depay-polemica]]>",
       "time": "29/12 · 15:13",
       "pubDate": "Tue, 29 Dec 2026 12:13:17 -0300"
-    },
-    {
-      "source": "Bolavip",
-      "color": "#0055A5",
-      "title": "Corinthians muda estratégia com joias da base para manter fatia maior em vendas",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/corinthians-muda-estrategia-direitos-economicos-base]]>",
-      "time": "29/12 · 14:09",
-      "pubDate": "Tue, 29 Dec 2026 11:09:13 -0300"
-    },
-    {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Conheça quatro joias da base do Corinthians para ficar de olho em 2027",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-promessas-base-oportunidades-2027/",
-      "time": "29/12 · 08:00",
-      "pubDate": "Tue, 29 Dec 2026 08:00:36 +0000"
-    },
-    {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Armando Mendonça diz que teria demitido Memphis do Corinthians após clipe polêmico",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-mendonca-demitido-memphis-depay-polemica/",
-      "time": "28/12 · 21:33",
-      "pubDate": "Mon, 28 Dec 2026 21:33:36 +0000"
     }
   ],
   "upcoming": [],
