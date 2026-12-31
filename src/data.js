@@ -1,7 +1,39 @@
-// Gerado automaticamente em 31/12/2026, 15:49:52
+// Gerado automaticamente em 31/12/2026, 22:53:26
 const LIVE_DATA = {
-  "updatedAt": "2026-12-31T15:49:52.666Z",
+  "updatedAt": "2026-12-31T22:53:26.303Z",
   "news": [
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Base do Corinthians já conhece o mapa de 2027 e um retorno chama atenção",
+      "url": "https://www.tudotimao.com.br/noticia/233386/base-do-corinthians-ja-conhece-o-mapa-de-2027-e-um-retorno-chama-atencao",
+      "time": "31/12 · 18:44",
+      "pubDate": "Thu, 31 Dec 2026 15:44:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Três jogadores voltam ao Corinthians no dia 2 e só um deles larga na frente",
+      "url": "https://www.tudotimao.com.br/noticia/233384/tres-jogadores-voltam-ao-corinthians-no-dia-2-e-so-um-deles-larga-na-frente",
+      "time": "31/12 · 18:42",
+      "pubDate": "Thu, 31 Dec 2026 15:42:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Gestão que prometeu virar o Corinthians termina hoje e o balanço final pesa",
+      "url": "https://www.tudotimao.com.br/noticia/233380/gestao-que-prometeu-virar-o-corinthians-termina-hoje-e-o-balanco-final-pesa",
+      "time": "31/12 · 16:41",
+      "pubDate": "Thu, 31 Dec 2026 13:41:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Corinthians dispensa 5 e tenta renovar com 4 sob aval de Seedorf",
+      "url": "https://www.tudotimao.com.br/noticia/233373/corinthians-dispensa-5-e-tenta-renovar-com-4-sob-aval-de-seedorf",
+      "time": "31/12 · 15:17",
+      "pubDate": "Thu, 31 Dec 2026 12:17:00 -0300"
+    },
     {
       "source": "Bolavip",
       "color": "#0055A5",
@@ -83,44 +115,12 @@ const LIVE_DATA = {
       "pubDate": "Thu, 31 Dec 2026 07:00:59 +0000"
     },
     {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Ídola: Duda Sampaio chegou a ter mais taças do que derrotas pelo Corinthians",
-      "url": "https://www.tudotimao.com.br/noticia/233265/idola-duda-sampaio-chegou-a-ter-mais-tacas-do-que-derrotas-pelo-corinthians",
-      "time": "30/12 · 22:03",
-      "pubDate": "Wed, 30 Dec 2026 19:03:00 -0300"
-    },
-    {
       "source": "Bolavip",
       "color": "#0055A5",
       "title": "Corinthians vende Duda Sampaio por €1,05 milhão, recorde no feminino",
       "url": "<![CDATA[https://br.bolavip.com/corinthians/duda-sampaio-corinthians-venda-recorde-kansas-city]]>",
       "time": "30/12 · 21:10",
       "pubDate": "Wed, 30 Dec 2026 18:10:10 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Corinthians fecha novo patrocínio para a camisa e valores chamam atenção",
-      "url": "https://www.tudotimao.com.br/noticia/233263/corinthians-fecha-novo-patrocinio-para-a-camisa-e-valores-chamam-atencao",
-      "time": "30/12 · 20:35",
-      "pubDate": "Wed, 30 Dec 2026 17:35:00 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Corinthians fecha maior venda do futebol feminino brasileiro",
-      "url": "https://www.tudotimao.com.br/noticia/233261/corinthians-fecha-maior-venda-do-futebol-feminino-brasileiro",
-      "time": "30/12 · 19:55",
-      "pubDate": "Wed, 30 Dec 2026 16:55:00 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Alan Patrick, Everton Ribeiro e mais seis nomes movimentam o mercado do Corinthians",
-      "url": "https://www.tudotimao.com.br/noticia/233260/alan-patrick-everton-ribeiro-e-mais-seis-nomes-movimentam-o-mercado-do-corinthians",
-      "time": "30/12 · 16:47",
-      "pubDate": "Wed, 30 Dec 2026 13:47:00 -0300"
     },
     {
       "source": "Bolavip",
