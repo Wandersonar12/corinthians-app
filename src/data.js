@@ -1,7 +1,55 @@
-// Gerado automaticamente em 31/12/2026, 22:53:26
+// Gerado automaticamente em 01/01/2027, 16:10:02
 const LIVE_DATA = {
-  "updatedAt": "2026-12-31T22:53:26.303Z",
+  "updatedAt": "2027-01-01T16:10:02.496Z",
   "news": [
+    {
+      "source": "Bolavip",
+      "color": "#0055A5",
+      "title": "De saída do São Paulo, Arboleda é oferecido ao Corinthians e Sérgio Janikian avalia contratação",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/arboleda-corinthians-contratacao]]>",
+      "time": "01/01 · 13:26",
+      "pubDate": "Fri, 01 Jan 2027 10:26:49 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Memphis Depay inicia 2027 com impasse milionário no Corinthians",
+      "url": "https://www.tudotimao.com.br/noticia/233396/memphis-depay-inicia-2027-com-impasse-milionario-no-corinthians",
+      "time": "01/01 · 12:58",
+      "pubDate": "Fri, 01 Jan 2027 09:58:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Corinthians libera Carrillo, Lingard e mais três jogadores; barca pode aumentar",
+      "url": "https://www.tudotimao.com.br/noticia/233393/corinthians-libera-carrillo-lingard-e-mais-tres-jogadores-barca-pode-aumentar",
+      "time": "01/01 · 10:19",
+      "pubDate": "Fri, 01 Jan 2027 07:19:00 -0300"
+    },
+    {
+      "source": "Gazeta Esportiva",
+      "color": "#E5820A",
+      "title": "Corinthians inicia 2027 com futuro político incerto e missão de reorganizar as finanças",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-2027-desafios-temporada-seedorf-crise-2/",
+      "time": "01/01 · 09:00",
+      "pubDate": "Fri, 01 Jan 2027 09:00:01 +0000"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Corinthians busca 12º título da Copinha e relembra sete grandes revelações",
+      "url": "https://www.tudotimao.com.br/noticia/233392/corinthians-busca-12-titulo-da-copinha-e-relembra-sete-grandes-revelacoes",
+      "time": "01/01 · 08:15",
+      "pubDate": "Fri, 01 Jan 2027 05:15:00 -0300"
+    },
+    {
+      "source": "Bolavip",
+      "color": "#0055A5",
+      "title": "Gui Negão revela insatisfação com mudança no Corinthians",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/corinthians-gui-negao-futuro-polemica]]>",
+      "time": "31/12 · 20:15",
+      "pubDate": "Thu, 31 Dec 2026 17:15:17 -0300"
+    },
     {
       "source": "Tudo Timao",
       "color": "#c8a84b",
@@ -25,6 +73,14 @@ const LIVE_DATA = {
       "url": "https://www.tudotimao.com.br/noticia/233380/gestao-que-prometeu-virar-o-corinthians-termina-hoje-e-o-balanco-final-pesa",
       "time": "31/12 · 16:41",
       "pubDate": "Thu, 31 Dec 2026 13:41:00 -0300"
+    },
+    {
+      "source": "Bolavip",
+      "color": "#0055A5",
+      "title": "Corinthians ficará com apenas 50% da venda de André ao Napoli",
+      "url": "<![CDATA[https://br.bolavip.com/corinthians/corinthians-recebe-50-por-cento-venda-andre-napoli]]>",
+      "time": "31/12 · 15:54",
+      "pubDate": "Thu, 31 Dec 2026 12:54:51 -0300"
     },
     {
       "source": "Tudo Timao",
@@ -73,30 +129,6 @@ const LIVE_DATA = {
       "url": "https://www.tudotimao.com.br/noticia/233365/raissa-santos-se-despede-do-corinthians-e-um-detalhe-do-contrato-explica-a-saida",
       "time": "31/12 · 12:47",
       "pubDate": "Thu, 31 Dec 2026 09:47:00 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Seis jogadores deixam o Corinthians de uma vez e a reformulação no futsal só está começando",
-      "url": "https://www.tudotimao.com.br/noticia/233363/seis-jogadores-deixam-o-corinthians-de-uma-vez-e-a-reformulacao-no-futsal-so-esta-comecando",
-      "time": "31/12 · 12:45",
-      "pubDate": "Thu, 31 Dec 2026 09:45:00 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Faxina no Corinthians chega a mais um setor e dois nomes deixam o clube",
-      "url": "https://www.tudotimao.com.br/noticia/233358/faxina-no-corinthians-chega-a-mais-um-setor-e-dois-nomes-deixam-o-clube",
-      "time": "31/12 · 10:48",
-      "pubDate": "Thu, 31 Dec 2026 07:48:00 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Corinthians fecha 2026 com um balanço que a Fiel não vai esquecer tão cedo",
-      "url": "https://www.tudotimao.com.br/noticia/233357/corinthians-fecha-2026-com-um-balanco-que-a-fiel-nao-vai-esquecer-tao-cedo",
-      "time": "31/12 · 10:46",
-      "pubDate": "Thu, 31 Dec 2026 07:46:00 -0300"
     },
     {
       "source": "Gazeta Esportiva",
@@ -161,38 +193,6 @@ const LIVE_DATA = {
       "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-negociacao-venda-gui-negao-clube-turco/",
       "time": "29/12 · 20:25",
       "pubDate": "Tue, 29 Dec 2026 20:25:20 +0000"
-    },
-    {
-      "source": "Bolavip",
-      "color": "#0055A5",
-      "title": "Corinthians libera André para viajar à Itália e fazer exames no Napoli",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/corinthians-libera-andre-para-viajar-a-italia-e-fazer-exames-no-napoli]]>",
-      "time": "29/12 · 20:16",
-      "pubDate": "Tue, 29 Dec 2026 17:16:43 -0300"
-    },
-    {
-      "source": "Gazeta Esportiva",
-      "color": "#E5820A",
-      "title": "Corinthians libera André para viajar à Itália e realizar exames no Napoli",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-libera-andre-exames-napoli-italia/",
-      "time": "29/12 · 20:08",
-      "pubDate": "Tue, 29 Dec 2026 20:08:03 +0000"
-    },
-    {
-      "source": "Bolavip",
-      "color": "#0055A5",
-      "title": "Corinthians debate futuro de trio que retorna de empréstimo",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/corinthians-debate-futuro-de-trio-que-retorna-de-emprestimo]]>",
-      "time": "29/12 · 18:04",
-      "pubDate": "Tue, 29 Dec 2026 15:04:33 -0300"
-    },
-    {
-      "source": "Bolavip",
-      "color": "#0055A5",
-      "title": "Presidente do Corinthians afirma que teria rescindido com Memphis",
-      "url": "<![CDATA[https://br.bolavip.com/corinthians/corinthians-memphis-depay-polemica]]>",
-      "time": "29/12 · 15:13",
-      "pubDate": "Tue, 29 Dec 2026 12:13:17 -0300"
     }
   ],
   "upcoming": [],
