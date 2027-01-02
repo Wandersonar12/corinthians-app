@@ -1,7 +1,31 @@
-// Gerado automaticamente em 01/01/2027, 22:57:18
+// Gerado automaticamente em 02/01/2027, 14:53:40
 const LIVE_DATA = {
-  "updatedAt": "2027-01-01T22:57:18.245Z",
+  "updatedAt": "2027-01-02T14:53:40.688Z",
   "news": [
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Corinthians avalia futuro de trio que retorna em meio a restrições financeiras",
+      "url": "https://www.tudotimao.com.br/noticia/233415/corinthians-avalia-futuro-de-trio-que-retorna-em-meio-a-restricoes-financeiras",
+      "time": "02/01 · 13:57",
+      "pubDate": "Sat, 02 Jan 2027 10:57:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Corinthians se reapresenta com reunião decisiva entre Seedorf e nova diretoria",
+      "url": "https://www.tudotimao.com.br/noticia/233414/corinthians-se-reapresenta-com-reuniao-decisiva-entre-seedorf-e-nova-diretoria",
+      "time": "02/01 · 11:16",
+      "pubDate": "Sat, 02 Jan 2027 08:16:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Desfalques e transfer bans complicam reformulação do Corinthians para 2027",
+      "url": "https://www.tudotimao.com.br/noticia/233413/desfalques-e-transfer-bans-complicam-reformulacao-do-corinthians-para-2027",
+      "time": "02/01 · 07:17",
+      "pubDate": "Sat, 02 Jan 2027 04:17:00 -0300"
+    },
     {
       "source": "Tudo Timao",
       "color": "#c8a84b",
@@ -9,6 +33,14 @@ const LIVE_DATA = {
       "url": "https://www.tudotimao.com.br/noticia/233410/artur-vira-disputa-entre-corinthians-e-bahia-mas-um-entrave-pode-travar-tudo-entenda",
       "time": "01/01 · 22:35",
       "pubDate": "Fri, 01 Jan 2027 19:35:00 -0300"
+    },
+    {
+      "source": "Tudo Timao",
+      "color": "#c8a84b",
+      "title": "Ex-Corinthians se torna a principal esperança do ataque do Zenit",
+      "url": "https://www.tudotimao.com.br/noticia/233409/ex-corinthians-se-torna-a-principal-esperanca-do-ataque-do-zenit",
+      "time": "01/01 · 21:16",
+      "pubDate": "Fri, 01 Jan 2027 18:16:00 -0300"
     },
     {
       "source": "Tudo Timao",
@@ -41,38 +73,6 @@ const LIVE_DATA = {
       "url": "https://www.tudotimao.com.br/noticia/233402/destaque-da-base-tem-compra-travada-e-o-corinthians-so-decide-depois-de-um-dia-chave",
       "time": "01/01 · 16:46",
       "pubDate": "Fri, 01 Jan 2027 13:46:00 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Guilherme Biro apronta golaço lá fora e um detalhe do contrato interessa ao Corinthians",
-      "url": "https://www.tudotimao.com.br/noticia/233401/guilherme-biro-apronta-golaco-la-fora-e-um-detalhe-do-contrato-interessa-ao-corinthians",
-      "time": "01/01 · 16:45",
-      "pubDate": "Fri, 01 Jan 2027 13:45:00 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Cacá tem venda acertada e o Corinthians já sabe como vai receber; veja os detalhes",
-      "url": "https://www.tudotimao.com.br/noticia/233400/caca-tem-venda-acertada-e-o-corinthians-ja-sabe-como-vai-receber-veja-os-detalhes",
-      "time": "01/01 · 16:44",
-      "pubDate": "Fri, 01 Jan 2027 13:44:00 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Três desfalques logo na largada: Corinthians já sabe até quando fica sem o trio",
-      "url": "https://www.tudotimao.com.br/noticia/233399/tres-desfalques-logo-na-largada-corinthians-ja-sabe-ate-quando-fica-sem-o-trio",
-      "time": "01/01 · 16:43",
-      "pubDate": "Fri, 01 Jan 2027 13:43:00 -0300"
-    },
-    {
-      "source": "Tudo Timao",
-      "color": "#c8a84b",
-      "title": "Corinthians divulga lista de 30 inscritos com joias de Seedorf",
-      "url": "https://www.tudotimao.com.br/noticia/233398/corinthians-divulga-lista-de-30-inscritos-com-joias-de-seedorf",
-      "time": "01/01 · 15:17",
-      "pubDate": "Fri, 01 Jan 2027 12:17:00 -0300"
     },
     {
       "source": "Bolavip",
